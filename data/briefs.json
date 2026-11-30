@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Stocks edge up; 10-year nears 5% ahead of Fed",
+   "summary": "Stocks are modestly higher on November's last trading day, led by memory-chip names, but the 10-year has climbed to about 4.97%. Black Friday showed fewer store visits but strength at big-box and value formats, and REITs and grocery tenants are lagging.",
+   "key_points": [
+    "Mid-morning: S&P 500 +0.2%, Nasdaq +0.5%, Dow +0.1%; Micron, Seagate and Western Digital up 7-10%; S&P is ~6% below its high after an 11%+ drop earlier in November",
+    "10-year Treasury ~4.97%, up from 4.94% Friday; most of Wall Street expects the Fed to resume hikes at next week's Dec 8-9 meeting",
+    "Watchlist: VNQ -0.5%, shopping-center REITs -1% to -1.7% (Kimco, Regency, Kite); office REITs -0.6% to -2.3%; Walmart -3%, Kroger -2.9%, TJX -2.2%",
+    "Black Friday store traffic fell 2-4% (PassBy, RetailNext, Sensormatic), but Walmart, Target, Costco and Best Buy saw more visits while department stores fell ~6%",
+    "Adobe: Black Friday online sales hit a record $13.1B, above its $12.9B forecast"
+   ],
+   "talking_point": "Shoppers are still showing up at value and big-box anchors even as total store visits slip, which is why centers anchored by grocery and discount tenants hold occupancy better than mall-style retail.",
+   "link": "https://www.retailtouchpoints.com/news/black-friday-2026-store-traffic-falls-as-shoppers-chase-deeper-discounts-ai-shopping-grows/622267",
+   "posted": "2026-11-30T16:42:52.345545+00:00"
+  },
+  {
    "label": "After close",
    "title": "Chip rebound lifts stocks; 10-year climbs toward 4.93%",
    "summary": "Stocks finished the half-day session solidly higher as chipmakers bounced, but the 10-year rose into the bond market's 2 PM close after an upward GDP revision. REITs gained less than the market, and off-price and dollar-store tenants lagged.",
@@ -145,20 +160,6 @@
    "talking_point": "Stocks bounced but rates didn't fall with them: the 10-year is holding near 4.9%, so pricing on retail deals is still set by the bond market, not the stock rebound.",
    "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html",
    "posted": "2026-11-23T16:42:54.591926+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "S&P 500 and Dow close in correction",
-   "summary": "The AI selloff picked up into the close: the S&P 500 fell 3.7% and the Nasdaq 5.3%, capping the worst week since April 2025 and putting the S&P 500 and Dow more than 10% below their records. Money kept moving into Treasuries, pulling the 10-year down to about 4.93%.",
-   "key_points": [
-    "Close: S&P 500 -3.7% (6,910), Dow -1.9% (48,147), Nasdaq -5.3% (22,618); Nasdaq now down for 2026",
-    "Week: S&P 500 about -8.6%, Dow -8.0%, Nasdaq -10.0%; S&P down seven straight days",
-    "Chips led the drop: Nvidia -13.8%, Micron -13.9%, AMD -13.3%; most stocks outside tech rose",
-    "10-year Treasury closed near 4.93%, down about 11 bp from 5.04% Thursday",
-    "Fed Gov. Cook said rates aren't high enough to beat inflation; a December hike is still priced as near-certain"
-   ],
-   "talking_point": "The stock selloff is pulling the 10-year back under 5%, which takes some pressure off financing for well-leased retail even while the Fed signals a December hike.",
-   "posted": "2026-11-20T21:43:32.674849+00:00"
   }
  ],
  "archive": [
@@ -195,7 +196,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-11-27T21:43:09.855289+00:00",
+ "updated": "2026-11-30T16:42:52.345545+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
