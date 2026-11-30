@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Tech lifts stocks; November still ends lower",
+   "summary": "Stocks closed November's last session higher on an AI and chip rebound, but all three indexes still finished the month down. The 10-year ended near 4.93%, about flat on the day, and REITs and grocery tenants lagged into the close.",
+   "key_points": [
+    "Close: S&P 500 +0.65% (~7,349), Nasdaq +1.45%, Dow up about 0.2% (~50,900); November still ended in the red after the mid-month selloff",
+    "10-year finished around 4.93%, roughly unchanged; 2-year up ~2 bp to 4.73%, and a 25 bp Fed hike on Dec 9 is fully priced",
+    "Watchlist (late session): VNQ -0.3%; shopping-center REITs -1.5% to -2% (Kimco, Regency, Brixmor, Kite); office -0.6% to -3% (Kilroy weakest); Kroger -3%, TJX -2.7%, Walmart -2.3%",
+    "Ahead: ISM manufacturing and October JOLTS Tuesday, then November jobs Friday (consensus ~+90K, 4.1% unemployment)"
+   ],
+   "talking_point": "Rates went nowhere today and the Fed hike is already priced, so this week's jobs report is what moves borrowing costs before year-end; buyers who are ready to close now aren't waiting on a rate cut that isn't coming.",
+   "link": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026",
+   "posted": "2026-11-30T21:43:04.431547+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Stocks edge up; 10-year nears 5% ahead of Fed",
    "summary": "Stocks are modestly higher on November's last trading day, led by memory-chip names, but the 10-year has climbed to about 4.97%. Black Friday showed fewer store visits but strength at big-box and value formats, and REITs and grocery tenants are lagging.",
@@ -145,21 +159,6 @@
    "talking_point": "Stocks just had their best day in 19 months, but the bond market barely moved: the 10-year is still near 4.9%, so it still sets cap rates and loan terms on retail deals.",
    "link": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
    "posted": "2026-11-23T21:43:29.361171+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Stocks rebound sharply as Nvidia reinstates Huang",
-   "summary": "Stocks are bouncing back hard from Friday's correction after Nvidia's board brought Jensen Huang back as CEO, with the Nasdaq up nearly 7% late morning. The 10-year is little changed near 4.94%, and REITs are lagging the rally.",
-   "key_points": [
-    "Late morning: S&P 500 about +4.9% (~7,250), Dow +3.2% (~49,690), Nasdaq +6.7% (~24,135); VIX down to ~27",
-    "Nvidia up ~30% after its board reinstated Huang, who stepped down Nov 12; its internal investigation continues",
-    "10-year Treasury ~4.94%, up about 2 bp; markets still price a Dec 9 Fed hike near 90%",
-    "REITs trail: VNQ ~+1%, Simon +1%, Kimco and Realty Income under +0.5%, Regency and Federal slightly down; CBRE, JLL, Cushman up 2-4%",
-    "Short week: PCE inflation Wednesday, markets closed Thursday, early close Friday"
-   ],
-   "talking_point": "Stocks bounced but rates didn't fall with them: the 10-year is holding near 4.9%, so pricing on retail deals is still set by the bond market, not the stock rebound.",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html",
-   "posted": "2026-11-23T16:42:54.591926+00:00"
   }
  ],
  "archive": [
@@ -196,7 +195,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-11-30T16:42:52.345545+00:00",
+ "updated": "2026-11-30T21:43:04.431547+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
