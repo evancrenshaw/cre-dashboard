@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Tech gains for third day; 10-year closes above 5%",
+   "summary": "Stocks closed higher for a third straight session on an AI and chip rally, but the 10-year finished above 5% for the first time in nearly two weeks after strong jobs and factory data. REITs and grocery/discount tenants lagged all day.",
+   "key_points": [
+    "Close: S&P 500 +0.8% (~7,404), Nasdaq +1.3% (~24,800), Dow +0.2% (~50,935); Nvidia +2.7%",
+    "10-year finished around 5.05%, up ~13 bp on the day, as JOLTS and ISM data firmed expectations for a Fed hike next week",
+    "Oil jumped: Brent +4%+ to about $91 on worries about renewed US-Iran fighting",
+    "Watchlist (2 PM): VNQ -0.5%, TLT -1.9%; Kimco -2%, Realty Income -1.3%, Brixmor -1.2%; Dollar Tree -2.7%, Walmart -2.4%, Dollar General -2.3%"
+   ],
+   "talking_point": "Even on a strong day for stocks, the 10-year closed back above 5%. Every hot data print this week pushes borrowing costs higher, so deals priced off October rates need to be re-checked before they go to committee.",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html",
+   "posted": "2026-12-01T21:42:58.664909+00:00"
+  },
+  {
    "label": "Midday",
    "title": "10-year tops 5% after strong jobs, factory data",
    "summary": "Stocks are modestly higher on an AI rebound, but the 10-year pushed back above 5% after October job openings and November factory hiring both beat forecasts. REITs and grocery/discount tenants are lagging again.",
@@ -180,7 +194,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-01T16:43:01.753030+00:00",
+ "updated": "2026-12-01T21:42:58.664909+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
