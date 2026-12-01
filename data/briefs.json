@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "10-year tops 5% after strong jobs, factory data",
+   "summary": "Stocks are modestly higher on an AI rebound, but the 10-year pushed back above 5% after October job openings and November factory hiring both beat forecasts. REITs and grocery/discount tenants are lagging again.",
+   "key_points": [
+    "10-year Treasury ~5.03-5.04% mid-morning, up ~10 bp from Monday's ~4.93% close and its highest in about two weeks",
+    "JOLTS: October job openings 7.74M vs ~7.4M expected, the most since May 2024; hires and quits slipped",
+    "ISM manufacturing 55.4 (vs 55.0 expected), with factory employment at its highest since 2022, but the prices index fell 5 points to 70.2",
+    "Mid-morning: S&P 500 +0.4%, Nasdaq 100 +0.7%; Fed hike Dec 9 still priced at ~92-94%",
+    "Watchlist (~10 AM): VNQ -0.7%, TLT -1.6%; Realty Income and Kimco -1.3% to -1.4%, Highwoods -1.3%; Walmart, Kroger and Dollar Tree about -2%"
+   ],
+   "talking_point": "The labor market keeps running hot and the 10-year is back above 5%, so any buyer underwriting a 2027 refinance at lower rates is making a bet the data isn't supporting.",
+   "link": "https://stockanalysis.com/news/jolts-job-openings-october-2026/",
+   "posted": "2026-12-01T16:43:01.753030+00:00"
+  },
+  {
    "label": "After close",
    "title": "Tech lifts stocks; November still ends lower",
    "summary": "Stocks closed November's last session higher on an AI and chip rebound, but all three indexes still finished the month down. The 10-year ended near 4.93%, about flat on the day, and REITs and grocery tenants lagged into the close.",
@@ -129,36 +144,6 @@
    "talking_point": "Even on a down day for tech, real estate stocks rose and rates held steady, a sign investors are rotating toward income-producing property like necessity retail.",
    "link": "https://www.cnbc.com/2026/11/23/stock-market-today-live-updates.html",
    "posted": "2026-11-24T21:43:31.794331+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Tech gives back gains; consumer confidence jumps",
-   "summary": "Chip stocks are pulling the Nasdaq lower after Monday's Nvidia-led surge, while the Dow is holding up. Consumer confidence jumped to its highest in nearly two years and discount and grocery retailers are rallying, with the 10-year steady near 4.92%.",
-   "key_points": [
-    "Mid-morning: Nasdaq 100 (QQQ) about -2%, S&P 500 (SPY) about -0.7%, Dow (DIA) slightly up; Nvidia down ~5% after Monday's 31% jump",
-    "Conference Board consumer confidence rose to 103.3 in November from 91.9, well above the ~92 forecast and the highest since January 2025",
-    "Dollar Tree up ~11% on a Q3 beat: comps +4.6% with traffic +3.8%, full-year EPS guidance raised to $8.05-8.25; Best Buy up ~5% on +6.1% comps",
-    "Retail tenants and REITs firm: Target +4%, Dollar General +4%, Kroger +3%; Realty Income +1.1%, other retail REITs +0.3-0.8%; office REITs mixed",
-    "10-year Treasury ~4.92%, little changed; markets still price a December Fed hike at ~95%"
-   ],
-   "talking_point": "Consumer confidence just hit a two-year high and discount retailers are reporting more foot traffic, so value and necessity tenants look like strong credit for retail space right now.",
-   "link": "https://www.advisorperspectives.com/dshort/updates/2026/11/24/consumer-confidence-conference-board-november-2026",
-   "posted": "2026-11-24T16:42:55.813120+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Best day since April 2025; short-term yields rise",
-   "summary": "Stocks held their huge gains into the close on Nvidia's reinstatement of Jensen Huang, with the Nasdaq up about 6.5% and the S&P 500 near 4.7%, the best day since April 2025. Treasuries sold off as risk appetite returned, led by the 2-year, while the 10-year stayed near 4.94% and REITs gained only modestly.",
-   "key_points": [
-    "Close: S&P 500 about +4.7%, Dow up roughly 1,450 points (~+3%), Nasdaq about +6.5%; Nvidia +31%",
-    "Treasuries fell, led by short maturities; traders dropped bets on a half-point December hike, but a quarter-point hike is still priced as likely",
-    "Late-day watchlist: VNQ +1.3%, SL Green +4%, Cushman +5%, CBRE/JLL +2-2.6%; Regency flat, Kroger -1.6%",
-    "Local: Times Free Press reports Weigel's planned Ringgold store may be its first outside Tennessee",
-    "Ahead: PCE inflation Wednesday, markets closed Thursday, 1 PM close Friday"
-   ],
-   "talking_point": "Stocks just had their best day in 19 months, but the bond market barely moved: the 10-year is still near 4.9%, so it still sets cap rates and loan terms on retail deals.",
-   "link": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
-   "posted": "2026-11-23T21:43:29.361171+00:00"
   }
  ],
  "archive": [
@@ -195,7 +180,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-11-30T21:43:04.431547+00:00",
+ "updated": "2026-12-01T16:43:01.753030+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
