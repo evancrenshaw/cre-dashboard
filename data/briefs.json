@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Dow up, chips sink; 10-year holds near 5.07%",
+   "summary": "Money rotated out of chip stocks into defensives: the Dow gained about 0.6% while the Nasdaq slipped and the S&P 500 ended its three-day win streak. The 10-year finished around 5.06-5.08%, a few basis points higher on the day, with a Dec 9 Fed hike still about 90% priced.",
+   "key_points": [
+    "Close: Dow +0.6% (~51,257); Nasdaq -0.4% as chip stocks fell ~2.6% (Nvidia down ~2.5%); S&P 500 ended a three-day gain streak",
+    "10-year ended around 5.06-5.08%, up a few bp from Tuesday's ~5.05% and its highest close in about two weeks",
+    "Macy's fell roughly 13% on a weak Q3 outlook despite raising full-year guidance",
+    "Watchlist (2:25 PM): VNQ +0.4%; Regency +1.0%, Realty Income +0.8%, Simon -0.3%; Highwoods -0.9%; Dollar Tree +3.0%, Target +2.4%, Dollar General -1.7%",
+    "Ahead: November jobs report Friday (~+90K expected), Fed decision Dec 9"
+   ],
+   "talking_point": "Grocery-anchored and net-lease names held up today while tech sold off, which is the case for necessity retail: steady demand even as the 10-year stays above 5%.",
+   "posted": "2026-12-02T21:43:52.845273+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Soft ADP print; 10-year still climbing toward 5.1%",
    "summary": "Private hiring came in a touch light, but the 10-year kept rising, to about 5.08% early in the session. Stocks rotated out of tech into defensives, and REITs and retail tenants rebounded after two weak days.",
@@ -128,36 +142,6 @@
    "talking_point": "Holiday traffic is forecast to be lighter, but the dollars are going to discount, off-price and grocery-adjacent tenants, which is the tenant mix that keeps a neighborhood center full.",
    "link": "https://www.retaildive.com/news/black-friday-2026-preview-ai-resale-stores/874163",
    "posted": "2026-11-26T16:42:42.331536+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Dow erases steep drop, ends above 50,000",
-   "summary": "Stocks clawed back most of the morning's tariff-and-inflation sell-off: the Dow finished up about 0.3% above 50,000 while the S&P 500 and Nasdaq closed only modestly lower. The 10-year ended near 4.85%, and real estate stocks led the rebound.",
-   "key_points": [
-    "Close: Dow +164 (+0.3%) to ~50,183; S&P 500 -0.25% (~7,183); Nasdaq -0.6% (~23,586); Nvidia -3.9% after falling as much as 8%",
-    "10-year finished near 4.85%, down about 5-6 bp on the day; Freddie Mac 30-year mortgage rate eased to 7.21% from 7.28%",
-    "Beige Book flagged sustained cost pressures, including tariff costs; a December Fed hike is still priced at ~98%",
-    "Late-session watchlist: VNQ +1.2%, retail REITs +0.7-1.4%, office REITs up (Vornado, SL Green ~+3%), CBRE/JLL/Cushman +4-5%; Target -2.8%",
-    "Markets closed Thursday for Thanksgiving; Friday is a half-day session"
-   ],
-   "talking_point": "Stocks spent the day whipsawing on tariffs, but rates drifted lower and real estate stocks finished among the leaders, a good sign for owners thinking about selling stabilized retail.",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html",
-   "posted": "2026-11-25T21:43:12.410988+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Tariffs and hot core PCE sink tech; yields fall",
-   "summary": "Stocks are sliding again, led by chips, after the U.S. proposed new tariffs of up to 20% on China, the EU and 12 other partners and core PCE inflation came in a tick hot. Investors are piling into Treasuries, pulling the 10-year down to about 4.82%, and REITs are edging higher.",
-   "key_points": [
-    "Late morning: S&P 500 about -2.8% (~7,000), Dow -1.5% (~49,260), Nasdaq -4.1% (~22,750); Nvidia about -9%, chip index down 6%+, VIX ~34",
-    "New tariffs of up to 20% proposed on China, the EU and 12 others; likely to take effect no earlier than January after hearings",
-    "October PCE 3.8% y/y, as expected and the highest since 2023; core 3.3% vs 3.2% forecast. Q3 GDP revised up to 4.3%",
-    "10-year about 4.82%, down 7-10 bp despite the hot core print; a December Fed hike is priced at roughly 98%",
-    "Real estate holding up: VNQ +0.3%, retail REITs +0.7-1.3% (Realty Income, Regency, Kimco); CBRE and JLL +1%; October new home sales +14%"
-   ],
-   "talking_point": "Even with stocks down sharply on tariff news, the 10-year fell to about 4.8% and retail REITs are up, a reminder that leased, necessity-anchored retail is where money goes when markets get nervous.",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html",
-   "posted": "2026-11-25T16:42:59.955236+00:00"
   }
  ],
  "archive": [
@@ -194,7 +178,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-02T16:42:47.506943+00:00",
+ "updated": "2026-12-02T21:43:52.845273+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
