@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Soft ADP print; 10-year still climbing toward 5.1%",
+   "summary": "Private hiring came in a touch light, but the 10-year kept rising, to about 5.08% early in the session. Stocks rotated out of tech into defensives, and REITs and retail tenants rebounded after two weak days.",
+   "key_points": [
+    "ADP: +76K private jobs in November vs ~80K expected; October revised down to 67K. Trade/transportation added only 2K; the South led the regions (+52K)",
+    "10-year ~5.08% after the open, up from Tuesday's ~5.05% close; Dow +0.4%, Nasdaq -0.4%, S&P flat as tech lags",
+    "Macy's beat Q3 estimates (comps +1.0%) and raised guidance for a third time, but shares fell ~6% early",
+    "Watchlist (~10 AM): VNQ +0.7%; shopping-center REITs +0.5% to +0.9% (Kimco, Simon); office mixed (BXP +0.4%, Highwoods -0.5%); Dollar Tree +1.7%, Kroger +0.9%",
+    "Ahead: Fed Beige Book at 2 PM ET today, November jobs report Friday (~+90K expected), Fed decision Dec 9"
+   ],
+   "talking_point": "Hiring is cooling but rates aren't: the 10-year is near 5.1% even on a soft jobs print, so cap rates on new deals won't get relief from the bond market before year-end.",
+   "link": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+   "posted": "2026-12-02T16:42:47.506943+00:00"
+  },
+  {
    "label": "After close",
    "title": "Tech gains for third day; 10-year closes above 5%",
    "summary": "Stocks closed higher for a third straight session on an AI and chip rally, but the 10-year finished above 5% for the first time in nearly two weeks after strong jobs and factory data. REITs and grocery/discount tenants lagged all day.",
@@ -143,21 +158,6 @@
    "talking_point": "Even with stocks down sharply on tariff news, the 10-year fell to about 4.8% and retail REITs are up, a reminder that leased, necessity-anchored retail is where money goes when markets get nervous.",
    "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html",
    "posted": "2026-11-25T16:42:59.955236+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Chips drag Nasdaq; Dow ends near 50,000",
-   "summary": "Chip stocks gave back part of Monday's rally and the Nasdaq fell about 1.5%, while the Dow rose roughly 0.9% to finish around 50,000. REITs held their gains into the close, and the 10-year ended little changed near 4.9% ahead of Wednesday's PCE inflation report.",
-   "key_points": [
-    "Close: S&P 500 about -0.5% (~7,200), Nasdaq about -1.5% (~23,740), Dow about +0.9% (~50,000); Nvidia about -6%",
-    "Anthropic shares closed below their IPO price for the first time",
-    "10-year Treasury little changed near 4.9%; NY Fed's Williams warned on inflation, and a December hike is still priced as likely",
-    "REITs outperformed: VNQ +1.2%; retail REITs +1.2-1.9% (Federal, Kite, Brixmor); Sun Belt office Highwoods +2.3%, Cousins +2%; CBRE +3.2%",
-    "Ahead: PCE inflation Wednesday, markets closed Thursday, 1 PM close Friday"
-   ],
-   "talking_point": "Even on a down day for tech, real estate stocks rose and rates held steady, a sign investors are rotating toward income-producing property like necessity retail.",
-   "link": "https://www.cnbc.com/2026/11/23/stock-market-today-live-updates.html",
-   "posted": "2026-11-24T21:43:31.794331+00:00"
   }
  ],
  "archive": [
@@ -194,7 +194,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-01T21:42:58.664909+00:00",
+ "updated": "2026-12-02T16:42:47.506943+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
