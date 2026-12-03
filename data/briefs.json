@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Claims hit 1969 low; 10-year hovers near 5.09%",
+   "summary": "Jobless claims fell to the lowest since 1969 and services activity beat forecasts, keeping the 10-year near 5.09% and a Dec 9 Fed hike about 95% priced. Stocks are flat to lower, with regional banks and office REITs lagging; Dollar General beat and raised but traded lower early.",
+   "key_points": [
+    "Initial jobless claims 181K vs ~195K expected, the lowest since May 1969 (Thanksgiving-week noise likely); ISM services 55.8 vs ~54.5 expected, though its employment gauge slipped into contraction at 48.9",
+    "10-year ~5.09% late morning; S&P 500 about flat (~7,400), financials down ~2% as Nvidia and crypto weakness weighed early",
+    "Dollar General Q3: same-store sales +3.1%, EPS +16% to $1.49, guidance raised at the low end; still plans ~450 new US stores this year and again in FY2027",
+    "Kroger raised its earnings outlook but expects full-year sales at the low end of its forecast",
+    "Watchlist (~10 AM): KRE -2.8%; office REITs -0.7% to -1.7% (Kilroy, Vornado weakest); VNQ flat; Dollar General -2.6%, Kroger +0.4%"
+   ],
+   "talking_point": "Dollar General is still opening about 450 US stores a year, so small-box discount demand for well-located corridor pads like Highway 153 isn't slowing even with the 10-year near 5.1%.",
+   "link": "https://www.sec.gov/Archives/edgar/data/0000029534/000110465926134075/tm2630604d1_ex99.htm",
+   "posted": "2026-12-03T16:43:20.338932+00:00"
+  },
+  {
    "label": "After close",
    "title": "Dow up, chips sink; 10-year holds near 5.07%",
    "summary": "Money rotated out of chip stocks into defensives: the Dow gained about 0.6% while the Nasdaq slipped and the S&P 500 ended its three-day win streak. The 10-year finished around 5.06-5.08%, a few basis points higher on the day, with a Dec 9 Fed hike still about 90% priced.",
@@ -128,20 +143,6 @@
    "talking_point": "Online sales are growing faster than expected, so the store tenants that keep winning are the ones online can't replace: grocery, discount, services and dining.",
    "link": "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/",
    "posted": "2026-11-26T21:42:14.008780+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Markets closed for Thanksgiving; Black Friday tests store traffic",
-   "summary": "U.S. stock and bond markets are closed for Thanksgiving, so Wednesday's close stands: the Dow above 50,000 and the 10-year near 4.85%. The focus shifts to Black Friday, where forecasts point to fewer store visits but stronger spending at discount and off-price formats.",
-   "key_points": [
-    "No trading today; stocks reopen Friday for a shortened session closing at 1 PM ET, and bond trading also closes early",
-    "Sensormatic forecasts holiday store visits down about 3.5% year over year, with the 10 busiest days making up 30-40% of holiday traffic; Black Friday (Nov. 27) is ranked No. 1",
-    "Bank of America: October retail spending rose 5% year over year, led by discount, big-box and secondhand stores; nearly 30% of shoppers plan to do most of their buying in early to mid-December",
-    "Placer.ai sees off-price apparel, beauty, books and hobby/craft as best positioned; dollar stores and mass merchants peak the day before Thanksgiving, much like grocery"
-   ],
-   "talking_point": "Holiday traffic is forecast to be lighter, but the dollars are going to discount, off-price and grocery-adjacent tenants, which is the tenant mix that keeps a neighborhood center full.",
-   "link": "https://www.retaildive.com/news/black-friday-2026-preview-ai-resale-stores/874163",
-   "posted": "2026-11-26T16:42:42.331536+00:00"
   }
  ],
  "archive": [
@@ -178,7 +179,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-02T21:43:52.845273+00:00",
+ "updated": "2026-12-03T16:43:20.338932+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
