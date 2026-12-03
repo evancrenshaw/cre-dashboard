@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Stocks end flat; 10-year holds near 5.08%",
+   "summary": "The S&P 500 closed essentially flat and the Nasdaq edged up as chip and cybersecurity stocks rebounded, while bitcoin's slide and a weak Salesforce outlook weighed. The 10-year finished about unchanged near 5.08%, keeping a Dec 9 Fed hike firmly priced.",
+   "key_points": [
+    "Close: S&P 500 +0.1% (~7,406), Nasdaq +0.3% (~24,773), Dow -0.2% (~51,157); chips +3.9%, cybersecurity names +10-14%, financials -1.1%",
+    "10-year ended around 5.08%, roughly flat on the day after this morning's record-low jobless claims",
+    "Salesforce fell about 10% on a soft outlook; bitcoin dropped roughly 9-12% to near $52-54K, dragging crypto stocks",
+    "Watchlist (2 PM): regional banks KRE -2.1%; office REITs -0.5% to -1.7% (Highwoods, Cousins, Kilroy weakest); VNQ flat; Kroger +1.9%",
+    "Ahead: November jobs report Friday morning, Fed decision Dec 9"
+   ],
+   "talking_point": "Rates didn't budge today even with stocks steady: the 10-year is parked near 5.1% heading into Friday's jobs report and next week's expected Fed hike, so lock financing terms sooner rather than later.",
+   "posted": "2026-12-03T21:43:26.150634+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Claims hit 1969 low; 10-year hovers near 5.09%",
    "summary": "Jobless claims fell to the lowest since 1969 and services activity beat forecasts, keeping the 10-year near 5.09% and a Dec 9 Fed hike about 95% priced. Stocks are flat to lower, with regional banks and office REITs lagging; Dollar General beat and raised but traded lower early.",
@@ -130,19 +144,6 @@
    "talking_point": "Holiday spending is beating forecasts, but the 10-year is still near 4.9%, so strong tenant sales aren't translating into cheaper financing for retail deals yet.",
    "link": "https://uk.finance.yahoo.com/news/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
    "posted": "2026-11-27T16:43:10.876067+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Quiet holiday close; online spending runs ahead",
-   "summary": "Little changed since midday: U.S. stock and bond markets stayed closed for Thanksgiving, so Wednesday's close (Dow ~50,183, 10-year near 4.85%) stands. Adobe data shows online holiday spending running ahead of forecast going into Black Friday.",
-   "key_points": [
-    "No trading today; stocks reopen Friday for a half-day session closing at 1 PM ET, with bonds also closing early",
-    "Adobe: U.S. shoppers spent $82.5 billion online this season before Thanksgiving, up 9.1% year over year, versus a 6.7% full-season forecast",
-    "Adobe expects about $4.4 billion of Thanksgiving Day spending on mobile alone; Black Friday store traffic is the next read for brick-and-mortar"
-   ],
-   "talking_point": "Online sales are growing faster than expected, so the store tenants that keep winning are the ones online can't replace: grocery, discount, services and dining.",
-   "link": "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/",
-   "posted": "2026-11-26T21:42:14.008780+00:00"
   }
  ],
  "archive": [
@@ -179,7 +180,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-03T16:43:20.338932+00:00",
+ "updated": "2026-12-03T21:43:26.150634+00:00",
  "friday": {
   "title": "What Moved — week of Nov 23, 2026",
   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
