@@ -148,6 +148,22 @@
  ],
  "archive": [
   {
+   "title": "What Moved — week of Nov 23, 2026",
+   "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
+   "key_points": [
+    "10-yr Treasury ~4.87% Wed, back near 4.92% Friday premarket — still near the top of its range",
+    "Fed: markets price ~95–97% odds of a hike at Dec 8–9 FOMC; ~59% for another in January",
+    "Q3 GDP revised to 4.3% (vs 3.5% est.); core PCE 3.3% y/y (vs 3.2%), highest since Nov 2023",
+    "Jobless claims 189K (vs 200K) — labor market still tight; durable goods missed (+0.2% vs +1.1%)",
+    "Conference Board confidence jumped to 103.3 from 91.9; NRF sees holiday sales +4.2% to ~$1T",
+    "Children's Place liquidating all ~500+ stores — more 4–5K sf inline vacancies coming",
+    "Next week: November jobs report Fri Dec 4 and ISM manufacturing/services ahead of the Dec 9 Fed decision"
+   ],
+   "talking_point": "Grocers are still buying dead big-box space — a national grocer just paid $271/sf for a former Jo-Ann/Value City box in Charlotte — which is exactly why grocery-anchored retail like Broad Street keeps pricing well even with rates near 4.9%.",
+   "posted": "2026-11-27T11:45:53.904011+00:00",
+   "kind": "friday"
+  },
+  {
    "title": "What Moved — week of Nov 16, 2026",
    "summary": "A rough week for stocks: the Dow was down about 6% through Thursday, its worst week since April 2025, as the AI trade faded even after Nvidia beat estimates. Rates stayed near 5% and the Fed looks set to hike December 8–9, while October shoppers kept spending.",
    "key_points": [
@@ -180,20 +196,20 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-03T21:43:26.150634+00:00",
+ "updated": "2026-12-04T11:50:38.703529+00:00",
  "friday": {
-  "title": "What Moved — week of Nov 23, 2026",
-  "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
+  "title": "What Moved — week of Nov 30, 2026",
+  "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
   "key_points": [
-   "10-yr Treasury ~4.87% Wed, back near 4.92% Friday premarket — still near the top of its range",
-   "Fed: markets price ~95–97% odds of a hike at Dec 8–9 FOMC; ~59% for another in January",
-   "Q3 GDP revised to 4.3% (vs 3.5% est.); core PCE 3.3% y/y (vs 3.2%), highest since Nov 2023",
-   "Jobless claims 189K (vs 200K) — labor market still tight; durable goods missed (+0.2% vs +1.1%)",
-   "Conference Board confidence jumped to 103.3 from 91.9; NRF sees holiday sales +4.2% to ~$1T",
-   "Children's Place liquidating all ~500+ stores — more 4–5K sf inline vacancies coming",
-   "Next week: November jobs report Fri Dec 4 and ISM manufacturing/services ahead of the Dec 9 Fed decision"
+   "10-yr Treasury ~5.08–5.09% (Dec 3); S&P 500 ~7,406, roughly flat on the day",
+   "Fed funds futures: ~97% odds of a 25bp HIKE on Dec 9 (range now 3.75–4.00%)",
+   "ISM services 55.8 vs ~54.5 expected (beat); ISM mfg 55.4, prices cooling to 70.2",
+   "Black Friday online $13.1B (+11.1%, Adobe); in-store sales +3.8% (Mastercard)",
+   "The Children's Place closing all ~495 stores, incl. Hamilton Place; gift cards end Dec 12",
+   "Hamilton County eyes Rossville Blvd investment under new federal opportunity-zone designation",
+   "Next week: Fed decision + dot plot Wed Dec 9; November CPI Thu Dec 10"
   ],
-  "talking_point": "Grocers are still buying dead big-box space — a national grocer just paid $271/sf for a former Jo-Ann/Value City box in Charlotte — which is exactly why grocery-anchored retail like Broad Street keeps pricing well even with rates near 4.9%.",
-  "posted": "2026-11-27T11:45:53.904011+00:00"
+  "talking_point": "With the 10-year above 5% and the Fed set to hike, deals that pencil on in-place income — not refinance assumptions — are the ones getting done; necessity-anchored retail fits that bill.",
+  "posted": "2026-12-04T11:50:38.703529+00:00"
  }
 }
