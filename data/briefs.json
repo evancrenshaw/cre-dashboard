@@ -1,6 +1,19 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Payrolls fall 6K; 10-year slips, tech sinks",
+   "summary": "November payrolls unexpectedly fell by 6,000 against a +90K forecast, pulling the 10-year back to about 5.03% from 5.08%. Tech is selling off on Nvidia and OpenAI worries while retail REITs and grocery and discount tenants rally.",
+   "key_points": [
+    "Jobs: payrolls -6K vs +90K expected; October revised down to +144K; unemployment dipped to 4.0%, partly from a shrinking labor force",
+    "10-year Treasury ~5.01-5.04%, down 4-6 bp on the day; swaps still fully price a 25 bp Fed hike next week but fewer hikes in 2027",
+    "Late morning: S&P 500 about -1.1%, Nasdaq -2.2%, Dow roughly flat; chips hit by a report Nvidia may delay its 10-Q and a WSJ report that OpenAI is behind Q4 revenue targets",
+    "Watchlist: VNQ +0.7%; retail REITs mostly up ~0.3-1% (Realty Income, Simon, Brixmor); office REITs down ~1% (BXP, Vornado, Kilroy); Kroger +5.4%, Dollar General +3.1%, Dollar Tree +2.6%"
+   ],
+   "talking_point": "A soft jobs print knocked a few basis points off the 10-year, and money is rotating into grocery- and discount-anchored retail, the same necessity profile as the Broad Street Food City project.",
+   "posted": "2026-12-04T16:42:30.976305+00:00"
+  },
+  {
    "label": "After close",
    "title": "Stocks end flat; 10-year holds near 5.08%",
    "summary": "The S&P 500 closed essentially flat and the Nasdaq edged up as chip and cybersecurity stocks rebounded, while bitcoin's slide and a weak Salesforce outlook weighed. The 10-year finished about unchanged near 5.08%, keeping a Dec 9 Fed hike firmly priced.",
@@ -196,7 +209,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-04T11:50:38.703529+00:00",
+ "updated": "2026-12-04T16:42:30.976305+00:00",
  "friday": {
   "title": "What Moved — week of Nov 30, 2026",
   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
