@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Tech selloff deepens; Fed hike odds stay above 94%",
+   "summary": "Stocks are lower again at midday as Nvidia and Tesla drag on tech, while most non-tech names hold up. The 10-year is sitting just above 5% ahead of Wednesday's Fed decision and Thursday's CPI.",
+   "key_points": [
+    "~11:30 AM: SPY -1.0%, QQQ -1.7%, DIA -0.5%; Nvidia down ~5% more after Friday's internal-controls disclosure, Tesla down ~10% after ending SpaceX merger talks (24/7 Wall St.)",
+    "10-year Treasury just above 5%; futures put a Dec 9 quarter-point hike to 4.00–4.25% above 94% despite November's -6K payrolls",
+    "Watchlist: VNQ about flat, REG -1.3%, SLG -2.6%, HIW -1.3%; CBRE and JLL slightly up; Target, Dollar General and Kroger edging higher",
+    "Retail capital markets (ICSC): Plaza Retail REIT agreed to a C$1.3B all-cash take-private; Altus says US retail sale prices per square foot rose 7.5% y/y in Q3",
+    "Ahead: Fed decision Wed Dec 9, November CPI Thu Dec 10"
+   ],
+   "talking_point": "Money is leaving tech, not retail real estate. Shopping-center REITs are roughly flat today and retail pricing is up 7.5% y/y, so well-leased strip and pad sites are holding their value even with the 10-year above 5%.",
+   "link": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading",
+   "posted": "2026-12-07T16:42:40.172246+00:00"
+  },
+  {
    "label": "After close",
    "title": "AI selloff sinks Nasdaq; 10-year ends near 5.02%",
    "summary": "Stocks closed lower as an AI selloff deepened, with Nvidia and AMD each down more than 7%, while the 10-year finished around 5.02% after the surprise November job loss. Real estate, staples and grocery/discount tenants gained as money rotated out of tech.",
@@ -142,20 +157,6 @@
    "talking_point": "Shoppers are still showing up at value and big-box anchors even as total store visits slip, which is why centers anchored by grocery and discount tenants hold occupancy better than mall-style retail.",
    "link": "https://www.retailtouchpoints.com/news/black-friday-2026-store-traffic-falls-as-shoppers-chase-deeper-discounts-ai-shopping-grows/622267",
    "posted": "2026-11-30T16:42:52.345545+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Chip rebound lifts stocks; 10-year climbs toward 4.93%",
-   "summary": "Stocks finished the half-day session solidly higher as chipmakers bounced, but the 10-year rose into the bond market's 2 PM close after an upward GDP revision. REITs gained less than the market, and off-price and dollar-store tenants lagged.",
-   "key_points": [
-    "Close: Dow +592 (+1.2%) to 50,775; S&P 500 +1.6% to 7,297; Nasdaq +2.3% to 24,130; the chip index rose nearly 5% (Micron +7%+)",
-    "10-year finished around 4.92-4.94%, up roughly 8-9 bp on the day, after Q3 GDP was reported revised up to 4.3% annualized; jobs data is due next week",
-    "Watchlist: VNQ +0.6%, retail REITs flat to +0.6%, office mostly flat (Vornado +1.4%); Cushman +3%, CBRE +1.4%; Dollar Tree -2.4%, TJX -1.6%, Kroger -0.6%, Walmart +0.9%",
-    "Black Friday is still expected to be the year's busiest in-store day (Sensormatic); NRF forecasts holiday sales of about $1 trillion, up roughly 4%"
-   ],
-   "talking_point": "The economy keeps surprising to the upside, which is good for tenant sales but keeps the 10-year near 4.9%, so sellers of stabilized retail should price for today's rates, not hoped-for cuts.",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html",
-   "posted": "2026-11-27T21:43:09.855289+00:00"
   }
  ],
  "archive": [
@@ -208,7 +209,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-04T21:42:50.320705+00:00",
+ "updated": "2026-12-07T16:42:40.172246+00:00",
  "friday": {
   "title": "What Moved — week of Nov 30, 2026",
   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
