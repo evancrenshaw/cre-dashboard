@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Tech slide extends; 10-year ends near 5.00%",
+   "summary": "Stocks closed lower for a second day as Tesla fell 10% on ended SpaceX merger talks and Nvidia slid about 6%, while the 10-year eased to roughly 5.00%. Office REITs reversed their morning losses and finished higher; retail REITs ended slightly down.",
+   "key_points": [
+    "Close: S&P 500 -1.0% (~7,223), Nasdaq -1.5% (~23,826), Dow -0.7% (~50,421), Russell 2000 -1.8%; chips (Micron, AMD, Intel) down 3-8%",
+    "10-year ended around 5.00%, a touch lower; a 25 bp hike to 4.00-4.25% is fully priced for Wednesday, with November CPI Thursday",
+    "Watchlist (3:40 PM): VNQ -0.4%; retail REITs -0.2% to -0.8% (Regency, Kimco, Brixmor); office up, SL Green +3.1%, Vornado +1.7%; JLL +1.2%; Dollar Tree -1.7%, Kroger flat",
+    "Also: oil fell ~2% to about $81; first day of 23-hour weekday trading on Nasdaq and NYSE Arca"
+   ],
+   "talking_point": "Two days of tech selling have pulled the 10-year back to about 5%, but with a Fed hike fully priced for Wednesday, buyers should still underwrite today's financing costs, which favors stable, in-place income like grocery-anchored retail.",
+   "link": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
+   "posted": "2026-12-07T21:42:35.212920+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Tech selloff deepens; Fed hike odds stay above 94%",
    "summary": "Stocks are lower again at midday as Nvidia and Tesla drag on tech, while most non-tech names hold up. The 10-year is sitting just above 5% ahead of Wednesday's Fed decision and Thursday's CPI.",
@@ -142,21 +156,6 @@
    "talking_point": "Rates went nowhere today and the Fed hike is already priced, so this week's jobs report is what moves borrowing costs before year-end; buyers who are ready to close now aren't waiting on a rate cut that isn't coming.",
    "link": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026",
    "posted": "2026-11-30T21:43:04.431547+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Stocks edge up; 10-year nears 5% ahead of Fed",
-   "summary": "Stocks are modestly higher on November's last trading day, led by memory-chip names, but the 10-year has climbed to about 4.97%. Black Friday showed fewer store visits but strength at big-box and value formats, and REITs and grocery tenants are lagging.",
-   "key_points": [
-    "Mid-morning: S&P 500 +0.2%, Nasdaq +0.5%, Dow +0.1%; Micron, Seagate and Western Digital up 7-10%; S&P is ~6% below its high after an 11%+ drop earlier in November",
-    "10-year Treasury ~4.97%, up from 4.94% Friday; most of Wall Street expects the Fed to resume hikes at next week's Dec 8-9 meeting",
-    "Watchlist: VNQ -0.5%, shopping-center REITs -1% to -1.7% (Kimco, Regency, Kite); office REITs -0.6% to -2.3%; Walmart -3%, Kroger -2.9%, TJX -2.2%",
-    "Black Friday store traffic fell 2-4% (PassBy, RetailNext, Sensormatic), but Walmart, Target, Costco and Best Buy saw more visits while department stores fell ~6%",
-    "Adobe: Black Friday online sales hit a record $13.1B, above its $12.9B forecast"
-   ],
-   "talking_point": "Shoppers are still showing up at value and big-box anchors even as total store visits slip, which is why centers anchored by grocery and discount tenants hold occupancy better than mall-style retail.",
-   "link": "https://www.retailtouchpoints.com/news/black-friday-2026-store-traffic-falls-as-shoppers-chase-deeper-discounts-ai-shopping-grows/622267",
-   "posted": "2026-11-30T16:42:52.345545+00:00"
   }
  ],
  "archive": [
@@ -209,7 +208,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-07T16:42:40.172246+00:00",
+ "updated": "2026-12-07T21:42:35.212920+00:00",
  "friday": {
   "title": "What Moved — week of Nov 30, 2026",
   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
