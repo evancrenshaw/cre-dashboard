@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "10-year slips below 5% ahead of Fed hike",
+   "summary": "Stocks are modestly higher and the 10-year has dipped under 5% (about 4.97%) as markets wait for the Fed's 2 PM decision, where a quarter-point hike to 4.00-4.25% is all but certain. Small caps and office REITs are leading; retail REITs and discount retailers are soft.",
+   "key_points": [
+    "~11 AM: S&P 500 +0.2%, Nasdaq +0.4%, Russell 2000 +0.8%; Chewy and AeroVironment up ~30% on earnings, Micron +10%",
+    "10-year ~4.97%, 2-year ~4.79%; Fed statement 2 PM ET, Chair Warsh presser 2:30 PM ET; CME FedWatch ~95-100% for a 25 bp hike; November CPI Thursday",
+    "November existing home sales fell 6.2% m/m and 14.7% y/y, per NAR via Kiplinger",
+    "Watchlist (~10 AM): office up (Kilroy +1.0%, SL Green +0.7%); Cushman +1.7%, CBRE +0.9%; retail REITs -0.2% to -0.6% (Kite, Brixmor, Regency); Dollar Tree and Dollar General -1.8%; Chipotle +4.3%"
+   ],
+   "talking_point": "The 10-year just slipped back under 5% even with a Fed hike coming today, so long-term borrowing costs aren't automatically rising with the Fed. Watch Warsh's 2:30 comments before locking any rate assumptions on a deal.",
+   "link": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+   "posted": "2026-12-09T16:47:17.303661+00:00"
+  },
+  {
    "label": "After close",
    "title": "Stocks snap two-day slide; office REITs lag again",
    "summary": "Stocks closed higher on the eve of the Fed decision, led by software and megacap tech, while the 10-year edged up to about 5.03%. Office REITs fell about 1.3-2% and retail REITs ended roughly flat.",
@@ -127,21 +141,6 @@
    ],
    "talking_point": "Grocery-anchored and net-lease names held up today while tech sold off, which is the case for necessity retail: steady demand even as the 10-year stays above 5%.",
    "posted": "2026-12-02T21:43:52.845273+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Soft ADP print; 10-year still climbing toward 5.1%",
-   "summary": "Private hiring came in a touch light, but the 10-year kept rising, to about 5.08% early in the session. Stocks rotated out of tech into defensives, and REITs and retail tenants rebounded after two weak days.",
-   "key_points": [
-    "ADP: +76K private jobs in November vs ~80K expected; October revised down to 67K. Trade/transportation added only 2K; the South led the regions (+52K)",
-    "10-year ~5.08% after the open, up from Tuesday's ~5.05% close; Dow +0.4%, Nasdaq -0.4%, S&P flat as tech lags",
-    "Macy's beat Q3 estimates (comps +1.0%) and raised guidance for a third time, but shares fell ~6% early",
-    "Watchlist (~10 AM): VNQ +0.7%; shopping-center REITs +0.5% to +0.9% (Kimco, Simon); office mixed (BXP +0.4%, Highwoods -0.5%); Dollar Tree +1.7%, Kroger +0.9%",
-    "Ahead: Fed Beige Book at 2 PM ET today, November jobs report Friday (~+90K expected), Fed decision Dec 9"
-   ],
-   "talking_point": "Hiring is cooling but rates aren't: the 10-year is near 5.1% even on a soft jobs print, so cap rates on new deals won't get relief from the bond market before year-end.",
-   "link": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
-   "posted": "2026-12-02T16:42:47.506943+00:00"
   }
  ],
  "archive": [
@@ -194,7 +193,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-08T21:43:16.522276+00:00",
+ "updated": "2026-12-09T16:47:17.303661+00:00",
  "friday": {
   "title": "What Moved — week of Nov 30, 2026",
   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
