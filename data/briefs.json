@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Fed hikes, signals more in 2027; stocks end flat",
+   "summary": "The Fed raised rates a quarter point to 4.00-4.25% in a 12-0 vote and its new projections point to at least two more hikes in 2027. Stocks fell as much as 1.4% during Warsh's press conference but recovered to finish flat, while the 10-year eased to about 4.96%.",
+   "key_points": [
+    "Close: S&P 500 flat (~7,258), Dow flat (~50,735), Nasdaq +0.2% (~24,063); Micron +11%, Nvidia +2.4%",
+    "Fed: median 2027 dot ~4.6% (up from 4.1% in Sept), with 8 of 18 officials seeing a third hike; Warsh called Q4 growth 'quite strong'",
+    "10-year down about 5 bp to ~4.96% late in the day, with the 2-10 curve at its flattest in two years; November CPI is Thursday",
+    "Watchlist (~3:50 PM): office REITs rallied (Vornado +3.4%, SL Green +3.1%, Cousins +1.8%, Highwoods +1.6%); retail REITs mixed (Kite +0.8%, Brixmor -0.5%); Kroger -1.7%, Dollar Tree -2.6%",
+    "Local: UTC was awarded a $19.5M state grant for quantum research with EPB (TFP)"
+   ],
+   "talking_point": "The Fed hiked and signaled more for 2027, yet the 10-year actually fell to about 4.96%, so long-term financing didn't get more expensive today. Plan for short-term floating-rate debt costs to keep climbing next year.",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+   "posted": "2026-12-09T21:43:06.647839+00:00"
+  },
+  {
    "label": "Midday",
    "title": "10-year slips below 5% ahead of Fed hike",
    "summary": "Stocks are modestly higher and the 10-year has dipped under 5% (about 4.97%) as markets wait for the Fed's 2 PM decision, where a quarter-point hike to 4.00-4.25% is all but certain. Small caps and office REITs are leading; retail REITs and discount retailers are soft.",
@@ -193,7 +208,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-09T16:47:17.303661+00:00",
+ "updated": "2026-12-09T21:43:06.647839+00:00",
  "friday": {
   "title": "What Moved — week of Nov 30, 2026",
   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
