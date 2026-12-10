@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "S&P 500 closes down 2.9%; 10-year eases to ~4.92%",
+   "summary": "The selloff deepened into the close: the S&P 500 fell 2.9%, the Dow 3.1% (about 1,500 points) and the Nasdaq 3%, as AI worries and the Fed's signal of more hikes outweighed an in-line CPI. Bonds caught a safe-haven bid, with the 10-year falling back to about 4.92% after touching 4.99%.",
+   "key_points": [
+    "Close: S&P 500 -2.9% (now 9.9% below its record), Dow -3.1%, Nasdaq -3%; 94% of S&P 500 stocks fell",
+    "10-year hit 4.99% intraday, then slipped to about 4.92% as money moved into Treasuries",
+    "Nvidia -5% as Huang made a third appearance before Congress since last week; Broadcom +2.5% on AI chip revenue; homebuilders weak (Lennar -3.3%); bitcoin below $48K",
+    "Watchlist (2:45 PM): CRE brokers hit hardest (Cushman -6.1%, CBRE -4.4%, JLL -4.3%); office REITs -1.1% to -1.9%; grocery-anchored REITs held (Kimco -0.1%, Regency -0.3%); Target -3.3%, TJX -3.1%, Dollar General -0.2%",
+    "Ahead: Costco reports after the bell tonight"
+   ],
+   "talking_point": "On one of the worst days of the year, grocery-anchored shopping-center REITs barely moved and the 10-year actually dropped. Investors still see necessity retail as a safe place to be, which is the story for Broad Street and the 153 corridor.",
+   "link": "https://www.wptf.com/2026/12/10/19866/",
+   "posted": "2026-12-10T21:42:26.860815+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Stocks slide ~2% after in-line CPI; yields steady",
    "summary": "November CPI came in about as expected (headline 3.7% y/y, core 2.9%), but stocks fell sharply anyway on tech and AI worries a day after the Fed hike. The 10-year is roughly flat near 4.93-4.94%.",
@@ -142,21 +157,6 @@
    ],
    "talking_point": "Rates didn't budge today even with stocks steady: the 10-year is parked near 5.1% heading into Friday's jobs report and next week's expected Fed hike, so lock financing terms sooner rather than later.",
    "posted": "2026-12-03T21:43:26.150634+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Claims hit 1969 low; 10-year hovers near 5.09%",
-   "summary": "Jobless claims fell to the lowest since 1969 and services activity beat forecasts, keeping the 10-year near 5.09% and a Dec 9 Fed hike about 95% priced. Stocks are flat to lower, with regional banks and office REITs lagging; Dollar General beat and raised but traded lower early.",
-   "key_points": [
-    "Initial jobless claims 181K vs ~195K expected, the lowest since May 1969 (Thanksgiving-week noise likely); ISM services 55.8 vs ~54.5 expected, though its employment gauge slipped into contraction at 48.9",
-    "10-year ~5.09% late morning; S&P 500 about flat (~7,400), financials down ~2% as Nvidia and crypto weakness weighed early",
-    "Dollar General Q3: same-store sales +3.1%, EPS +16% to $1.49, guidance raised at the low end; still plans ~450 new US stores this year and again in FY2027",
-    "Kroger raised its earnings outlook but expects full-year sales at the low end of its forecast",
-    "Watchlist (~10 AM): KRE -2.8%; office REITs -0.7% to -1.7% (Kilroy, Vornado weakest); VNQ flat; Dollar General -2.6%, Kroger +0.4%"
-   ],
-   "talking_point": "Dollar General is still opening about 450 US stores a year, so small-box discount demand for well-located corridor pads like Highway 153 isn't slowing even with the 10-year near 5.1%.",
-   "link": "https://www.sec.gov/Archives/edgar/data/0000029534/000110465926134075/tm2630604d1_ex99.htm",
-   "posted": "2026-12-03T16:43:20.338932+00:00"
   }
  ],
  "archive": [
@@ -209,7 +209,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-10T16:42:16.582701+00:00",
+ "updated": "2026-12-10T21:42:26.860815+00:00",
  "friday": {
   "title": "What Moved — week of Nov 30, 2026",
   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
