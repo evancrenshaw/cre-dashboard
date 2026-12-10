@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Stocks slide ~2% after in-line CPI; yields steady",
+   "summary": "November CPI came in about as expected (headline 3.7% y/y, core 2.9%), but stocks fell sharply anyway on tech and AI worries a day after the Fed hike. The 10-year is roughly flat near 4.93-4.94%.",
+   "key_points": [
+    "~11:40 AM: Dow -2.2% (~49,600), S&P 500 -1.6 to -1.9%, Nasdaq -1.5 to -1.8%, Russell 2000 -2%; VIX up ~14% to about 23.6",
+    "CPI: headline -0.1% m/m on lower gas, 3.7% y/y; core +0.2% m/m, 2.9% y/y; shelter +0.4% m/m. Atlanta Fed GDPNow for Q4 cut to 1.6% from 3.1%",
+    "Retailers: Lululemon -7% (comps -13%), Petco -17%, Birkenstock -14% on a soft US holiday start; Chewy +10%",
+    "Watchlist (~11:20 AM): CRE services hit hardest (Cushman -4.6%, CBRE -3.4%, JLL -3.0%); office REITs -1.1 to -1.7%; retail REITs held up better (Kimco -0.2%, Regency -0.6%, Simon -1.7%); Target -3.7%",
+    "Local: River City Co. broke ground Dec. 4 on a $50M riverfront revamp at Ross's Landing (TFP)"
+   ],
+   "talking_point": "Even with stocks down 2% today, shopping-center REITs like Kimco and Regency barely moved while brokerages and office names took the hit. Investors are still treating grocery-anchored retail as the defensive play.",
+   "link": "https://www.schwab.com/learn/story/stock-market-update-open",
+   "posted": "2026-12-10T16:42:16.582701+00:00"
+  },
+  {
    "label": "After close",
    "title": "Fed hikes, signals more in 2027; stocks end flat",
    "summary": "The Fed raised rates a quarter point to 4.00-4.25% in a 12-0 vote and its new projections point to at least two more hikes in 2027. Stocks fell as much as 1.4% during Warsh's press conference but recovered to finish flat, while the 10-year eased to about 4.96%.",
@@ -142,20 +157,6 @@
    "talking_point": "Dollar General is still opening about 450 US stores a year, so small-box discount demand for well-located corridor pads like Highway 153 isn't slowing even with the 10-year near 5.1%.",
    "link": "https://www.sec.gov/Archives/edgar/data/0000029534/000110465926134075/tm2630604d1_ex99.htm",
    "posted": "2026-12-03T16:43:20.338932+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Dow up, chips sink; 10-year holds near 5.07%",
-   "summary": "Money rotated out of chip stocks into defensives: the Dow gained about 0.6% while the Nasdaq slipped and the S&P 500 ended its three-day win streak. The 10-year finished around 5.06-5.08%, a few basis points higher on the day, with a Dec 9 Fed hike still about 90% priced.",
-   "key_points": [
-    "Close: Dow +0.6% (~51,257); Nasdaq -0.4% as chip stocks fell ~2.6% (Nvidia down ~2.5%); S&P 500 ended a three-day gain streak",
-    "10-year ended around 5.06-5.08%, up a few bp from Tuesday's ~5.05% and its highest close in about two weeks",
-    "Macy's fell roughly 13% on a weak Q3 outlook despite raising full-year guidance",
-    "Watchlist (2:25 PM): VNQ +0.4%; Regency +1.0%, Realty Income +0.8%, Simon -0.3%; Highwoods -0.9%; Dollar Tree +3.0%, Target +2.4%, Dollar General -1.7%",
-    "Ahead: November jobs report Friday (~+90K expected), Fed decision Dec 9"
-   ],
-   "talking_point": "Grocery-anchored and net-lease names held up today while tech sold off, which is the case for necessity retail: steady demand even as the 10-year stays above 5%.",
-   "posted": "2026-12-02T21:43:52.845273+00:00"
   }
  ],
  "archive": [
@@ -208,7 +209,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-09T21:43:06.647839+00:00",
+ "updated": "2026-12-10T16:42:16.582701+00:00",
  "friday": {
   "title": "What Moved — week of Nov 30, 2026",
   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
