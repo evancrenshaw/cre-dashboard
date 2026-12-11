@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Nasdaq +1.1% Friday, but stocks post ~3% weekly loss",
+   "summary": "Stocks ended a rough week mixed: the Nasdaq rose about 1.1% and the S&P 500 0.3% as oil fell nearly 6%, while the Dow slipped 0.3%. The 10-year eased to about 4.88%, and Fed speakers (Waller, Goolsbee) kept more hikes on the table.",
+   "key_points": [
+    "Close: S&P 500 +0.3% (~7,066), Nasdaq +1.1%, Dow -0.3% (~48,994), Russell 2000 -0.2%; for the week, S&P about -3.2%, Dow about -3%, Nasdaq about -2.5%",
+    "10-year down ~5 bp to about 4.88%; WTI crude -5.8% to ~$77, lowest since August",
+    "Fed: Waller said he backed a quarter-point hike because markets already expect another hike in January; Chicago Fed's Goolsbee said policy 'may warrant more aggressiveness'",
+    "Watchlist (~3 PM): office REITs led (SL Green +4.4%, Vornado +3.9%, Highwoods/Cousins +1.9%); retail REITs +0.4–1.5%; Dollar General +3.5%, Dollar Tree +2.9%; regional banks -1.4%",
+    "Washington: Senate advanced the House stopgap (through March 19) 85-14; final vote expected before tonight's midnight deadline"
+   ],
+   "talking_point": "Even after a 3% down week for stocks, the 10-year closed near 4.88%, below where it started the week, so long-term financing is no worse than a week ago, while the Fed keeps signaling higher short-term rates into 2027.",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "posted": "2026-12-11T21:42:49.515650+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Stocks bounce, oil drops 6%, 10-year near 4.87%",
    "summary": "Stocks are recovering part of Thursday's selloff, helped by oil falling about 6% to a four-month low, and the 10-year has slipped about 6 bp to roughly 4.87%. The S&P 500 is still on track for a weekly loss of about 3%, and no economic data is out today.",
@@ -212,7 +227,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-11T16:42:31.134854+00:00",
+ "updated": "2026-12-11T21:42:49.515650+00:00",
  "friday": {
   "title": "What Moved — week of Dec 7, 2026",
   "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
