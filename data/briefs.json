@@ -143,23 +143,25 @@
    ],
    "talking_point": "A soft jobs print knocked a few basis points off the 10-year, and money is rotating into grocery- and discount-anchored retail, the same necessity profile as the Broad Street Food City project.",
    "posted": "2026-12-04T16:42:30.976305+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Stocks end flat; 10-year holds near 5.08%",
-   "summary": "The S&P 500 closed essentially flat and the Nasdaq edged up as chip and cybersecurity stocks rebounded, while bitcoin's slide and a weak Salesforce outlook weighed. The 10-year finished about unchanged near 5.08%, keeping a Dec 9 Fed hike firmly priced.",
-   "key_points": [
-    "Close: S&P 500 +0.1% (~7,406), Nasdaq +0.3% (~24,773), Dow -0.2% (~51,157); chips +3.9%, cybersecurity names +10-14%, financials -1.1%",
-    "10-year ended around 5.08%, roughly flat on the day after this morning's record-low jobless claims",
-    "Salesforce fell about 10% on a soft outlook; bitcoin dropped roughly 9-12% to near $52-54K, dragging crypto stocks",
-    "Watchlist (2 PM): regional banks KRE -2.1%; office REITs -0.5% to -1.7% (Highwoods, Cousins, Kilroy weakest); VNQ flat; Kroger +1.9%",
-    "Ahead: November jobs report Friday morning, Fed decision Dec 9"
-   ],
-   "talking_point": "Rates didn't budge today even with stocks steady: the 10-year is parked near 5.1% heading into Friday's jobs report and next week's expected Fed hike, so lock financing terms sooner rather than later.",
-   "posted": "2026-12-03T21:43:26.150634+00:00"
   }
  ],
  "archive": [
+  {
+   "title": "What Moved — week of Nov 30, 2026",
+   "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
+   "key_points": [
+    "10-yr Treasury ~5.08–5.09% (Dec 3); S&P 500 ~7,406, roughly flat on the day",
+    "Fed funds futures: ~97% odds of a 25bp HIKE on Dec 9 (range now 3.75–4.00%)",
+    "ISM services 55.8 vs ~54.5 expected (beat); ISM mfg 55.4, prices cooling to 70.2",
+    "Black Friday online $13.1B (+11.1%, Adobe); in-store sales +3.8% (Mastercard)",
+    "The Children's Place closing all ~495 stores, incl. Hamilton Place; gift cards end Dec 12",
+    "Hamilton County eyes Rossville Blvd investment under new federal opportunity-zone designation",
+    "Next week: Fed decision + dot plot Wed Dec 9; November CPI Thu Dec 10"
+   ],
+   "talking_point": "With the 10-year above 5% and the Fed set to hike, deals that pencil on in-place income — not refinance assumptions — are the ones getting done; necessity-anchored retail fits that bill.",
+   "posted": "2026-12-04T11:50:38.703529+00:00",
+   "kind": "friday"
+  },
   {
    "title": "What Moved — week of Nov 23, 2026",
    "summary": "A whipsaw holiday week: an AI-led tech selloff (Nasdaq down 4%+ intraday Wednesday) was mostly bought back, and futures pointed sharply higher into Friday's half-day. Data ran hot — Q3 GDP was revised up to 4.3% and core PCE hit 3.3% — locking in odds of a Fed hike on Dec 9. Consumers look sturdier than sentiment suggested, while Children's Place's full liquidation puts more small-box space back on the market.",
@@ -209,20 +211,20 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-10T21:42:26.860815+00:00",
+ "updated": "2026-12-11T11:46:13.743607+00:00",
  "friday": {
-  "title": "What Moved — week of Nov 30, 2026",
-  "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
+  "title": "What Moved — week of Dec 7, 2026",
+  "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
   "key_points": [
-   "10-yr Treasury ~5.08–5.09% (Dec 3); S&P 500 ~7,406, roughly flat on the day",
-   "Fed funds futures: ~97% odds of a 25bp HIKE on Dec 9 (range now 3.75–4.00%)",
-   "ISM services 55.8 vs ~54.5 expected (beat); ISM mfg 55.4, prices cooling to 70.2",
-   "Black Friday online $13.1B (+11.1%, Adobe); in-store sales +3.8% (Mastercard)",
-   "The Children's Place closing all ~495 stores, incl. Hamilton Place; gift cards end Dec 12",
-   "Hamilton County eyes Rossville Blvd investment under new federal opportunity-zone designation",
-   "Next week: Fed decision + dot plot Wed Dec 9; November CPI Thu Dec 10"
+   "Stocks: S&P 500 down about 3.4% through Thursday, its second weekly loss in a row; Thursday alone was -2.9% (Friday's close not yet in)",
+   "Fed: +25 bp to 4.00–4.25% (second hike this year); the dot plot leans toward two more hikes in 2027",
+   "10-yr Treasury near 4.89% early Friday; the 2s10s spread is about +15 bp, its flattest since late 2024",
+   "Nov CPI 3.7% y/y (in line), -0.1% m/m on cheaper gas; core 2.9% y/y, a 5-month high",
+   "CRE: lenders and brokers expect cap rates to rise, slower 2027 deal volume and more recapitalizations and forced sales",
+   "Chattanooga: Standard Communities and the Chattanooga Housing Authority broke ground on Joyfield Active, 199 senior units ($74.1M)",
+   "Next week: PPI on Tue 12/15 and November retail sales on Wed 12/16"
   ],
-  "talking_point": "With the 10-year above 5% and the Fed set to hike, deals that pencil on in-place income — not refinance assumptions — are the ones getting done; necessity-anchored retail fits that bill.",
-  "posted": "2026-12-04T11:50:38.703529+00:00"
+  "talking_point": "The Fed hiked again and expects two more hikes in 2027, so waiting for cheaper money is no longer a plan. Owners with 2026–27 maturities should price their deals or refinance at today's rates, and tenants have more room to negotiate.",
+  "posted": "2026-12-11T11:46:13.743607+00:00"
  }
 }
