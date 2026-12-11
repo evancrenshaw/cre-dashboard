@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Stocks bounce, oil drops 6%, 10-year near 4.87%",
+   "summary": "Stocks are recovering part of Thursday's selloff, helped by oil falling about 6% to a four-month low, and the 10-year has slipped about 6 bp to roughly 4.87%. The S&P 500 is still on track for a weekly loss of about 3%, and no economic data is out today.",
+   "key_points": [
+    "~11:30 AM: S&P 500 +1.1% (~7,122), Nasdaq +1.6%, Dow +0.7% (~49,486), Russell 2000 +0.4%; VIX down ~9% to about 23.8",
+    "10-year ~4.87%, down about 6 bp; WTI crude down ~6% to about $77 after a House vote to limit the Iran war and Netanyahu's removal as Israeli PM",
+    "Costco Q1: comparable sales +11% (+7.7% excluding gas and currency), beating estimates; management said storm and stock-up buying gave a small boost",
+    "Watchlist (~10:40 AM): CRE brokers rebounded (Cushman +3.7%, CBRE +3.4%, JLL +3.2%); office REITs +1–3% (SL Green +3.2%); retail REITs +0.5–1.5%; Dollar General +3.6%, TJX +3.6%; regional banks -0.8%",
+    "Still ahead: Fed's Waller (2:00 PM) and Cook (2:15 PM) speak; federal funding runs out at midnight while the Senate takes up a House-passed stopgap"
+   ],
+   "talking_point": "With the 10-year back near 4.87% and oil sliding, today is a reminder that rates can move against the Fed's message. Buyers and owners should keep their financing quotes current instead of waiting for a cut that may not come.",
+   "posted": "2026-12-11T16:42:31.134854+00:00"
+  },
+  {
    "label": "After close",
    "title": "S&P 500 closes down 2.9%; 10-year eases to ~4.92%",
    "summary": "The selloff deepened into the close: the S&P 500 fell 2.9%, the Dow 3.1% (about 1,500 points) and the Nasdaq 3%, as AI worries and the Fed's signal of more hikes outweighed an in-line CPI. Bonds caught a safe-haven bid, with the 10-year falling back to about 4.92% after touching 4.99%.",
@@ -130,19 +144,6 @@
    "talking_point": "On a day tech fell hard, grocery and discount tenants and the REITs that own their centers finished higher, and the 10-year eased a bit. That's the necessity-retail case in one session, and it's the same tenant profile as Broad Street and the Highway 153 corridor.",
    "link": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04",
    "posted": "2026-12-04T21:42:50.320705+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Payrolls fall 6K; 10-year slips, tech sinks",
-   "summary": "November payrolls unexpectedly fell by 6,000 against a +90K forecast, pulling the 10-year back to about 5.03% from 5.08%. Tech is selling off on Nvidia and OpenAI worries while retail REITs and grocery and discount tenants rally.",
-   "key_points": [
-    "Jobs: payrolls -6K vs +90K expected; October revised down to +144K; unemployment dipped to 4.0%, partly from a shrinking labor force",
-    "10-year Treasury ~5.01-5.04%, down 4-6 bp on the day; swaps still fully price a 25 bp Fed hike next week but fewer hikes in 2027",
-    "Late morning: S&P 500 about -1.1%, Nasdaq -2.2%, Dow roughly flat; chips hit by a report Nvidia may delay its 10-Q and a WSJ report that OpenAI is behind Q4 revenue targets",
-    "Watchlist: VNQ +0.7%; retail REITs mostly up ~0.3-1% (Realty Income, Simon, Brixmor); office REITs down ~1% (BXP, Vornado, Kilroy); Kroger +5.4%, Dollar General +3.1%, Dollar Tree +2.6%"
-   ],
-   "talking_point": "A soft jobs print knocked a few basis points off the 10-year, and money is rotating into grocery- and discount-anchored retail, the same necessity profile as the Broad Street Food City project.",
-   "posted": "2026-12-04T16:42:30.976305+00:00"
   }
  ],
  "archive": [
@@ -211,7 +212,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-11T11:46:13.743607+00:00",
+ "updated": "2026-12-11T16:42:31.134854+00:00",
  "friday": {
   "title": "What Moved — week of Dec 7, 2026",
   "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
