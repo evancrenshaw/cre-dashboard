@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-13T05:12:27.055096+00:00",
+ "updated": "2026-12-13T07:20:46.747868+00:00",
  "items": [
+  {
+   "title": "Regulators Finalize Bank Capital Rule With Mixed Results for CRE Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3FJS0xMYXJVQlBfNHpuaEtQWkh0TWNYeE0wOGRPaWhpQk1ya3RtMDBJMjNPdUhmYVZod0RVMDhnNnV5VjJzanJtanJSTmUtVkJ0U2gzSzFKQzh2b1RULTNBWXNjTjlXNGVSVEpnWkUtTGtjencza1dsZnVMMnlDS0FHS0VHRVMwOEZlUnhNX1paSDJVVXhPSEYwQTBzOFdENTlVY3Fsbw?oc=5",
+   "source": "Globest",
+   "published": "2026-12-13T06:18:29+00:00",
+   "tag": "CRE"
+  },
+  {
+   "title": "Part of empty store which closed nearly two years ago could become a 24-hour gym",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVEJ1VngwMkxwb2dya3dHcWdvc0t5bTNOeElDTTRFVTdvRWdNOC02OEJlQjhDcGUyZ3FSTC1pSDZUTlFYVVE5NlgxUWU4NHpRSmFkaEN2THVqanBnaGRFSHUxSklWWEhyVHd2MmhRWlBLRnRyNmRkYmtUZEhKMThnYQ?oc=5",
+   "source": "EDP24",
+   "published": "2026-12-13T06:00:00+00:00",
+   "tag": "CRE"
+  },
   {
    "title": "Wells Fargo\u2019s 2027 Playbook: AI Leverage Hits Dot-Com Extremes as Wall Street Bets on Another Bull Market",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWV6YjBaWkZLd0I3QWkySHNpby1WNG5oSElJQXBJSGJZQU5SYmZDVWtyMkl1NGRRUVJvZE9SaHNud2ZxTUkzcm94ckxrVXBnWlJfSUsyQUNkUjlDcWsxRWU0YWQ0eUYtLWxxMTFWTUFfWk56R3NrVVNOU3ZlRUdzRnJxbll0U2MxNGc?oc=5",
@@ -23,10 +37,38 @@
    "tag": "Local"
   },
   {
+   "title": "U.S. retail sales fell 0.6% in July, HedgieMarkets reports",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43T19MTFIzOV81dUQ0UmJ6UUZxa0dlS0V1LWJrM1ZRbFBhM0tCX3ducm9ieTRRSE9KUzlya0FKZTBwcUxPek5kZlotZnJ1TFdFLUE?oc=5",
+   "source": "Digg",
+   "published": "2026-12-13T04:32:31+00:00",
+   "tag": "Business"
+  },
+  {
+   "title": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWU9LVE9IbENwQ3E1b21vLTNXOHZTcDFBejN3LUVoenU2YkNFNmxTZmdTdkg4TUJETDRETUNyWU41OFpjdGI1UGxVQ01iVmdpRkxDN25hcGhYUGhPRWtBb0FnSXlpeldpTWU2ZGw1VnE2SWhOVjJrUXV0UDF0MXppRW5NMXlqQUFzejBDazNhZHZvbXhQaEtVSWhOQTJIQQ?oc=5",
+   "source": "AP News",
+   "published": "2026-12-13T04:19:40+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "The Week Ahead: US November PPI and Retail Sales Due Back-to-Back, Micron and Oracle Earnings and 'Triple Witching' to Hit",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXhoTmR0anZoaEVtWG8zMGZ3OGdEdS1KbFh6NXU4RHRGMlRuSmJxcHhrNVZKOUp6dXpaeGdyWnV0RWNEcjVrazlEeFFmakVwUzNTczhnSGVnOGw3b0ZvWGRUUk0yblFZN0RTc0hkSFNMOERoRzNQVy0tT2RxWnEwQXVRQWlBcXE2TFZOR1l2cU1nb19IRmpGclFyM2taa0hMNEtVRHZiRHpMd1FTclNzWTdfY3Radlc0Tmd4X2ZGeHB6Q1FCc1hqR1RJRmJOWDg?oc=5",
+   "source": "TradingKey",
+   "published": "2026-12-13T04:07:25+00:00",
+   "tag": "Business"
+  },
+  {
    "title": "XRP Maximum Drawdown Exceeds 80% in This Bear Market: Is It Time to Buy the Dip?",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0kyTXBpQ2UtcENzWUtpUVRFbTFobWhXcGVmNUhfTllqNlZiRERSX245ZzlZNHo3RU5oQkxYNHRBdmR1dHdCdWpNcTdHOEVzMjBxUkxDejk0TWRyTHhfeEJaQmc2UXlHREhUNDBUcExNaTFxaTZoc2dZSFBPRlN5V096ZnVKeUdyU2N0UHE1bGxNOTllNVhpZW9PaEdfc1BXNEFZNkxGX3o?oc=5",
    "source": "TradingKey",
    "published": "2026-12-13T04:05:57+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "Fed Raises Rates to 4.25%, Signals Two More Hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTZ2picW5vcUs4LU8ydXRWQVFIWDh4U24yUU9tdkhzNGhhQVRveHlyUi1GcWhMclFGdnc2cjNiQVBNU3NyUnZuTzRUdm5WOGZ5elh1YmJRMmlZRWFvZFN6NVg4aTJ2TzNsN0xCMkVPTHcyOVpaVXZmVQ?oc=5",
+   "source": "KuCoin",
+   "published": "2026-12-13T03:28:39+00:00",
    "tag": "Finance"
   },
   {
@@ -44,6 +86,13 @@
    "tag": "Finance"
   },
   {
+   "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MFF5Wk0zeDdELVh3SGV4VDFMYkZsdnVpWklKOGpoUWxrMGVzOEVoM0RGcHRoNDNweHc0VFhhZXJvQzJORThIN0Q3SVdWTlFNblZBNklCSjNVZTYtYW9TM1hrb2daSl9OWFBBOU9ieE5R?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-13T02:37:00+00:00",
+   "tag": "Finance"
+  },
+  {
    "title": "Covenant Hoops Teams Drop Loses At Home",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX09DSUpTWmZRQk5kLVdtc1BpWWFGN0dUdmpfbXI5bkFQME00SHhyWTNreWZaZGZaaFpCWE1DR1NBMk9iR1pxWDF5REhNNVJrbVBqcTY0YXZ2cGZtbTNpcEVmNDdRMklkc1FvdkR5SDYtcGY1eGZleGk1OWV5R2pleXJmeGxOMDg1UndBSFRrUXQ3RXgyM2c?oc=5",
    "source": "Chattanoogan.com Breaking News",
@@ -54,7 +103,28 @@
    "title": "Moc Wrestlers Drop Two At Boilermaker Duals",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQkY0STVjRkY0ZV9udnpLcThvUE00cnhJcEJlbVliWWdRb29IZ3JxMVRuR05ieERwS3hFNk5LRDNiUjF4TlhSLU1vUEw1bktHd1RtT3BhVU9DNUd3Z0NldTFGRjNFTUFtb1RFOU1nNm5FS2JaQmxiWWtpQTN2WFZHSlFkMVV1SUlOY05ta2k0bmZHVVU?oc=5",
    "source": "Chattanoogan.com Breaking News",
-   "published": "2026-12-13T02:28:34+00:00",
+   "published": "2026-12-13T02:29:09+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Savoie Charges Up Leaderboard In Third Round Of Q-School Final",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUl8tem9mTjAxMWVJTk4zbGpYUFBTVUxfODZrZ09WTnJwSUhuNi1hRHVxam1nbzlvLWsyN1VqOEkyQTVnb0FSZlIwb1V0c0JiY09mM0NrckdxZjV5M1NjTXlwamh3MGJmeFp5S0ZvWVpwbU1kdGlUaUtJck43WGlWTEtjWUY2bm16VEhxOEZxM3FnbXM0?oc=5",
+   "source": "Chattanoogan.com Breaking News",
+   "published": "2026-12-13T02:25:07+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "David Carroll: \"Well Done, Ole Pal\"",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS1Bqbl9Ea2VscTJUcm9BY2k5WTVFMEM0NzVialQwSi1GMTRZOHdOc2FTbUFTSXNJc0ZwWjJaOERnbU9fV19kY1hLVFJaM2VBSVBSSnlXSjB1M29TTW55ZURhdzhqRG1jS0U1UENaSTE4MmJMaDhENmduWWJLQUVrS19jblZTZ1oxbFVz?oc=5",
+   "source": "Chattanoogan.com Breaking News",
+   "published": "2026-12-13T02:15:04+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Ranvier eager for enhanced role should Vols and Hawkeyes play a low-scoring game",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkdqckFaTnBlVzgtQTREVGJfSTZfU3dxbGJIekdnc2pYV0tkZTlLVXFBQWJtX2I3dVI1WWpXN3R4RGpLOU5HbFpabzZhUXkyQ3llT29VSE1JbV9aUl8wOFluNkR4MjRjQXZvRTltd2lpRmpBWDRsRjRVWDFtcU1tODBmdVJPVGZJWnlEbzNsZjZDc0tBZ0ZwUnFJWTltaDNzSFhQaTdOZVZYdWs2VFg0aWxyTXpOQk1uSFkzaTh5TnFNVjlBUlQxTQ?oc=5",
+   "source": "Chattanooga Times Free Press",
+   "published": "2026-12-13T02:15:00+00:00",
    "tag": "Local"
   },
   {
@@ -63,20 +133,6 @@
    "source": "TechGraph",
    "published": "2026-12-13T02:14:28+00:00",
    "tag": "Finance"
-  },
-  {
-   "title": "David Carroll: \"Well Done, Ole Pal\"",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS1Bqbl9Ea2VscTJUcm9BY2k5WTVFMEM0NzVialQwSi1GMTRZOHdOc2FTbUFTSXNJc0ZwWjJaOERnbU9fV19kY1hLVFJaM2VBSVBSSnlXSjB1M29TTW55ZURhdzhqRG1jS0U1UENaSTE4MmJMaDhENmduWWJLQUVrS19jblZTZ1oxbFVz?oc=5",
-   "source": "Chattanoogan.com Breaking News",
-   "published": "2026-12-13T02:12:04+00:00",
-   "tag": "Local"
-  },
-  {
-   "title": "Savoie Charges Up Leaderboard In Third Round Of Q-School Final",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUl8tem9mTjAxMWVJTk4zbGpYUFBTVUxfODZrZ09WTnJwSUhuNi1hRHVxam1nbzlvLWsyN1VqOEkyQTVnb0FSZlIwb1V0c0JiY09mM0NrckdxZjV5M1NjTXlwamh3MGJmeFp5S0ZvWVpwbU1kdGlUaUtJck43WGlWTEtjWUY2bm16VEhxOEZxM3FnbXM0?oc=5",
-   "source": "Chattanoogan.com Breaking News",
-   "published": "2026-12-13T02:11:24+00:00",
-   "tag": "Local"
   },
   {
    "title": "PHOTOS: Red Bank Christmas Parade",
@@ -107,17 +163,17 @@
    "tag": "Finance"
   },
   {
-   "title": "Air Canada (AC.TO) Stock Price, News, Quote & History",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1idV9XSG5tNEdETW8xOURoMHNNMkE1XzZWM2lDdjc1d1JoWVh6bHBBYl9jV3dEd0RjVTdHdHlDV05jTHlMV3N3a3ZBeUxnWUtZNS1F?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-12T23:55:05+00:00",
-   "tag": "Finance"
-  },
-  {
    "title": "Tanger (SKT) Stock Still Looks Reasonable Despite Its 153% Five Year Run",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFgxZEFZb0NwLVFOLTdZY24wWEtEUHRmY1hvam9sU3JKX083YlN4YVBLX1h1QVhBUURMU0tXRUVLaVJkekhZOHJZM3R3YlJubmxSZGJUNXhUTUVRWDZFaDNMZGVFclFjUnJNaGpCRktwTUJ6bDRwNDNPX09MZTNRWGlfbnVrdE83cXlTZUVNYXI2dWNxd1N5Uw?oc=5",
    "source": "Yahoo Finance",
    "published": "2026-12-12T22:14:27+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "Origin Bancorp (OBK) Stock Could Trade Below Fair Value Today",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFNKMEU0SC1SRFZpOU5QRlhDUVpvU2h2TDl3MzBUMTlqcV9rLTY2TnN1aG55dTlZMEFNMmxHVFI4YkViT2ZOcUNnSDdzVmpMN1ZlVEYtdWVSTl82UThmY1pjTVVIME8xaXBkZ1NJTXM0ckZVNURSOVVXZURCczdSdUE5b2ZVbnU0a1RsSVVwNHpmZXdEOXBta25sdw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T22:13:58+00:00",
    "tag": "Finance"
   },
   {
@@ -164,7 +220,7 @@
   },
   {
    "title": "Korean stocks face AI investment test as Oracle and Micron report earnings",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWTRIcHlwa1ZCaDNGRC1GUnlHbFdqX2FiZ1FkcHJZYi16WVFlRk5JX3NpZEV6bkkzRXBiSFYzbWE2ZWFzSEc3WUVXaGF3ZndDT0xLQjZwcE44ZDNWOGx2b01XdTRyWGE2UWp0TEM4WFJxODJhMGNNcUpnSDF2RzhoZtIBlAFBVV95cUxQQmFFNF9zcGNQN0NvS1BOM1BJYVN2eVVXck5xMTVLbmgxWl9UWkFTQktFalAyak1FTEV6NndSY0VTNER5VF9MRGQwR2lYOW1qbUozaHpyMGlKRTBPU1FoQUpueVVQNFBMWmlyRGNJQ1FlWnVnVlgtNHJVcS1kUEV4UVgyUVVudjVKV3Nqd0FNS2V1eFpk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmFFNF9zcGNQN0NvS1BOM1BJYVN2eVVXck5xMTVLbmgxWl9UWkFTQktFalAyak1FTEV6NndSY0VTNER5VF9MRGQwR2lYOW1qbUozaHpyMGlKRTBPU1FoQUpueVVQNFBMWmlyRGNJQ1FlWnVnVlgtNHJVcS1kUEV4UVgyUVVudjVKV3Nqd0FNS2V1eFpk0gGUAUFVX3lxTFBCYUU0X3NwY1A3Q29LUE4zUElhU3Z5VVdyTnExNUtuaDFaX1RaQVNCS0VqUDJqTUVMRXo2d1JjRVM0RHlUX0xEZDBHaVg5bWptSjNoenIwaUpFME9TUWhBSm55VVA0UExaaXJEY0lDUWVadWdWWC00clVxLWRQRXhRWDJRVW52NUpXc2p3QU1LZXV4WmQ?oc=5",
    "source": "Chosunbiz",
    "published": "2026-12-12T21:00:00+00:00",
    "tag": "Business"
@@ -175,13 +231,6 @@
    "source": "www.equiti.com",
    "published": "2026-12-12T19:19:38+00:00",
    "tag": "CRE"
-  },
-  {
-   "title": "Poll Results - Chattanoogan.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EcmlrOTZDUmQtVm1PSl9xVFRvYjgzbHhrMWlrVE1DczV4TkNWYlFHaTZoNXFnSzNLazV2VDViNXVWNmVmQzNaYk9vRmpaeDFHOTlQeWs4cV9MZw?oc=5",
-   "source": "Chattanoogan.com Breaking News",
-   "published": "2026-12-12T19:08:23+00:00",
-   "tag": "Local"
   },
   {
    "title": "How The Fed's Rate Hike Could Affect Wallets In MD",
@@ -195,6 +244,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHZ1Ym1zWDhwaGQ2Q2lyX1JKbW9Wc2o1Wkx5RV9Pc0RhS2JlVllTY0owMDBFQndsWDZCdnhQM3NvUGhidjlPREMtTG5LT21KWU5zQWVyWFRBWGhlOVZaaWFvbnZRdGFHbk9DbjN4SVk5Y2d2MklHdnJ6ak9uY1VsMUpYN3lPcG00N21SY2VYNlVmR0xNaUVwbUVQbkExQ1B4VHZ1a2hwRmo2dw?oc=5",
    "source": "Chattanooga Times Free Press",
    "published": "2026-12-12T19:00:00+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Poll Results - Chattanoogan.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZSVdEZVVyakhUblFuUV9oZGpncVFiRnRlbFdJUlVPRnhXZHBPalZjcXh6VXhHNVhXNk1jc0NhRmNfNGp0QjhMMmhGeWJJZVBUc2d0elo0N3NnUQ?oc=5",
+   "source": "Chattanoogan.com Breaking News",
+   "published": "2026-12-12T18:42:52+00:00",
    "tag": "Local"
   },
   {
@@ -235,13 +291,6 @@
   {
    "title": "City, county to hear presentation on Chattanooga Company plans next week",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkZ3T2lXdGQ4REg4aUNhM2pWLWhzdWJzdWdxczFqTFZ0Y1hsRm5wQndXMWlfWXpiU3VxMG8wUDNLRWloWVU5RGo2eUhYaG5tOG9aMjBUR3k2OU1HRGxMVzJiLWMyT25LRFFJd0hpMURNeng4VUdhYkJxSmJRZHI0ZTMyOE01T3lFdWptUkJPay1jbHExYUlDNWxtbVlQRmdBakJsMG9Wd05paFBwZ0hz?oc=5",
-   "source": "Chattanooga Times Free Press",
-   "published": "2026-12-12T18:00:00+00:00",
-   "tag": "Local"
-  },
-  {
-   "title": "Ranvier eager for enhanced role should Vols and Hawkeyes play a low-scoring game",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkdqckFaTnBlVzgtQTREVGJfSTZfU3dxbGJIekdnc2pYV0tkZTlLVXFBQWJtX2I3dVI1WWpXN3R4RGpLOU5HbFpabzZhUXkyQ3llT29VSE1JbV9aUl8wOFluNkR4MjRjQXZvRTltd2lpRmpBWDRsRjRVWDFtcU1tODBmdVJPVGZJWnlEbzNsZjZDc0tBZ0ZwUnFJWTltaDNzSFhQaTdOZVZYdWs2VFg0aWxyTXpOQk1uSFkzaTh5TnFNVjlBUlQxTQ?oc=5",
    "source": "Chattanooga Times Free Press",
    "published": "2026-12-12T18:00:00+00:00",
    "tag": "Local"
@@ -322,6 +371,20 @@
    "source": "Chattanooga Times Free Press",
    "published": "2026-12-12T17:00:00+00:00",
    "tag": "Local"
+  },
+  {
+   "title": "Santa",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzbkNTSV9OZ0ZQdmRYbThpd1VEOHRQRFhKTndINWVnaXJKUVZOQ2x0Y2MwemZ6d1lldEY4WlZ3MDcxbXRFVmpIZUhvcU1GR1hWSDRxamZQajJ1OExIc1hRcmNMa1BNdjg?oc=5",
+   "source": "Chattanooga Times Free Press",
+   "published": "2026-12-12T16:55:00+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczN3MHVQbUlkZXdFTlBaQ1ZZZ1dSQlQzNklwQm9zTUJtMDV6dGJuNmNXTF9JSWxQX0I2YVhEcXRpQ2k2X2hWY082V01zc1RVd3BUUEtqUUViVExrTWN4dThEV2dlWTlYMFEtbHZ5V3ExSkl3WENwZExuZlhaUDFfMzdYQ3JsZldxTDdaa2h0aFNVekhZS29YTWtrUTZZUQ?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-12T16:32:02+00:00",
+   "tag": "Finance"
   },
   {
    "title": "Buy now, pay later: Convenience or debt trap?",
@@ -464,13 +527,6 @@
    "tag": "Local"
   },
   {
-   "title": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPak1Fa3ZSM0h2V0N1V0l4cWF3MUctcC1qTUs2MV9DYlFwWGFqZ0Y4c2h3aDFNbjNmLUNrXzFGVm5kc0w0cjBnRFJpbEJHa0xabXZnbjNsVE9rRGlZUzRtV0RrQnVsWU5FSF96X3A1ZzZMWkpZLUsxOGJhVGNaLWh2NnNVUUEtV3lwMGRTWHZWZTRpQmRlNm94RjVHU1Zhb1RHYkZqTEhkRkJEMzRST2I0cV9zUXRvQ0M4WkxKaUNQUnB5MThOaGl5REthTGNocVk?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-12T14:00:00+00:00",
-   "tag": "Finance"
-  },
-  {
    "title": "PHOTOS: Cleveland Girls End Historic Bradley Central Win Streak",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjQ2V3lPalRHN2lhZWhNMi0tS1hBQlcwVDZWdWYtRFptZGFjWjV3UFFDN0Q1eWM1cUpaWFBybXR2WFFxV3IzeGRtZEhwUzlMTXFSSU4wdlRmXzVZbWY0VE05SHB4YmhjbU9zbWhQbmc5MFM4dEZYNWZjSXNiQnVtaHBucW41NWhhSFhLSGFqTGE?oc=5",
    "source": "Chattanoogan.com Breaking News",
@@ -504,62 +560,6 @@
    "source": "Wisevoter",
    "published": "2026-12-12T13:34:00+00:00",
    "tag": "CRE"
-  },
-  {
-   "title": "Opinion: The next stock-market winners are already revealing themselves. Here\u2019s where to look.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmpRbWxDZUdBR3Rka3lQeW1ZRFFkQ0NOMlp0SGJxMk5SandOSGF3SEtDdkQzUFAzYndIUHc0YVVVaXlUck93ZDNReTByLWFqcFRlcGpNbHRjdFRuYmNyNHZBWmhaOC0zbjh6RlBnS25SMnNkcUg1WGloM3BiNG1MMFhuOVJhZzdRUEFoanB6SGJIdnMxWFBERW1qRHZRQ29hVFR4ZEVGVjN5NUIzRlBhYzd5SGp5cTl1LTZKWkw2TUc5bjg?oc=5",
-   "source": "MarketWatch",
-   "published": "2026-12-12T13:30:00+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Apotex Health Corp. (APTX.TO) stock price, news, quote and history",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oUU5zNTd2dU5hMWEyT3hxd09lMHFWZHdaVktWTmo3ZDhNamZ6b05FUF9XSFY3Q3l6STladFptcUxrQjBvWklEZFp6ci1CaE1XZW1KV1hB?oc=5",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-12T13:22:26+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Three U.S.-U.K. partnerships accelerating fusion commercialization - American Nuclear Society -- ANS",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnJZUjBuSnR4Q29mQ3lxSDU4OXd1bXExdV9BRmxmTkU3NHVjLU82RHhlcXVacGtyTGUxOXpKbzlFcGtseFVwRFB5NHJDQS1qWXl0SDJsVEJFRGk5NTh4cWhab2R4eTk2Q0VTV0ZUaVYwSzZFNUxVUjl5RnE2MjJxSnNNZWp6bktMSWZUNHFGbjVyaVV4NTBiN0p2M1h1N1ZiTGc?oc=5",
-   "source": "American Nuclear Society -- ANS",
-   "published": "2026-12-12T13:19:24+00:00",
-   "tag": "Local"
-  },
-  {
-   "title": "ANA Holdings (TSE:9202) Stock May Trade At A Discount On Earnings",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc3lQUW8ybFQ4ZHdGSmVPWWd2Q0FYaEZTRUQ0MXVzOFJocUMwSlRGTzhGMXRtdnk2V1hDZUh6bEIxWVVBNm85bmxpZ0RGajBVZW1EVnZBQ2h1R0NtR2VXbnRkTThSTVVVYVl6ZDk0aUVoWkdsQkdjaWFrTXdMMHlkS3BiRTlRUjNkeTVpdkFEbUJCMktVRTlj?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-12T13:13:20+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "After avoiding bankruptcy, J.Jill slashes store openings",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNjBMaEh3MkZ4NEtwekxULUpLb1BUTVkwMTZhSkNpa0x4RlVIcEI1RGdVZXppSXdPZElWUjBoTmlRQnFtbUJUdF8yRi1sS2xISUZDX3MySS16U0FEcTRmOE9qZE5XUmhtU3dLZXNB?oc=5",
-   "source": "TheStreet",
-   "published": "2026-12-12T13:07:00+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "When business, family and real estate intersect",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGhUQWFfWXhiRjFSTGFfOGt2ZHdYa3pYNmdaMWJYa1FaRnJONElyMWFkV2J0Ymx4cVNpTk5sZ3Fqcl8xN1ZmVGNFVnRPbkdBanhpcjlFSXNYZ3lRWlY3VzYwOVpMc2FtaF84ZkdPZTFWOEVhcmxPUWlReTMyQjFYcnozWnQzMDZTcW5vVFZB?oc=5",
-   "source": "Orange County Register",
-   "published": "2026-12-12T13:00:07+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "The stock market is losing its most important asset. Investors should be worried.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGtJeDBxUW9jRUYxaHQyVDE4U1NLVzJJNDB5Qlk1czhtLVprQzNTUjNuX0cyVUp2ODhxZW9jZFozX19NYUl0T2FhQ0tUaXd4WXlxSXhJalExdUhBb1k4Ml82OWhLVTgyOFdaOGM3S25aUzdzVXIxZHlvVzVIUDhHbW9SMl91X1VBakxNNEJSMmRyQ1JyWEptbWF3OTVnZkJTY1VhSWdHWHpTRmxmYUhZZ3FMZ3JpbTM2OVZsakk1cC16aFRDLW96NThkYVBGOW13dFE?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-12T13:00:00+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Paul Deal Obituary | 2026",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxSE1kTjAzV1ZsbXVkdnJDXzJRUUhtbHl6dFprRmpSN3ZCd29YWTZEQ2tQTXcxeHJKX0ZfQ1J5dVg2QVZuaUNqVEZjZF9RcXBwc25WcWJiZzN0UFk0YnE5cGEzbXVWOFJmYW5wM1BfblNGTnQwaWc?oc=5",
-   "source": "Chattanooga Times Free Press",
-   "published": "2026-12-12T12:49:06+00:00",
-   "tag": "Local"
   }
  ]
 }
