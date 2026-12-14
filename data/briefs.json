@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Early rally fades; stocks close down about 1%",
+   "summary": "Stocks gave up the morning rebound and closed lower, with the S&P 500 down about 1.2% as tech and bank stocks slid; banks have now fallen 11 sessions in a row. The 10-year eased to about 4.86% by midday, and CRE brokerage stocks fell 1.5–4% while net-lease and grocery-anchored names held up.",
+   "key_points": [
+    "Close: S&P 500 -1.16%, Nasdaq -1.18%, Dow -1.01%; Nasdaq had been up as much as 1.4% early. Meta, Nvidia and Apple fell 2%+, JPMorgan -3%",
+    "10-year ~4.86% at midday, down from ~4.90% Friday (closing figure not yet reported); WTI near $78",
+    "Watchlist (~2:55 PM): Cushman -3.9%, JLL -3.6%, CBRE -1.4%, regional banks -0.9%; REIT index +0.5%, Realty Income +1.0%, Kroger +1.4%, TJX +2.4%; Chipotle -6.5%",
+    "Local: Cleveland, TN commercial building permit values more than doubled in 2026 (Times Free Press)",
+    "Ahead: Oracle results after the close; PPI Tuesday, November retail sales Wednesday"
+   ],
+   "talking_point": "Even on a down day, net-lease and grocery-anchored landlords held up while brokerage stocks sold off, so investors still trust necessity-retail income more than they trust deal volume.",
+   "link": "https://www.tipranks.com/news/u-s-market-closes-lower-as-comeback-rally-fails",
+   "posted": "2026-12-14T21:48:26.930387+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Stocks extend rebound; Chipotle drops ~7%",
    "summary": "Stocks are clawing back more of last week's ~3% loss, led by tech and Oracle ahead of its earnings tonight, while the 10-year is little changed near 4.90%. No economic data today; PPI (Tue) and November retail sales (Wed) are the week's key releases.",
@@ -130,20 +145,6 @@
    "talking_point": "The market is in wait-and-see mode until the Fed speaks tomorrow, with the 10-year parked near 5%. Necessity retail is barely moving while Sun Belt office slips, which is the same spread we've seen all fall.",
    "link": "https://jbiznews.com/stocks-open-higher-as-fed-meeting-gets-underway/",
    "posted": "2026-12-08T16:42:16.487009+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Tech slide extends; 10-year ends near 5.00%",
-   "summary": "Stocks closed lower for a second day as Tesla fell 10% on ended SpaceX merger talks and Nvidia slid about 6%, while the 10-year eased to roughly 5.00%. Office REITs reversed their morning losses and finished higher; retail REITs ended slightly down.",
-   "key_points": [
-    "Close: S&P 500 -1.0% (~7,223), Nasdaq -1.5% (~23,826), Dow -0.7% (~50,421), Russell 2000 -1.8%; chips (Micron, AMD, Intel) down 3-8%",
-    "10-year ended around 5.00%, a touch lower; a 25 bp hike to 4.00-4.25% is fully priced for Wednesday, with November CPI Thursday",
-    "Watchlist (3:40 PM): VNQ -0.4%; retail REITs -0.2% to -0.8% (Regency, Kimco, Brixmor); office up, SL Green +3.1%, Vornado +1.7%; JLL +1.2%; Dollar Tree -1.7%, Kroger flat",
-    "Also: oil fell ~2% to about $81; first day of 23-hour weekday trading on Nasdaq and NYSE Arca"
-   ],
-   "talking_point": "Two days of tech selling have pulled the 10-year back to about 5%, but with a Fed hike fully priced for Wednesday, buyers should still underwrite today's financing costs, which favors stable, in-place income like grocery-anchored retail.",
-   "link": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
-   "posted": "2026-12-07T21:42:35.212920+00:00"
   }
  ],
  "archive": [
@@ -212,7 +213,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-14T16:43:29.022248+00:00",
+ "updated": "2026-12-14T21:48:26.930387+00:00",
  "friday": {
   "title": "What Moved — week of Dec 7, 2026",
   "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
