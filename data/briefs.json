@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Hotter core PPI fades Oracle-led open",
+   "summary": "November producer prices dipped 0.1% on cheaper gasoline, but core PPI rose 0.4%, faster than expected, and the 10-year edged up from about 4.86% before the open. An early Oracle-led rally has mostly faded, with the Dow and small caps lower by late morning while the REIT index holds a small gain.",
+   "key_points": [
+    "PPI: headline -0.1% m/m (5.7% y/y, down from 6.3%); core +0.4% m/m, 4.9% y/y, up from 4.8%; services +0.5%, gasoline -15.6%",
+    "Open: SPY +0.4%, QQQ +0.8% as Oracle jumped ~10% on an upbeat revenue outlook; by ~11:35 AM SPY -0.2%, QQQ +0.5%, DIA -0.8%, IWM -0.7%; bitcoin below $45K",
+    "10-year ~4.86% premarket, then ticked higher after the core PPI beat (CNBC); TLT -0.4% late morning",
+    "Watchlist (~11:35 AM): REIT index +0.4%, office up (Vornado +1.3%, SL Green +0.8%); retail REITs -0.6% to -1.3% (Simon -1.3%); Kroger -3.6%, Cushman -1.4%, JLL -1.1%; regional banks -1.1%",
+    "Ahead: November retail sales Wednesday"
+   ],
+   "talking_point": "Core wholesale prices ran hotter than expected again, which keeps the Fed's 2027 hikes on the table. Clients should underwrite at today's rates rather than count on cheaper debt next year.",
+   "link": "https://seekingalpha.com/news/4682520-producer-price-index-ticks-down-in-november-while-core-ppi-accelerates",
+   "posted": "2026-12-15T16:42:57.140416+00:00"
+  },
+  {
    "label": "After close",
    "title": "Early rally fades; stocks close down about 1%",
    "summary": "Stocks gave up the morning rebound and closed lower, with the S&P 500 down about 1.2% as tech and bank stocks slid; banks have now fallen 11 sessions in a row. The 10-year eased to about 4.86% by midday, and CRE brokerage stocks fell 1.5–4% while net-lease and grocery-anchored names held up.",
@@ -131,20 +146,6 @@
    "talking_point": "Even on an up day for stocks, office REITs dropped about 2% while shopping-center REITs held flat. Investors keep separating the two, and that works in favor of necessity retail like our Highway 153 and Broad Street work.",
    "link": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82",
    "posted": "2026-12-08T21:43:16.522276+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Early rebound fades as Fed meeting begins",
-   "summary": "Stocks opened higher as the Fed's two-day meeting got underway, but by late morning the gains had faded to roughly flat. The 10-year is holding near 5% with a quarter-point hike still about 95% priced for Wednesday.",
-   "key_points": [
-    "Open: S&P 500 +0.4-0.5%, Nasdaq +0.6-0.8%; by ~11:25 AM SPY -0.1%, QQQ +0.1%, Russell 2000 (IWM) -0.7%, regional banks (KRE) -1.0%",
-    "10-year near 5.02% early; TLT +0.4% late morning; CME FedWatch ~95% for a 25 bp hike Wed, with new dot plot; no major data today, CPI Thursday",
-    "Watchlist: retail REITs off 0.1-0.4% (Brixmor, Kimco, Regency); office weaker, Vornado -1.3%, Highwoods -1.2%, Cousins -1.0%; Dollar General -1.8%, Walmart and TJX +0.7%",
-    "Local: Standard Communities and the Chattanooga Housing Authority started construction on 199-unit, $74.1M Joyfield Active senior housing off Runyan Dr near Mountain Creek Rd (TFP)"
-   ],
-   "talking_point": "The market is in wait-and-see mode until the Fed speaks tomorrow, with the 10-year parked near 5%. Necessity retail is barely moving while Sun Belt office slips, which is the same spread we've seen all fall.",
-   "link": "https://jbiznews.com/stocks-open-higher-as-fed-meeting-gets-underway/",
-   "posted": "2026-12-08T16:42:16.487009+00:00"
   }
  ],
  "archive": [
@@ -213,7 +214,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-14T21:48:26.930387+00:00",
+ "updated": "2026-12-15T16:42:57.140416+00:00",
  "friday": {
   "title": "What Moved — week of Dec 7, 2026",
   "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
