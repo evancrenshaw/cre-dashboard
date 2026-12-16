@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Chip rally snaps losing streak; yields edge up",
+   "summary": "Stocks closed higher for the first time in nearly two weeks as chipmakers surged on Micron's $8.5B memory deal with Apple, with the S&P 500 up about 1.1% and the Nasdaq about 1.4%. Longer-dated yields rose with oil, and office REITs lagged again while discount retailers gained.",
+   "key_points": [
+    "Close: S&P 500 ~+1.1% (about 6,970), Nasdaq ~+1.4%, Dow ~+0.4%; semiconductor index up nearly 7%, Micron up 7-8% on the Apple deal",
+    "10-year ~4.87% in the afternoon, up about 3 bp from Tuesday's 4.84% as oil jumped ~3%; TLT -0.9% late in the session",
+    "Fed: CME odds of a January hike ~83% (up from 74% a week ago); Goldman now sees the final hike of the cycle in January",
+    "Watchlist (~3:40 PM): office REITs -0.2% to -1.8% (Kilroy, Highwoods ~-1.7%); retail REITs flat to -0.6%; Dollar Tree +3.4%, Target +2.6%, TJX +2.3%; Chipotle -3.8%, Starbucks -2.1%",
+    "Ahead: Micron earnings Thursday after the close; triple witching Friday"
+   ],
+   "talking_point": "Rate-hike odds for January keep climbing, but value and discount tenants are the ones investors are rewarding right now, which supports pricing for well-leased necessity retail even as borrowing costs rise.",
+   "link": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
+   "posted": "2026-12-16T21:42:52.017844+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Flat retail sales; chip bounce fades by midday",
    "summary": "November retail sales came in flat, in line with forecasts, but only because gas-station receipts fell 5.3%; excluding autos and gas, sales rose 0.7%. A chip-led rebound at the open has mostly faded by late morning, with office REITs the weakest watchlist group.",
@@ -147,20 +162,6 @@
    "talking_point": "The Fed hiked and signaled more for 2027, yet the 10-year actually fell to about 4.96%, so long-term financing didn't get more expensive today. Plan for short-term floating-rate debt costs to keep climbing next year.",
    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
    "posted": "2026-12-09T21:43:06.647839+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "10-year slips below 5% ahead of Fed hike",
-   "summary": "Stocks are modestly higher and the 10-year has dipped under 5% (about 4.97%) as markets wait for the Fed's 2 PM decision, where a quarter-point hike to 4.00-4.25% is all but certain. Small caps and office REITs are leading; retail REITs and discount retailers are soft.",
-   "key_points": [
-    "~11 AM: S&P 500 +0.2%, Nasdaq +0.4%, Russell 2000 +0.8%; Chewy and AeroVironment up ~30% on earnings, Micron +10%",
-    "10-year ~4.97%, 2-year ~4.79%; Fed statement 2 PM ET, Chair Warsh presser 2:30 PM ET; CME FedWatch ~95-100% for a 25 bp hike; November CPI Thursday",
-    "November existing home sales fell 6.2% m/m and 14.7% y/y, per NAR via Kiplinger",
-    "Watchlist (~10 AM): office up (Kilroy +1.0%, SL Green +0.7%); Cushman +1.7%, CBRE +0.9%; retail REITs -0.2% to -0.6% (Kite, Brixmor, Regency); Dollar Tree and Dollar General -1.8%; Chipotle +4.3%"
-   ],
-   "talking_point": "The 10-year just slipped back under 5% even with a Fed hike coming today, so long-term borrowing costs aren't automatically rising with the Fed. Watch Warsh's 2:30 comments before locking any rate assumptions on a deal.",
-   "link": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
-   "posted": "2026-12-09T16:47:17.303661+00:00"
   }
  ],
  "archive": [
@@ -229,7 +230,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-16T16:43:26.763806+00:00",
+ "updated": "2026-12-16T21:42:52.017844+00:00",
  "friday": {
   "title": "What Moved — week of Dec 7, 2026",
   "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
