@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "S&P 500 jumps 3.2%; 10-year nears 5%",
+   "summary": "The chip-led rally built into the close: the S&P 500 gained about 3.2% and the Dow more than 1,000 points, with Nvidia up nearly 12%. Bonds sold off at the same time, pushing the 10-year to about 4.99%, its highest level in this stretch.",
+   "key_points": [
+    "Close: S&P 500 +3.19% (7,196.60), Dow +1,057 pts / +2.21% (48,973.79), Nasdaq +4.14% (24,420.18); Nvidia +11.8%",
+    "10-year ~4.99% at 4 PM, up about 10 bp on the day; TLT -1.2%",
+    "Micron after the bell: revenue $63.6B (+366% y/y) vs $62.2B expected, Q2 guide $68B; shares fell ~4-5% after hours after a ~7% gain in the session",
+    "Watchlist (~3:50 PM): office REITs +0.8% to +4% (SL Green +4.0%, BXP +2.1%); retail REITs +0.4% to +1.2%; CBRE +1.8%, Dollar General +2.3%; Chipotle -2.3%, TJX -0.9%",
+    "Local: the planning commission deferred a rezoning for a 96-home subdivision at 106 Dolores Drive in Hixson for 30 days (TFP)"
+   ],
+   "talking_point": "Stocks just had a huge day, but the 10-year closed near 5%, so financing costs are still the main constraint on deals and cap rates. Well-leased, anchored retail is the kind of asset lenders still want to finance.",
+   "link": "https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/",
+   "posted": "2026-12-17T21:42:46.324600+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Chip rally lifts Nasdaq ~3%; 10-year jumps toward 4.97%",
    "summary": "Stocks are extending Wednesday's rebound, led by Nvidia and other chipmakers ahead of Micron's earnings tonight, with the Nasdaq up roughly 3% and the S&P 500 about 2%. Bonds sold off as oil climbed and jobless claims came in low, pushing the 10-year up about 8 bp to roughly 4.97%.",
@@ -132,21 +147,6 @@
    ],
    "talking_point": "With the 10-year back near 4.87% and oil sliding, today is a reminder that rates can move against the Fed's message. Buyers and owners should keep their financing quotes current instead of waiting for a cut that may not come.",
    "posted": "2026-12-11T16:42:31.134854+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "S&P 500 closes down 2.9%; 10-year eases to ~4.92%",
-   "summary": "The selloff deepened into the close: the S&P 500 fell 2.9%, the Dow 3.1% (about 1,500 points) and the Nasdaq 3%, as AI worries and the Fed's signal of more hikes outweighed an in-line CPI. Bonds caught a safe-haven bid, with the 10-year falling back to about 4.92% after touching 4.99%.",
-   "key_points": [
-    "Close: S&P 500 -2.9% (now 9.9% below its record), Dow -3.1%, Nasdaq -3%; 94% of S&P 500 stocks fell",
-    "10-year hit 4.99% intraday, then slipped to about 4.92% as money moved into Treasuries",
-    "Nvidia -5% as Huang made a third appearance before Congress since last week; Broadcom +2.5% on AI chip revenue; homebuilders weak (Lennar -3.3%); bitcoin below $48K",
-    "Watchlist (2:45 PM): CRE brokers hit hardest (Cushman -6.1%, CBRE -4.4%, JLL -4.3%); office REITs -1.1% to -1.9%; grocery-anchored REITs held (Kimco -0.1%, Regency -0.3%); Target -3.3%, TJX -3.1%, Dollar General -0.2%",
-    "Ahead: Costco reports after the bell tonight"
-   ],
-   "talking_point": "On one of the worst days of the year, grocery-anchored shopping-center REITs barely moved and the 10-year actually dropped. Investors still see necessity retail as a safe place to be, which is the story for Broad Street and the 153 corridor.",
-   "link": "https://www.wptf.com/2026/12/10/19866/",
-   "posted": "2026-12-10T21:42:26.860815+00:00"
   }
  ],
  "archive": [
@@ -215,7 +215,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-17T16:42:34.379066+00:00",
+ "updated": "2026-12-17T21:42:46.324600+00:00",
  "friday": {
   "title": "What Moved — week of Dec 7, 2026",
   "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
