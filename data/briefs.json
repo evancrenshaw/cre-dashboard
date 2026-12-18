@@ -151,6 +151,22 @@
  ],
  "archive": [
   {
+   "title": "What Moved — week of Dec 7, 2026",
+   "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
+   "key_points": [
+    "Stocks: S&P 500 down about 3.4% through Thursday, its second weekly loss in a row; Thursday alone was -2.9% (Friday's close not yet in)",
+    "Fed: +25 bp to 4.00–4.25% (second hike this year); the dot plot leans toward two more hikes in 2027",
+    "10-yr Treasury near 4.89% early Friday; the 2s10s spread is about +15 bp, its flattest since late 2024",
+    "Nov CPI 3.7% y/y (in line), -0.1% m/m on cheaper gas; core 2.9% y/y, a 5-month high",
+    "CRE: lenders and brokers expect cap rates to rise, slower 2027 deal volume and more recapitalizations and forced sales",
+    "Chattanooga: Standard Communities and the Chattanooga Housing Authority broke ground on Joyfield Active, 199 senior units ($74.1M)",
+    "Next week: PPI on Tue 12/15 and November retail sales on Wed 12/16"
+   ],
+   "talking_point": "The Fed hiked again and expects two more hikes in 2027, so waiting for cheaper money is no longer a plan. Owners with 2026–27 maturities should price their deals or refinance at today's rates, and tenants have more room to negotiate.",
+   "posted": "2026-12-11T11:46:13.743607+00:00",
+   "kind": "friday"
+  },
+  {
    "title": "What Moved — week of Nov 30, 2026",
    "summary": "A quiet week for stocks but a loud one for rates: the 10-year pushed to roughly 5.08–5.09% and futures now price a near-certain quarter-point Fed HIKE on Dec 9. Data mostly ran hot (Chicago PMI, ISM services, factory orders), holiday spending started strong, and retail closures kept coming with The Children's Place liquidating all stores.",
    "key_points": [
@@ -215,20 +231,20 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-17T21:42:46.324600+00:00",
+ "updated": "2026-12-18T11:46:29.998514+00:00",
  "friday": {
-  "title": "What Moved — week of Dec 7, 2026",
-  "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
+  "title": "What Moved — week of Dec 14, 2026",
+  "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
   "key_points": [
-   "Stocks: S&P 500 down about 3.4% through Thursday, its second weekly loss in a row; Thursday alone was -2.9% (Friday's close not yet in)",
-   "Fed: +25 bp to 4.00–4.25% (second hike this year); the dot plot leans toward two more hikes in 2027",
-   "10-yr Treasury near 4.89% early Friday; the 2s10s spread is about +15 bp, its flattest since late 2024",
-   "Nov CPI 3.7% y/y (in line), -0.1% m/m on cheaper gas; core 2.9% y/y, a 5-month high",
-   "CRE: lenders and brokers expect cap rates to rise, slower 2027 deal volume and more recapitalizations and forced sales",
-   "Chattanooga: Standard Communities and the Chattanooga Housing Authority broke ground on Joyfield Active, 199 senior units ($74.1M)",
-   "Next week: PPI on Tue 12/15 and November retail sales on Wed 12/16"
+   "Through Wed: S&P 500 -1.3% on the week (6,974), Dow -2.2%; Dow briefly flat YTD on Tue. Thursday chip rally reported but unconfirmed",
+   "10-year Treasury ~4.90% (Dec 16), off the 5.08% early-December peak but still elevated for cap rates and refis",
+   "Fed dots point to ~2 more hikes in 2027; markets now debating how far, not whether cuts come",
+   "Nov retail sales flat headline (gas -5.3%), but control group +0.7% vs +0.3% expected — a beat",
+   "Flash PMI: US business activity at a 9-month low; factory output contracting",
+   "Chattanooga: Food City to demolish Signal Mountain Rd store ~Jan 8 for $10M+ rebuild with fuel; adjoining storefronts also coming down",
+   "Next week: Q3 GDP and PCE inflation Dec 23; markets closed Dec 25"
   ],
-  "talking_point": "The Fed hiked again and expects two more hikes in 2027, so waiting for cheaper money is no longer a plan. Owners with 2026–27 maturities should price their deals or refinance at today's rates, and tenants have more room to negotiate.",
-  "posted": "2026-12-11T11:46:13.743607+00:00"
+  "talking_point": "Even with the Fed hiking and the 10-year near 5%, shoppers spent more on goods in November — grocery-anchored and necessity retail is still where tenants and lenders want to be.",
+  "posted": "2026-12-18T11:46:29.998514+00:00"
  }
 }
