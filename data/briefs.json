@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Stocks close week strong; 10-year holds near 4.98%",
+   "summary": "Stocks added to Thursday's rally into Friday's close, with the S&P 500 up about 1.5% and the Nasdaq about 1.9%, ending their weekly losing streaks. The 10-year finished about flat near 4.98%, and December consumer sentiment came in a bit better than expected.",
+   "key_points": [
+    "Close: S&P 500 +1.46% (~7,301), Dow +602 pts / +1.23% (~49,575), Nasdaq +1.92% (~24,888), Russell 2000 +0.72%; Nike ~-3% after its miss",
+    "10-year ~4.98% at the close, little changed on the day but still near 5%",
+    "Michigan sentiment (final Dec) 56.4 vs 55.7 expected; 1-year inflation expectations eased to 3.5% from 3.7%",
+    "Watchlist (~3:50 PM): retail tenants led again (Chipotle +3.9%, Dollar Tree +2.6%, Target +2.4%, Kroger +2.0%); retail REITs mostly flat (Kimco +1.0%); Sun Belt office lagged (Cousins -0.8%, Highwoods -0.6%)"
+   ],
+   "talking_point": "Grocers and discounters led the market again this week and shoppers feel a little better going into the holidays, while the 10-year near 5% keeps financing the main hurdle. That's why lenders still favor necessity-anchored retail.",
+   "link": "https://investrade.com/market-review-december-18-2026/",
+   "posted": "2026-12-18T21:42:28.850682+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Stocks extend gains as Micron, Nike slip",
    "summary": "Stocks are holding modestly higher on quad-witching Friday after Thursday's big rally, with the Dow leading and retail tenants the strongest watchlist group. Micron and Nike fell after their results, and the 10-year is steady just under 5%.",
@@ -147,20 +161,6 @@
    "talking_point": "Even after a 3% down week for stocks, the 10-year closed near 4.88%, below where it started the week, so long-term financing is no worse than a week ago, while the Fed keeps signaling higher short-term rates into 2027.",
    "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
    "posted": "2026-12-11T21:42:49.515650+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Stocks bounce, oil drops 6%, 10-year near 4.87%",
-   "summary": "Stocks are recovering part of Thursday's selloff, helped by oil falling about 6% to a four-month low, and the 10-year has slipped about 6 bp to roughly 4.87%. The S&P 500 is still on track for a weekly loss of about 3%, and no economic data is out today.",
-   "key_points": [
-    "~11:30 AM: S&P 500 +1.1% (~7,122), Nasdaq +1.6%, Dow +0.7% (~49,486), Russell 2000 +0.4%; VIX down ~9% to about 23.8",
-    "10-year ~4.87%, down about 6 bp; WTI crude down ~6% to about $77 after a House vote to limit the Iran war and Netanyahu's removal as Israeli PM",
-    "Costco Q1: comparable sales +11% (+7.7% excluding gas and currency), beating estimates; management said storm and stock-up buying gave a small boost",
-    "Watchlist (~10:40 AM): CRE brokers rebounded (Cushman +3.7%, CBRE +3.4%, JLL +3.2%); office REITs +1–3% (SL Green +3.2%); retail REITs +0.5–1.5%; Dollar General +3.6%, TJX +3.6%; regional banks -0.8%",
-    "Still ahead: Fed's Waller (2:00 PM) and Cook (2:15 PM) speak; federal funding runs out at midnight while the Senate takes up a House-passed stopgap"
-   ],
-   "talking_point": "With the 10-year back near 4.87% and oil sliding, today is a reminder that rates can move against the Fed's message. Buyers and owners should keep their financing quotes current instead of waiting for a cut that may not come.",
-   "posted": "2026-12-11T16:42:31.134854+00:00"
   }
  ],
  "archive": [
@@ -245,7 +245,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-18T16:42:23.385269+00:00",
+ "updated": "2026-12-18T21:42:28.850682+00:00",
  "friday": {
   "title": "What Moved — week of Dec 14, 2026",
   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
