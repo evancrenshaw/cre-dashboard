@@ -1,11 +1,123 @@
 {
- "updated": "2026-12-18T17:33:27.400591+00:00",
+ "updated": "2026-12-18T18:15:56.360622+00:00",
  "items": [
   {
    "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
    "source": "Bloomberg",
-   "published": "2026-12-18T17:19:17+00:00",
+   "published": "2026-12-18T18:06:15+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "Fed rate hikes can make debt more expensive. Here's how to save",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGkzQWFsbHhyWHJmYmdiNGVTeVpwai1HWUp2NVRTSU85clhhMERxcW1tUEFaSnhhc3k2ekJ6MVFlT0VXQWhhVWlnTWtmYW8xajVwYkluU3hVS1B4Mnljc1oxSVdSSUdqQ3dHNWVCUm1hNVpWN1d1NXM1eHlxLTdBUUIzTmc4NHZGdEI1NElPb3lDMEZRdnBnUGRLNVdfVXYwTFpvbQ?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-18T18:06:00+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "Office Leasing Expected to Slow in 2027 as Large, Modern Spaces Run Short",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwaC1JaklzN290VjZvak13NndhWUZ3elpMXzc0bkpnWnUxMWcxUllYQ2VjTGxBOHFfenhlRG1oU2l4VHBSS3BxSk9mZDZieFdyWnozRlhTVDRsY2U3ek95Vg?oc=5",
+   "source": "Kingsbarn Realty Capital",
+   "published": "2026-12-18T18:04:18+00:00",
+   "tag": "CRE"
+  },
+  {
+   "title": "Phoenix Industrial Flips From Oversupply to Undersupply",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWtnbXpZbGt5QjduWmtDTk1tekpxdnM3NzZsMFdTSFBqUHZ6bzJRcm40czhYQktKaHlsVTIwMlRfVHQ1WDI1eVZCQ05kRHh2WEpfbEhuV3BaOUI1YWE5bUtpMVB0amVrUkZtVU9Xd3o1MkdWOVhONENENXlCSVVHN2hQWXphZFRtak9qSnoyTTg?oc=5",
+   "source": "Globest",
+   "published": "2026-12-18T18:00:00+00:00",
+   "tag": "CRE"
+  },
+  {
+   "title": "Biggest Chattanooga area investments of 2026: $367M from 8 businesses",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVU5xLWdtSDhLUWlueFJEZjN4VzZuVFJUQWNnVUszelI4WWpsbzRRQkd0QUtSSXpWbGk1TGRVeTVka01vaXpDbHdteDRtelI5aVlfaTlTRE45SXN3Q0tWM1luV0djbzI1WlBoQVNLNU96NnRzZ1FaWDM3MUFpdXk1eFZsWjh0cXpKZHp3dERfWE5zT2NrQXB3T2ZqTkNiWFVIb2M2Yk83dWpvd2ZFckstU2o4dHBfaUU?oc=5",
+   "source": "Chattanooga Times Free Press",
+   "published": "2026-12-18T18:00:00+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "2026\u2019s Largest Investment Sales Outside of New York City",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV25XZ0ZaNXdOYXZXYnQ5UEdtMi1LN25jRTJhS2F2WGVxNXNnR01ldl9IMWFrTVNsTWhDZkRhNmhmaXVuTFVfaGdsY1F4WXF4dE1aYUlSYWtPeUpfWVJLN0ltV2hZd0VYXzlSUGFodlhzZEVTOUtNNG0zbVpSSVp4RjM3YmhSOW1zYm9JRU1Wcm1VY2xfaElqQ0Nn?oc=5",
+   "source": "Commercial Observer",
+   "published": "2026-12-18T17:57:31+00:00",
+   "tag": "CRE"
+  },
+  {
+   "title": "Camber Property Group Secures $210M in Financing for Stevenson Square",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSV8zQlhkMEstM3RiOVhzWXBJRVdQSHpEeTBWNk5WTFhOLXptZ3VFN3lCSDBCeDl3YkZ1TTNDeHg2Q0FfRGpNWTlpTG9BQjBQb0ZjSUJmcG04bnZoU3lzcGx6aXhqeXdCelBRdjhWRjY3ZVhXZVB4eGd2M25XRGFfTFBzM0JfWUNUSG96S3VJNjRSRFNXVGppVw?oc=5",
+   "source": "Commercial Observer",
+   "published": "2026-12-18T17:55:51+00:00",
+   "tag": "CRE"
+  },
+  {
+   "title": "Hamilton County Schools Earns Advancing District Designation For 2nd Consecutive Year",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVp1U1VxRUw2WEQwcXVtTkE3YmQza09QS1dKakUxZlRpN1JSRlZmX3c2VjRpbS1wTTRHSVFiN2N6RXNyQWtqYjB2ZDNBX0R4WnZ4aVR6ZHVtNWRsYWFHOFQ5S3pGWUZpNzhsaGk0eVNpd0lJcUJuUEUzcUJBOTYwQ3ZyVHhDSFVjSmR6SXpua2I4YlByN2c?oc=5",
+   "source": "Chattanoogan.com Breaking News",
+   "published": "2026-12-18T17:53:14+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGVRMVR6QjBtQ09YdVhmUGRCZjJRTmVTUXlLUC1lQ1dMY29UUW42RVk4V0RxTzhSbHI3MnA3VTV5UUhoN2E4REFuRXE1TlZjb1phTkoyUzlBSDVoZUt4UU9xbDZmUVpFSk0zZHc1UEVkem8yWW4wQTdGX1g5MFV3VWtEUE9ablM3eEs3OXNMN0VSX19jN0NlMTN2UEFPOUhSWjNjNmxlT2ZQV3lyNUE2ZnNOREt2ZWkxeWhJVTJKYw?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-18T17:51:00+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
+   "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+   "source": "cnbc.com",
+   "published": "2026-12-18T17:50:23+00:00",
+   "tag": "Business"
+  },
+  {
+   "title": "New Delivery Act City Council Passage Threatens Industrial Expansion",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkxYX2RyYTRCVkc4eE9La05DTlVNc0tzR00wOHI0V0ViVWN4MHpXTHc5UVg5a1RVcWZuQmR4a3BMYkFTLTFmbjd3U1prWUdhS2hQVGZJT1NTNWpiM1JMYTZhQmxEcmRHY1ZVLW1fQzlvdFotVVotUWdFQ3pkSHVuN1d5R2hLbzZ2VFlqTUlQWEtoZ3dFY0VBVDRYTTMyc0lxTXc?oc=5",
+   "source": "Globest",
+   "published": "2026-12-18T17:49:45+00:00",
+   "tag": "CRE"
+  },
+  {
+   "title": "Japanese Yen heads for fourth weekly loss despite BoJ rate hike",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0F1ampBeFdzWFQtV08tWkJIVjFoaVp6Y3lPdVdwTjNNZEc3NGFwNERYX3NXZjJUTlpWNTJiLWxxRHV1MTBqWVZKZ1hibHI0a0dBMEl4NzZsZHg3TEI2Z3pzMWNETzJZLVJGT2tpOGY4TElZckpmTDh6c2xxaTNhdjJJQWJpYXJCU3ZpcGM3TXFONFdFZjVCZkptY2xJb0lXVkFXeU5VVTh1ejJSd0dtMkdqS3BIMkw5Z3h2eURzbEVKcEVfM3ZpR3cxRmw?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-18T17:48:45+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "Micron Slides 8%, Cyber Stocks Soar as S&P 500 Extends Rebound: Stock Market Today",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeW5MbWdUWldOdGhSSHVjWVhVNE1SVmJ5c3B3dC1aVm83Y0N1N28xUVdHcDF4eU5FVG5UempIbEJaOHpHcEJ5UTVVVUxhOF81ZVJEMmdyWHNMQTRxZWJJRHZYYzhzYjRVNUpSQS1HVFQwcGlnQlJSSlpRdlNjWE8zaTNUOHRyWllUOEtyUkVncWRYSHFtMjNEUS16Tk9PRHRrNGVsNlRyM1Byb2l5ajlOYW9ULW5QSkk?oc=5",
+   "source": "Benzinga",
+   "published": "2026-12-18T17:40:45+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "70 Foot Grinch Sliced Open in Hixson",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxbUIzQUlPT1ZYSm12bURuMEt0aHRteEJ2SlRjNDRNZWNIbmYxTmk2QVEyR1BDRklXaEJ2OGlMb3AwbXFZOVB6VnVGUmtMTmplWUl4bGYwTVpKaGtWVU1UTnA5VXczRWU5OVE?oc=5",
+   "source": "WDEF",
+   "published": "2026-12-18T17:38:39+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Commercial Real Estate Sales And Prices Fall In November",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTXdDTEtXd3RXVWFFaXFpM0p1MlBETFFCUkxHUlhrVVh6dGtYbTdsQ09FMzRLMEVEZWRDUUNLNjlrUi1jQURmMEpwdnhMYndtNWkyYXFOeGhkcG5NWklOeHJTYU1XRWtpdEwyRnRDTUo1czVQZjhLT2xLNm5ZQ0UwZmJFdEtSVVR2XzFtYnVhOE5mMEY1ZjJ5N1lwRFZHcUFoLU9wZ0NNeXJ0T1FTdmc?oc=5",
+   "source": "Bisnow",
+   "published": "2026-12-18T17:38:23+00:00",
+   "tag": "CRE"
+  },
+  {
+   "title": "Inspectors find live flies, ice sitting on black mold, food stored on a trash can, and more",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRnBDQnk3MmtJb3pYZHZ1NnNnd1hObEVmdTB5clhSdmVtRk5BcEYxNGRjSkM1RmVRUF9LQlVMc1I3Ym5IcVlnS3dmVE9iY24tQjFyNExaWUptWnVJcHQ2VzUtbEtGeWtqWVJkd2lrVmRxRF8tN0Q3RlEtVmxJNFRIQTV1LUgyS09kOHBkYnNweVZuRE4yMmR5UlVSRS1VVndXR0VVd0tBU2hKMHozVnNrM296R2NkdGZ1LVNya2t5R3lfdVdkdFRPV01rVVIySWdSVkh4YWhrWTFWdGgwa1JwQnRIekVOME1oWGxhcE9STlRxOWx6MjJVcWxkQQ?oc=5",
+   "source": "Local 3 News",
+   "published": "2026-12-18T17:33:22+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Macquarie Technology Group (ASX:MAQ) Shares Could Be Overvalued On Current Earnings",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkRkR0c0Mi1RRzJocE91Zk9aamRKQ2pQUHF5MjJPVnoxVE5GTmFSYXZuSXBBQnd0U1p1QjcyRVhrQkdFSGt0c2M5YW9KSzUzcUJ0QndIQUlrczZUY2JqLUlJdmJhY09PME82cm5Ic0lpTHIxeHJ5ODVKWG9WVWpveW1VN3FXakk1WURVU2hiRXVKbDAyd2FRRE1HSUNKdkJa?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-18T17:12:28+00:00",
    "tag": "Finance"
   },
   {
@@ -14,6 +126,20 @@
    "source": "Bisnow",
    "published": "2026-12-18T17:10:46+00:00",
    "tag": "CRE"
+  },
+  {
+   "title": "Illinois Tool Works (ITW) Stock Looks About Right At Today\u2019s Price",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZFlBZUFLR2J0S3hFcnBhdzZBYy16SnhUM01PN0txT01EUHNrcGJJLUxma0V0MUJwbU9lbEs3VlFSTUJtUWl6ZjBoalRzTGxiQmppd3NKNTU2R3B4WHlHNjJ6UHUyVDR5NDg2eHBZcmhJVmtjRFZ0UXRsNzQ3V2pjRWRDZ25IN2hTMUo3OFJwWTczZHM5RzcxRlZB?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-18T17:09:36+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "Wall Street stocks rally rolls on",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-18T17:08:32+00:00",
+   "tag": "Finance"
   },
   {
    "title": "Stock Market Today: S&P 500 SPX 7,196 Eyes 7,300, Nasdaq IXIC 24,420, Dow DJI 48,973 as Micron MU Drops 5%",
@@ -28,6 +154,27 @@
    "source": "The Business Journals",
    "published": "2026-12-18T17:04:00+00:00",
    "tag": "CRE"
+  },
+  {
+   "title": "Chattanooga\u2019s Signature Mountains Are Drawing Million-Dollar Home Buyers",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc19pMUtUa3VZbjBpX2FMX0JOZ2NibDFYNUR0VFhJdkRmWnJqZ3lBTFFOUDdFNDQxNTlZRHZIWURTaEdNUW1YUlc3WEx4Z1lGbnFHcmNCXzVpT3lHVE90NzM0cGRJd1FKdEl5VXR5MHhIUDNCMDJkMzc4NU5VTlFQQ0JuM3N6YjJqSDdaTGo0Yw?oc=5",
+   "source": "WSJ",
+   "published": "2026-12-18T17:03:41+00:00",
+   "tag": "Local"
+  },
+  {
+   "title": "Warren Buffett Revealed Who Actually Wins (and Loses) in the Stock Market",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORVBpc1l5R1A5S0drb09BTUJ6NWsycWl5OWdaaFBZcUtnMTVYS2Z3ZWlzQXhMUkI0TEJ6blVRQXMxWDB6SUx3UHplVU1aV3FYZUUwRnQ0aE9MRmFORnNXRVNRVFFVMTJaS0diRTd3X3RLTnRmendZcHU2Q2hheGxJRGNIRm1DZVVPMVNUd0tKbTRhWGNqclFuVnVfTW5Jb0lUamM2MQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-18T17:00:39+00:00",
+   "tag": "Finance"
+  },
+  {
+   "title": "70-foot Grinch in Hixson slashed open overnight",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUx3WVNqTWZ5a09nTnotejU5SkREU0JJSUpuVHJEX1ZOX1RHakdTVGdXLW1fb3pacE1zS013Qk95Tkh0X09pRGx1VXROX0gwdnhzV3E4bzZuQlFQc2dCc256ZWxtY19NaHBFRWdtZ2RZY3VLOVhRcW5WcDcyWnpUZnhtQm9RNmlVS3U5d0ZWc3hDbHRJeXFjNzdmbXIzNFRxZFJ3WW1ZYm5OZWpsX21CSHJaNVhnMVY4MzdTZjA1aUdWc25VVmJDQ0hFVktfeHNu?oc=5",
+   "source": "Local 3 News",
+   "published": "2026-12-18T16:52:00+00:00",
+   "tag": "Local"
   },
   {
    "title": "Trump lashes out at his hand-picked Fed chair Kevin Warsh and fumes over interest rate hikes: 'I'm very disappointed'",
@@ -212,6 +359,13 @@
    "tag": "Business"
   },
   {
+   "title": "IonQ Is Down 20% in 2026 Despite Today's 8% Jump as Quantum Stocks Rally. What Will It Take to Get IONQ Stock Back to $45?",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYXhwVkxJSTBab2VHazJkTGVDU0VCWEVsUG90QzNjWXQxQUthOTRxaG91dUZIM2RheDVuMEQyTWRzYWhrdFo2bWtGTlJfcjVXU0s4cEh4bE9xWDRLNmxpQ014dXVWeDY4MUhNUEtyQVFtUWJSNTRMdlJuN0UwN3ktNW9UNE1OTGc4ZENZXzlzM3VPajdSSE13STBtOEUwS216dll1cE91TnZhNXE5UF9pSGlDMXhCVk5TLUNmb3pMbENfSUptR0ludFAzV0Roak9NZGRQTmVlSEdKTWpON1dzU1E3YnYyaFloSEZReTlZTjhKZw?oc=5",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-18T15:50:00+00:00",
+   "tag": "Finance"
+  },
+  {
    "title": "US stocks rally a 3rd straight day as companies keep reporting fatter profits",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTUpUWTZ0TjVGVEYyZXJuaTJESVQ0eWFLZnF3NFBYZW5PXy1LNFgxVzdZdklsU3E1MmQ2dV9OOU9vaFZzVm01NDJYVXRVNTFXWFAzcUxkaFp0QWs1YXI4aEtpeDltUWtYTHBXNjJB?oc=5",
    "source": "Boston Herald",
@@ -261,13 +415,6 @@
    "tag": "Finance"
   },
   {
-   "title": "Why is Rigetti Computing stock surging today?",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOFJKVzE1amgzYU9XZm9vT2xpYi15bWRJdlNOeHVYclJwblBvYTZDNnR3NVFWcTd5VnJySmZENUVUNWhSMHZKeUpMbE56ak5kMlBIazFPbnQtTFZoenlxNVVKQ0NBb1FRWm1JU0oyZTNrbGFkTmVFZEVrVXp6cHNzMVZyTXFtTWk1ZE9kUmlCOFprT01ZRmJQR0JaOEw3VFdXMlFreGRRUzZzdw?oc=5",
-   "source": "Investing.com",
-   "published": "2026-12-18T15:32:17+00:00",
-   "tag": "Finance"
-  },
-  {
    "title": "Customers rank EPB the South\u2019s top midsize utility for 11th straight year",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUYySDFRMWsycDBxS2VzaHRwUFMtckV0VnlNNGsxX3hWcUtBUndfbk1RY3JnNnNRR0wtVE85TUhwU1ptSFllbUhOZGh1Z004ZFhoaWxNZzgtZGtDVVc4T2JCU2gzT0ROOTd6MmFnV0FwNnNDQVFHSzVtOXV4TExNVFhSMzduZHZIcURhQ3p4RDBQdUE0RkpiNXY5VXA3NEpPVlJaeDA2cGxJWENUeFNKVEZDdDNBSmRIUEc0?oc=5",
    "source": "Chattanooga Times Free Press",
@@ -275,17 +422,17 @@
    "tag": "Local"
   },
   {
+   "title": "Why is Nanobiotix stock plunging today?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDl3TWRnbi1VdGxORG1LWUZaeGV6cWQ5cVZFaGR6R2hIOG1wbk12RU1LcXpVZjYxdWZJRFdDb2RUWjBzWG41SWxfSkstVjZ5NUNZWktJeWF1NENUaXotS1hacFV2TkRteVRuUThkdEVpNXExZzlabndYRXVxOVhWX2FBMkk1elROMnVNSkktazhqY0VNdXAtRVZrUXBDYmo3S3c?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-18T15:22:27+00:00",
+   "tag": "Finance"
+  },
+  {
    "title": "Why is Mission Produce stock rallying today?",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnlLNHpLaS1NTzJLblZiOHZ2QXNSMXRyYlNBWHZXcWE0N2IxUHBlLVN6djZibDBoNDVBN3pTTllhNVFmSmZTLVFLejJoekp4X1VhS1IwUHdkQWVScnhYcjlXQ0U0SUd4UlpsN3ptRHRTamV0N2ptUXBvZC1xeVdreFMtWmNyZ2FwT3dib1ZfM0NNdlRCcUtMa1NEOXN2ZGI4MVdaWWdsNUw?oc=5",
    "source": "Investing.com",
    "published": "2026-12-18T15:22:22+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Why is Digi Power X stock surging today?",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3FjSTdMb0dnOFpMejRIUTVHQ0FoYWlfSFlmOW5HWU9ubXVWSGgwLVRXUVpOMGR1SllCZ1B5dGtjUF9WQy02RGhZMEFfYmI1UnNoSzdYZ0k3LUk4UEl3aTY0V0VudC1lbHpjTEtzeGM5a0ZWZmZSQnNKQ3FTYl9ya0dCNGdPSE5FQTNrN3FYdlNDdDR0X2RIR21mQ25tSklxUG8w?oc=5",
-   "source": "Investing.com",
-   "published": "2026-12-18T15:22:21+00:00",
    "tag": "Finance"
   },
   {
@@ -359,20 +506,6 @@
    "tag": "CRE"
   },
   {
-   "title": "Office Leasing Expected to Slow in 2027 as Large, Modern Spaces Run Short",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwaC1JaklzN290VjZvak13NndhWUZ3elpMXzc0bkpnWnUxMWcxUllYQ2VjTGxBOHFfenhlRG1oU2l4VHBSS3BxSk9mZDZieFdyWnozRlhTVDRsY2U3ek95Vg?oc=5",
-   "source": "Kingsbarn Realty Capital",
-   "published": "2026-12-18T15:04:18+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "CoStar: Top-performing retail markets of 2026 include...",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREdKaWd3NVEwQmpEY25nc1ktelkwaWFPNEpuenpMeWZERlQ4cnBVUHNSeWdUNmk5NHdFczJNWV95VURqcEhuWTQwdzRyQUIwNXFxenAtcVB2YUtrWk1QVFRpcVNlb1Y3SXNFakRmTzA1ZFAtXzFDRVZsZ0xtVXdqYg?oc=5",
-   "source": "Chain Store Age",
-   "published": "2026-12-18T15:03:28+00:00",
-   "tag": "CRE"
-  },
-  {
    "title": "Chicago South Side & Red Line Extension Event",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1RtMjlSckd2X2w5ZEtfVEdoejFsVUtXdllJcV9RVHp6c2RQTnhELXRwQXBabkpwTEtNV294NEZ3M3RXenlVYzZQcEg0S0gwUjhjY2Z5MExDU29DRjZkSnlpcENsT0RNU0U3aGpyUTFOYV94b2lGUEQwYnVXRHRjSnkxYlFDZVNHTTRadEhoOXBjak5JaGcyemhjclZHZjNuMGFCOERFVQ?oc=5",
    "source": "Bisnow",
@@ -384,13 +517,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
    "source": "CNBC",
    "published": "2026-12-18T15:02:49+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Crypto stocks slide as bitcoin falls back below $45,000",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWZ1Rl9lblE4RnRxb1kwZmRndnRZbDFGRzZBamxkNnRZdVQyeEhlYUFLZ3JDSGFUNmJkOWE5Z2JFMGRVUTZJMTNXQTMwR0RqdXdwMmVQNmpmLTFSU1JvTXcyNWlPSW1QT0NpZ2dGbzgyVUQ2eEFCdkNMRjN3UzFqQjdFLUFpVGo0dW5jTWFJT3VqbDhnSmpvbm5walVCU0h4MU1mei15QVJHcTZCTTRNdmx2VUVOeW54?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-18T14:59:58+00:00",
    "tag": "Finance"
   },
   {
@@ -429,136 +555,10 @@
    "tag": "Finance"
   },
   {
-   "title": "WBB Preview: Lady Vols vs. #24/25 Baylor",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0l2MlQtdlBLUFFnVDVvaVlhbk54YVlNUFVwWjJSeTU3clJOSmVnSklZYnAxcjdkT1lzbnNfS1pDLUw4ZVg4cWNiMTR6MFhDTnl0UWNMWkl0WFRERnRoaGYwMnJEZG9ySGlYMUlDLUxmVlRnMm0yTzVJRUIwUWRubzhzRlN4WmZCLTlyU0UySTNLMkE?oc=5",
-   "source": "Chattanoogan.com Breaking News",
-   "published": "2026-12-18T14:49:25+00:00",
-   "tag": "Local"
-  },
-  {
-   "title": "FB PREVIEW: #6 Tennessee & #11 Iowa Face Off In First Ever CFP Game At Neyland Stadium",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZERBSU1CZDZwWXItVUxsZzhTQnNCUi1SSHQ0eHYwLVZXU1lLb2RGX3ZZTXRsV3I1eG44U3h4bnVkLS1OQWlLNVc5aHB1Mjl3cnF2c3VTSnpYamJNcUhrU0pmODhnRWQyM3NZTlVYRFR6Z2ZBMlZlZUdmSDY0Yi1oRlo4Yy1zNDgtWllv?oc=5",
-   "source": "Chattanoogan.com Breaking News",
-   "published": "2026-12-18T14:46:43+00:00",
-   "tag": "Local"
-  },
-  {
-   "title": "\u00a3750k commercial remortgage of care home releases \u00a3520k",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZMnRYdzVqSVMtUi02b3BwTGExQm9yRUtUNXRmbjM5bTNOeklpZVk5Z2Q1cHo4aXgtanA1Rk1EamVjcmFSUFhTaFdYSkRMWUVHVVIzWWJIaC1yOC04Wld0Z2lxWFBrc2VORE93cVZNVEpXOWFSVDZ4aWVmWQ?oc=5",
-   "source": "Commercial Trust",
-   "published": "2026-12-18T14:42:36+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "Why is FuelCell Energy stock sliding today?",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY1hPMTc5aHhyblJUcGpJR3FxV1JNU2lnVGlDek5rVkh5U0VwLVNsaHJ3ckhybkxGU3pLRlRKOHRkcXJPWnVWdFNLVzVsSmtwVjY5c0lXQVVwR0J6dFpNSVgzcVJzY0gxdnJ0SVJ5MTBkTVdKSWJtVlNoRURNbE0zSkc5bHppdHJIdTNqM1VTTnNLZWRKOXVJcW9iR2J5LW55YWNOTnN4aw?oc=5",
-   "source": "Investing.com",
-   "published": "2026-12-18T14:41:37+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "US Stock Market Today: S&P, Nasdaq Slip As Micron Drags Chipmakers, Yet Weekly Gains Intact",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0pwMGY0N1lGT1hnLUNSSEtNaGpuYmRuQlFSLU04MGJDNVp1WDBKRktNeUtnTUpOZEdiOXBaOXk0X2tOTE93SHkyVGs2eVlIdF80MGpYVm15WjFETHNWYnFESFdKSFc0Q1ZzRlp4dEsyRTBWOFV1YldHS0g3MjFRVGZpZnBCenRrdlVCdml2WGh4NEhnU0xBS1FWZ2tZbjZyYmtrYUFheDdnRzU3Y2VXcDd5TEhRS3paQkdaYVdqOV9aQ3JTSHZsUGpXMHTSAdQBQVVfeXFMT255VnVTNTVxcGtHOFM4RElyX0ZMQ1VKVlhFYUlWa3hoU21uUW91M0xGOFAtTjNvZUtfNjlHM0d1Vlc3MmNCMzctOXNadnBZMV9YV090Um5pM01hZ0V3aG51M01ONHNqTXFRNnA0b1FBQVhQR05PblVuLWczd09kM0dGWWx1cGNJLVVaVDlzMFNMQjR3RGFlU3ZjaDIyem1GV1U1RFpKQ1JTelJWRkQ4Y3ozTnh1Mnd5LU1FR2Z4WlN4OFhxSTlTUnN2eGhhQU9reEVDdjQ?oc=5",
-   "source": "NDTV Profit",
-   "published": "2026-12-18T14:40:41+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Glancing Back at a Busy Week of Market Data",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0l2cHQzZXdVUlpHTnZwVEFMMHZyN1lOTkhFWUlmOFZTYk5jak13akpSMmpCTTZuSnpaYkhqNVNRUjJWb2dFNVpsOEZmU3E2Q1BGU3labUd5Unk3ZXF4X0ZCQnpDUkJHNk9oSVpKZ1JHdnJEbk1mZkF1V01UYThPV2szVGNiODF1Q01MWg?oc=5",
-   "source": "Zacks Investment Research",
-   "published": "2026-12-18T14:32:09+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-18T14:32:05+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Inspectors find live flies, ice sitting on black mold, food stored on a trash can, and more",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRnBDQnk3MmtJb3pYZHZ1NnNnd1hObEVmdTB5clhSdmVtRk5BcEYxNGRjSkM1RmVRUF9LQlVMc1I3Ym5IcVlnS3dmVE9iY24tQjFyNExaWUptWnVJcHQ2VzUtbEtGeWtqWVJkd2lrVmRxRF8tN0Q3RlEtVmxJNFRIQTV1LUgyS09kOHBkYnNweVZuRE4yMmR5UlVSRS1VVndXR0VVd0tBU2hKMHozVnNrM296R2NkdGZ1LVNya2t5R3lfdVdkdFRPV01rVVIySWdSVkh4YWhrWTFWdGgwa1JwQnRIekVOME1oWGxhcE9STlRxOWx6MjJVcWxkQQ?oc=5",
-   "source": "Local 3 News",
-   "published": "2026-12-18T14:31:19+00:00",
-   "tag": "Local"
-  },
-  {
-   "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-18T14:27:05+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "ACORE Capital Lends Innovo Property Group $176M on LIC Refinancing",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHM4S1ZJUm8xSTJQMEVZODZibzhFd0xnNm9sZlJlYkllSXNmbDBuMktGN2tLTkQ1ZmZzWnlSY04zanJnbFpHQ1lUQ0xOdU9vUjE4ZXRRenJHVTFMRXRkTlJTTzUyd0RpQmVOTTlUMFRsRDMtZVdvdHRTWDVkZWJYbWlacENiZlNCX2tlT0pLUXhmZGNJR0dUNzFtbWJXTXlvbHc?oc=5",
-   "source": "Commercial Observer",
-   "published": "2026-12-18T14:26:00+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "Charlie Barron Of Chattanooga Named To Western Carolina University's Chancellor's List",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLWlDOEQ1TG9PYk1QNkc4YVRTOTh6WU9CVTFVM2ItV1ZiTXRwM3JPOHJQRjFHeUo2eGpERFNST29tUWhKYXNHZ1JFLTNUV3lucWJkcXBnMVRMN21LQjVncEpfRFQ5YktqWEtjaVFoemhYbWZtMUVjWWFZRDg1SDJZYzlyb3RoSkI4UllJMi1QcmE?oc=5",
-   "source": "Chattanoogan.com Breaking News",
-   "published": "2026-12-18T14:19:13+00:00",
-   "tag": "Local"
-  },
-  {
-   "title": "Food, Wellness and Contemporary Fashion Top Demands for LA Retail",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFE4NU9UTDFqVVhVbl82bEpLamlOU0JlbkRqMWRoeGdEQUZyS2s1OXg0N3J4QWxNNGpRX0p0c2V2ZTF3ckJNakE4dDRwTnlKZjRFMllvQm1kMnV4TmlnUWg0YjNoNWJia3NKYW1LY0pOZEFmSUJKQnlLdjU2Ym9GZ21Mb0tTNVBmOHhEWDZDU2p4Mm51WFFXd1l3MUU?oc=5",
-   "source": "Globest",
-   "published": "2026-12-18T14:17:58+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "A New Generation Is Poised to Flex Its Consumer Muscles",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkEwazlVYlpETlhNaFh2dy1FYU9Wby1mT1c0Ni1zUTVkQ3h4OXNKcjNldEY5TTNhWUtHak5RQTRCelVlRFFTYlc2ZHJfNmpxX1JkakZ5Sk1vQVp3aFhlTEFLVDZmbkxoU1h1MU02RlZ1VlRrOFVEZU5FenUyOWIzSjV5SkRQZHBoY1NLVXRyTXM?oc=5",
-   "source": "Globest",
-   "published": "2026-12-18T14:15:46+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "David Tepper\u2019s Biggest Holding Was Micron as of September. Today It\u2019s Sliding 7% Despite a Record Quarter and a $36 Billion Buyback",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHQzVlBFWDdYQ2dMRjBYNHFKUjJfeWh4MnZyTlpSWWRhLXdwX042SkJiR2JRZXZqT21rNTBYZ0oxWmFmSWZFaGhSbW9ld3RlRVlEaF8tV05nbklaRDZ1SHhaZnp4Wm5oNkEtQXY2eC1XeTYxclpOXzMzRkJVckJSOGF3ZkVqSUR5LTJURV9RVHA0amJTSW1NSDJSalVsRG4zcXc?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-18T14:11:49+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "PesoRama Announces Plans to Open Stores #55, #56, #57, and #58",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcjJyZ2pjQ0ZrU3JLNEoxSmtseDR3SEo2aU9fNE1hbS1CUUk2V3FyQ2VmYkVkNHdLekhtczQ4emh5MlNRaUp5TEU3VzA4U2ttQVp0Vmk5NWN1OWpDN3FNRDlRa1FHaHI5Nl9Wb0I5UjRWMFZxajE2M1gyZkpIZDl0aDhEQU5icjRTT2pBTUMyRVJscmtKNTZFZTBtSS1iYlhXbzZOdW5FRXprM1I2a1VySldtMzk3bkljRmdPZ3dNM2hCdVhXelV5WmxPcl9YemQ2VlE?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-18T14:10:48+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "Stock Market News for Dec 18, 2026",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbE5Qc2h4ajREZVQzOVdrRkJ6cGpXOFRJaDdJUG5TX0gwR0VPVVdNc3NuNnZFSDJHVUtTeE51aWY5MElNTmduQjFMbWt0OEhEN1lWZDU5dkVKYWtuQlhFY3NpbzFLUVVWQ3lOb2xxVEhXRjdGOTdsNFltdWxHaEFOOGtiTzY0YzhzcTN6LW10N3VxVE0?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-18T14:08:00+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Helios Technologies (HLIO) Stock Looks Reasonable Despite The PowerVision 9 Launch",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWF4bnhacGdTSm9ZVlo2b1Jqdi1zak1YXzVhSDZQUFlQa1ZTODZaNkcxWHJVVXdFcnlfdmxUQmpPN1RLMUxYa0tNQ1BsY0x5MkFDVjd3VTlyeDRNY2lNYWVfbVE2ZTN1a0t2cng4UGhlUU41R2phVnZwRFc5SUlHTERVZTF6NGJFUnY1U01uRnhwRVhCWks4MTJWY1lOdXZCT3F3?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-18T14:07:24+00:00",
-   "tag": "Finance"
-  },
-  {
-   "title": "Destiny New York mall CMBS investors wiped out",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYThRY0RSRjY5bFNDeFZYOW5RWjRWc3dfdk5nQXl6LU1OQ1lVeThXV0xmekl5MzlWTTB1YTBWQmtpN1FSRmJQYTg1SnAwandKa0NXVl93VlZTQzJZeGt2d0JOMUtPQ2EzM2kwSFptQTMwOTBsZjd6dmxxbGEzNnhqd0Q0YzY0aVVhNVc0VUFLYnFqOEdX?oc=5",
-   "source": "International Financing Review",
-   "published": "2026-12-18T14:07:10+00:00",
-   "tag": "CRE"
-  },
-  {
-   "title": "Why is Ondas stock slipping today?",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXJUV1RxTVZmcjVBSWdteVFYcFFtdWdxTnpybXVfbnFpaUpHRkZWX2dzdmIwb2lwN3YxRXRKUURCNm5SbXpLdEV5V2dCNkFnSTI1eEZqSzYwV2FiTWM3NUY4ZWxjUzBzUllMV09ZSjVHV2JYZnZyWHdXVVF3SEM0azhXNXlkbTRjT2xiT1BTLTU5WTVya3Q0MW9ZQQ?oc=5",
-   "source": "Investing.com",
-   "published": "2026-12-18T13:56:26+00:00",
+   "title": "Gold price today: Will precious metal prices fall further as US dollar strengthens and Fed rate hike fears",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeWMwMXFRWldWSWROc1N1WVY1a2lCQ1BNX0plVEtSMTd4TVpYSEJCSkdtaTNzR0hKdFBRN042WlVPcDhBMkFxalQ2ay1EUjNPZDd5MzROR2N1YjR4Y2gtNG04dXpVbmVvbXdMOFRCenhNc0ktWnVQT0tkWmNjb1BqelRQUVVPdlhwUFNOaFdEME9Ncm1tYU96YTVBcm9hb2xLRlFHMEhJNXpMWWRacllVWGR0OXIwV1lWWVR2WnVKbFZqOHFJYXhiZkZfamxPZU0yZ1phYjMtblZ0MlEwMmlRWl93ZktvX2dfeUp6UUkwZU1URHV2OWdRendnWXN4M2xHLXdyYy0zYjFPdUhK0gGSAkFVX3lxTE1Ud3Q1OTNIR3NtY0JRYnlBdldXLU9DOXpMc2k2SThiT0xxMGREeUlrLW54Y3E0Q0dwcWZrTm5ubm1kZ202UUFXeVc2OVBqNVNRejlnQzFOOGlVT2JhZHcyVzBlZFlDQUNNRF9oUkFNQkVzYno0RFFySmd1ZUFjU19SVDdzTEU2aDdBNGxoMkh6bTdpalIwTld5bC1RR01fcTVndGRFd0xDWlZONjJaaE1uTzNKNlphQTYxT210OGF4Y194NEhnN2RYaDBiZnJ6dG5tX28xUUo3NVo1NEY4ZF9kNnFqZndqMi1NYXl2c3RLdHFOT2ZrSmliTUd5Q2x3Z2QxSEZPck9xMXpZVXY3UHhpUVE?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-18T14:52:12+00:00",
    "tag": "Finance"
   }
  ]
