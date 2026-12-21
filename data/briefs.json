@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "S&P 500 extends streak; 10-year closes above 5%",
+   "summary": "Stocks held their gains into the close. The S&P 500 rose for a fourth straight session, its longest winning streak since October, while the 10-year finished at about 5.01%, its first close above 5% in this stretch.",
+   "key_points": [
+    "Close: S&P 500 +0.7% (7,349), Dow +225 pts / +0.5% (49,800), Nasdaq +0.5% (25,017), Russell 2000 +0.3% (2,696) (AP)",
+    "10-year 5.01% at the close, up from 4.98% Friday; many Fed officials expect at least two hikes next year",
+    "Retail tenants: Stifel upgraded Dollar General to Buy; Nike hit its lowest since 2013 after a downgrade to Sell",
+    "No major data today; PCE inflation and Q3 GDP due Wednesday, early close Thursday. No new Chattanooga headlines since midday"
+   ],
+   "talking_point": "Stocks keep climbing, but the 10-year just closed above 5%, so buyers will underwrite at today's debt costs. Discount and necessity tenants like Dollar General are still the ones Wall Street is backing.",
+   "link": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+   "posted": "2026-12-21T21:42:30.486290+00:00"
+  },
+  {
    "label": "Midday",
    "title": "10-year tops 5% again as stocks edge higher",
    "summary": "Stocks are modestly higher to open the shortened Christmas week, but the 10-year climbed back above 5% for the first time in two weeks. Wednesday's PCE inflation and final Q3 GDP reports are the week's main test for rate-hike expectations.",
@@ -231,7 +245,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-21T16:47:08.725690+00:00",
+ "updated": "2026-12-21T21:42:30.486290+00:00",
  "friday": {
   "title": "What Moved — week of Dec 14, 2026",
   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
