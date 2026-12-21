@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "10-year tops 5% again as stocks edge higher",
+   "summary": "Stocks are modestly higher to open the shortened Christmas week, but the 10-year climbed back above 5% for the first time in two weeks. Wednesday's PCE inflation and final Q3 GDP reports are the week's main test for rate-hike expectations.",
+   "key_points": [
+    "~10:30 AM: S&P 500 +0.5% (~7,338), Dow +0.3% (~49,728), Nasdaq +0.3%, Russell 2000 flat (Yahoo Finance)",
+    "10-year ~5.03%, up about 5 bp; 30-year ~5.40% — markets price further Fed hikes into 2027",
+    "BofA card data: November household spending +5.2% y/y (+4.7% ex-gas), led by lower-income households",
+    "Ahead: consumer confidence Tue; PCE, Q3 GDP, durable goods and new home sales Wed; early 1 PM close Thu, closed Fri",
+    "No new retail/office CRE or Chattanooga development headlines found since Friday"
+   ],
+   "talking_point": "Shoppers are still spending heading into the holidays, but with the 10-year back over 5% this morning, sellers need to price for today's debt costs, not last year's.",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "posted": "2026-12-21T16:47:08.725690+00:00"
+  },
+  {
    "label": "After close",
    "title": "Stocks close week strong; 10-year holds near 4.98%",
    "summary": "Stocks added to Thursday's rally into Friday's close, with the S&P 500 up about 1.5% and the Nasdaq about 1.9%, ending their weekly losing streaks. The 10-year finished about flat near 4.98%, and December consumer sentiment came in a bit better than expected.",
@@ -132,35 +147,6 @@
    "talking_point": "Even on a down day, net-lease and grocery-anchored landlords held up while brokerage stocks sold off, so investors still trust necessity-retail income more than they trust deal volume.",
    "link": "https://www.tipranks.com/news/u-s-market-closes-lower-as-comeback-rally-fails",
    "posted": "2026-12-14T21:48:26.930387+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Stocks extend rebound; Chipotle drops ~7%",
-   "summary": "Stocks are clawing back more of last week's ~3% loss, led by tech and Oracle ahead of its earnings tonight, while the 10-year is little changed near 4.90%. No economic data today; PPI (Tue) and November retail sales (Wed) are the week's key releases.",
-   "key_points": [
-    "Late morning: S&P 500 +0.6% (~7,111), Nasdaq +1.0%, Dow +0.2% (~49,085), Russell 2000 +0.8%; 10-year ~4.90%, up slightly from Friday's ~4.88%; WTI +1.1% to ~$78",
-    "Chipotle down roughly 4-7% (~$37) as investors sold the news of an accelerated AI kitchen-tool rollout; Wells Fargo issued a cautious 2027 restaurant-sector note",
-    "Watchlist (~10:10 AM): REIT index +1.0%; office REITs up (BXP and Kilroy +1.2%); retail REITs +0.3-1.1% (Realty Income +1.1%); CBRE +1.6%; regional banks +0.7%; Walmart -1.1%, Target -0.9%, Dollar General +0.8%",
-    "Ahead: Oracle reports after the close; PPI Tuesday, retail sales Wednesday, housing starts and jobless claims Thursday; ECB, BoE and BoJ all meet this week"
-   ],
-   "talking_point": "The 10-year has held near 4.9% after last week's Fed hike instead of spiking, so financing costs are steady for now. Wednesday's retail sales number will tell us how the holiday consumer is holding up for tenants.",
-   "link": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/",
-   "posted": "2026-12-14T16:43:29.022248+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Nasdaq +1.1% Friday, but stocks post ~3% weekly loss",
-   "summary": "Stocks ended a rough week mixed: the Nasdaq rose about 1.1% and the S&P 500 0.3% as oil fell nearly 6%, while the Dow slipped 0.3%. The 10-year eased to about 4.88%, and Fed speakers (Waller, Goolsbee) kept more hikes on the table.",
-   "key_points": [
-    "Close: S&P 500 +0.3% (~7,066), Nasdaq +1.1%, Dow -0.3% (~48,994), Russell 2000 -0.2%; for the week, S&P about -3.2%, Dow about -3%, Nasdaq about -2.5%",
-    "10-year down ~5 bp to about 4.88%; WTI crude -5.8% to ~$77, lowest since August",
-    "Fed: Waller said he backed a quarter-point hike because markets already expect another hike in January; Chicago Fed's Goolsbee said policy 'may warrant more aggressiveness'",
-    "Watchlist (~3 PM): office REITs led (SL Green +4.4%, Vornado +3.9%, Highwoods/Cousins +1.9%); retail REITs +0.4–1.5%; Dollar General +3.5%, Dollar Tree +2.9%; regional banks -1.4%",
-    "Washington: Senate advanced the House stopgap (through March 19) 85-14; final vote expected before tonight's midnight deadline"
-   ],
-   "talking_point": "Even after a 3% down week for stocks, the 10-year closed near 4.88%, below where it started the week, so long-term financing is no worse than a week ago, while the Fed keeps signaling higher short-term rates into 2027.",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "posted": "2026-12-11T21:42:49.515650+00:00"
   }
  ],
  "archive": [
@@ -245,7 +231,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-18T21:42:28.850682+00:00",
+ "updated": "2026-12-21T16:47:08.725690+00:00",
  "friday": {
   "title": "What Moved — week of Dec 14, 2026",
   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
