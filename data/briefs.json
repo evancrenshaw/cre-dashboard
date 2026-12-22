@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Chip selloff ends rally; REITs close higher",
+   "summary": "Stocks finished lower, snapping a four-day winning streak as chipmakers fell on Congress's AI export-control bill and S&P cut Nvidia's credit rating. REITs bucked the selloff, and the 10-year held just above 5% ahead of Wednesday's PCE inflation report.",
+   "key_points": [
+    "Late session: S&P 500 about -0.4%, Nasdaq about -1.1% (QQQ -1.4%), Dow flat, Russell 2000 ETF -0.8%; semiconductor ETFs fell more than 5%",
+    "S&P Global cut Nvidia's credit rating one notch to AA- (negative outlook), citing possible export-control violations; Nvidia fell about 4.5%",
+    "10-year ~5.01%, flat on the day; futures price ~84% odds of a Jan. 27 Fed hike. Consumer confidence 92.2 vs. a revised 102.4 in November; the expectations index fell to 73.8",
+    "REIT index ETF +0.6%; Realty Income +1.3%, Simon +1.2%, Kimco +0.6%, Regency +0.4%. Crude up about 3%",
+    "Wednesday 8:30 AM: November PCE (core expected ~3.3% y/y) and final Q3 GDP. No new Chattanooga headlines since Monday"
+   ],
+   "talking_point": "On a day tech sold off and consumer confidence dropped, net-lease and grocery-anchored retail REITs closed higher, so investors are still paying up for steady credit-tenant income even with the 10-year at 5%.",
+   "link": "https://ibtimes.com/stocks-fall-ai-export-controls-nvidia-credit-downgrade-3811224",
+   "posted": "2026-12-22T21:43:06.617085+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Chip selloff snaps four-day stock rally",
    "summary": "Stocks are lower for the first time in five sessions as chipmakers slide after Congress sent a China chip-export-control bill to the President's desk. The 10-year is holding near 5.0%, and oil jumped on fresh Middle East attacks.",
@@ -146,21 +161,6 @@
    "talking_point": "Retail landlord stocks gave back Monday's gains, but that's sentiment ahead of tomorrow's retail sales number; in-place necessity-retail leases on corridors like 153 haven't changed.",
    "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
    "posted": "2026-12-15T21:43:11.725362+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Hotter core PPI fades Oracle-led open",
-   "summary": "November producer prices dipped 0.1% on cheaper gasoline, but core PPI rose 0.4%, faster than expected, and the 10-year edged up from about 4.86% before the open. An early Oracle-led rally has mostly faded, with the Dow and small caps lower by late morning while the REIT index holds a small gain.",
-   "key_points": [
-    "PPI: headline -0.1% m/m (5.7% y/y, down from 6.3%); core +0.4% m/m, 4.9% y/y, up from 4.8%; services +0.5%, gasoline -15.6%",
-    "Open: SPY +0.4%, QQQ +0.8% as Oracle jumped ~10% on an upbeat revenue outlook; by ~11:35 AM SPY -0.2%, QQQ +0.5%, DIA -0.8%, IWM -0.7%; bitcoin below $45K",
-    "10-year ~4.86% premarket, then ticked higher after the core PPI beat (CNBC); TLT -0.4% late morning",
-    "Watchlist (~11:35 AM): REIT index +0.4%, office up (Vornado +1.3%, SL Green +0.8%); retail REITs -0.6% to -1.3% (Simon -1.3%); Kroger -3.6%, Cushman -1.4%, JLL -1.1%; regional banks -1.1%",
-    "Ahead: November retail sales Wednesday"
-   ],
-   "talking_point": "Core wholesale prices ran hotter than expected again, which keeps the Fed's 2027 hikes on the table. Clients should underwrite at today's rates rather than count on cheaper debt next year.",
-   "link": "https://seekingalpha.com/news/4682520-producer-price-index-ticks-down-in-november-while-core-ppi-accelerates",
-   "posted": "2026-12-15T16:42:57.140416+00:00"
   }
  ],
  "archive": [
@@ -245,7 +245,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-22T16:42:39.320572+00:00",
+ "updated": "2026-12-22T21:43:06.617085+00:00",
  "friday": {
   "title": "What Moved — week of Dec 14, 2026",
   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
