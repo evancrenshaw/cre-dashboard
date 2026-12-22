@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Chip selloff snaps four-day stock rally",
+   "summary": "Stocks are lower for the first time in five sessions as chipmakers slide after Congress sent a China chip-export-control bill to the President's desk. The 10-year is holding near 5.0%, and oil jumped on fresh Middle East attacks.",
+   "key_points": [
+    "~10:15 AM: S&P 500 -0.75% (~7,294), Nasdaq -1.4% (~24,673), Dow -0.1% (~49,734), Russell 2000 -0.6% (~2,679)",
+    "Export Controls Modernization Act passed the House 331-0 after unanimous Senate passage; AMD ~-8%, Broadcom ~-5%, Nvidia ~-4%",
+    "10-year ~5.01%, flat; traders price ~85% odds of a January Fed hike. WTI oil up ~2.7% to ~$84",
+    "December consumer confidence reported at 92.2 vs. 102 expected (Investrade), a sharp miss; PCE and Q3 GDP still due Wednesday",
+    "Retail REITs (Realty Income, Simon, Regency) edging higher; no new Chattanooga development headlines since Monday"
+   ],
+   "talking_point": "Tech is selling off, but net-lease and grocery-anchored retail REITs are green today — investors still want steady credit-tenant income with the 10-year at 5%.",
+   "link": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4",
+   "posted": "2026-12-22T16:42:39.320572+00:00"
+  },
+  {
    "label": "After close",
    "title": "S&P 500 extends streak; 10-year closes above 5%",
    "summary": "Stocks held their gains into the close. The S&P 500 rose for a fourth straight session, its longest winning streak since October, while the 10-year finished at about 5.01%, its first close above 5% in this stretch.",
@@ -146,21 +161,6 @@
    "talking_point": "Core wholesale prices ran hotter than expected again, which keeps the Fed's 2027 hikes on the table. Clients should underwrite at today's rates rather than count on cheaper debt next year.",
    "link": "https://seekingalpha.com/news/4682520-producer-price-index-ticks-down-in-november-while-core-ppi-accelerates",
    "posted": "2026-12-15T16:42:57.140416+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Early rally fades; stocks close down about 1%",
-   "summary": "Stocks gave up the morning rebound and closed lower, with the S&P 500 down about 1.2% as tech and bank stocks slid; banks have now fallen 11 sessions in a row. The 10-year eased to about 4.86% by midday, and CRE brokerage stocks fell 1.5–4% while net-lease and grocery-anchored names held up.",
-   "key_points": [
-    "Close: S&P 500 -1.16%, Nasdaq -1.18%, Dow -1.01%; Nasdaq had been up as much as 1.4% early. Meta, Nvidia and Apple fell 2%+, JPMorgan -3%",
-    "10-year ~4.86% at midday, down from ~4.90% Friday (closing figure not yet reported); WTI near $78",
-    "Watchlist (~2:55 PM): Cushman -3.9%, JLL -3.6%, CBRE -1.4%, regional banks -0.9%; REIT index +0.5%, Realty Income +1.0%, Kroger +1.4%, TJX +2.4%; Chipotle -6.5%",
-    "Local: Cleveland, TN commercial building permit values more than doubled in 2026 (Times Free Press)",
-    "Ahead: Oracle results after the close; PPI Tuesday, November retail sales Wednesday"
-   ],
-   "talking_point": "Even on a down day, net-lease and grocery-anchored landlords held up while brokerage stocks sold off, so investors still trust necessity-retail income more than they trust deal volume.",
-   "link": "https://www.tipranks.com/news/u-s-market-closes-lower-as-comeback-rally-fails",
-   "posted": "2026-12-14T21:48:26.930387+00:00"
   }
  ],
  "archive": [
@@ -245,7 +245,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-21T21:42:30.486290+00:00",
+ "updated": "2026-12-22T16:42:39.320572+00:00",
  "friday": {
   "title": "What Moved — week of Dec 14, 2026",
   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
