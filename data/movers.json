@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:45:08.722713+00:00",
+ "updated": "2026-12-23T14:48:43.018129+00:00",
  "groups": [
   {
    "name": "Market & rates",
@@ -7,50 +7,50 @@
     {
      "s": "SPY",
      "name": "S&P 500 ETF",
-     "price": 728.11,
-     "dp": -0.46,
+     "price": 731.36,
+     "dp": 0.36,
      "h1": null
     },
     {
      "s": "QQQ",
      "name": "Nasdaq 100 ETF",
-     "price": 668.3,
-     "dp": -1.43,
+     "price": 672.7,
+     "dp": 0.52,
      "h1": null
     },
     {
      "s": "DIA",
      "name": "Dow ETF",
-     "price": 497.17,
-     "dp": -0.04,
+     "price": 499.08,
+     "dp": 0.39,
      "h1": null
     },
     {
      "s": "IWM",
      "name": "Russell 2000 ETF",
-     "price": 265.45,
-     "dp": -0.8,
+     "price": 266.53,
+     "dp": 0.36,
      "h1": null
     },
     {
      "s": "VNQ",
      "name": "US REIT index ETF",
-     "price": 96.01,
-     "dp": 0.6,
+     "price": 96.37,
+     "dp": 0.32,
      "h1": null
     },
     {
      "s": "KRE",
      "name": "Regional banks ETF",
-     "price": 60.5,
-     "dp": -0.33,
+     "price": 60.83,
+     "dp": 0.36,
      "h1": null
     },
     {
      "s": "TLT",
      "name": "20+ yr Treasury ETF",
-     "price": 79.92,
-     "dp": -0.07,
+     "price": 79.94,
+     "dp": 0.08,
      "h1": null
     }
    ]
@@ -61,50 +61,50 @@
     {
      "s": "SPG",
      "name": "Simon Property",
-     "price": 222.08,
-     "dp": 1.16,
+     "price": 221.72,
+     "dp": 0.06,
      "h1": null
     },
     {
      "s": "O",
      "name": "Realty Income",
-     "price": 58.98,
-     "dp": 1.29,
+     "price": 59.11,
+     "dp": 0.36,
      "h1": null
     },
     {
      "s": "KIM",
      "name": "Kimco",
-     "price": 24.6,
-     "dp": 0.57,
+     "price": 24.58,
+     "dp": 0.04,
      "h1": null
     },
     {
      "s": "REG",
      "name": "Regency Centers",
-     "price": 72.87,
-     "dp": 0.43,
+     "price": 72.68,
+     "dp": -0.18,
      "h1": null
     },
     {
      "s": "FRT",
      "name": "Federal Realty",
-     "price": 109.06,
-     "dp": 0.89,
+     "price": 109.03,
+     "dp": 0.08,
      "h1": null
     },
     {
      "s": "BRX",
      "name": "Brixmor",
-     "price": 29.57,
-     "dp": 0.51,
+     "price": 29.53,
+     "dp": 0.17,
      "h1": null
     },
     {
      "s": "KRG",
      "name": "Kite Realty",
-     "price": 24.11,
-     "dp": 0.79,
+     "price": 24.06,
+     "dp": 0.04,
      "h1": null
     }
    ]
@@ -115,43 +115,43 @@
     {
      "s": "BXP",
      "name": "BXP",
-     "price": 62.8,
-     "dp": -0.3,
+     "price": 62.74,
+     "dp": 0.03,
      "h1": null
     },
     {
      "s": "VNO",
      "name": "Vornado",
-     "price": 37.16,
-     "dp": -0.85,
+     "price": 37.31,
+     "dp": 0.08,
      "h1": null
     },
     {
      "s": "SLG",
      "name": "SL Green",
-     "price": 51.15,
-     "dp": -0.1,
+     "price": 51.41,
+     "dp": 0.31,
      "h1": null
     },
     {
      "s": "KRC",
      "name": "Kilroy",
-     "price": 33.56,
-     "dp": -0.5,
+     "price": 33.48,
+     "dp": -0.21,
      "h1": null
     },
     {
      "s": "HIW",
      "name": "Highwoods (Southeast)",
-     "price": 28.63,
-     "dp": 1.02,
+     "price": 28.62,
+     "dp": -0.38,
      "h1": null
     },
     {
      "s": "CUZ",
      "name": "Cousins (Sun Belt)",
      "price": 29.36,
-     "dp": 0.34,
+     "dp": 0.07,
      "h1": null
     }
    ]
@@ -162,22 +162,22 @@
     {
      "s": "CBRE",
      "name": "CBRE",
-     "price": 135.87,
-     "dp": 0.37,
+     "price": 136.95,
+     "dp": 0.38,
      "h1": null
     },
     {
      "s": "JLL",
      "name": "JLL",
-     "price": 354.06,
-     "dp": 1.91,
+     "price": 357.27,
+     "dp": 0.5,
      "h1": null
     },
     {
      "s": "CWK",
      "name": "Cushman & Wakefield",
-     "price": 13.31,
-     "dp": -0.3,
+     "price": 13.48,
+     "dp": 0.82,
      "h1": null
     }
    ]
@@ -188,57 +188,57 @@
     {
      "s": "WMT",
      "name": "Walmart",
-     "price": 122.78,
-     "dp": 0.92,
+     "price": 123.19,
+     "dp": 0.2,
      "h1": null
     },
     {
      "s": "TGT",
      "name": "Target",
      "price": 160.41,
-     "dp": 0.77,
+     "dp": -0.14,
      "h1": null
     },
     {
      "s": "KR",
      "name": "Kroger",
-     "price": 68.15,
-     "dp": 1.13,
+     "price": 68.51,
+     "dp": 0.41,
      "h1": null
     },
     {
      "s": "DG",
      "name": "Dollar General",
-     "price": 140.53,
-     "dp": 1.11,
+     "price": 140.88,
+     "dp": 0.28,
      "h1": null
     },
     {
      "s": "DLTR",
      "name": "Dollar Tree",
-     "price": 147,
-     "dp": 1.03,
+     "price": 146.49,
+     "dp": -0.36,
      "h1": null
     },
     {
      "s": "TJX",
      "name": "TJX",
-     "price": 137.28,
-     "dp": 0.7,
+     "price": 137.77,
+     "dp": 0.19,
      "h1": null
     },
     {
      "s": "SBUX",
      "name": "Starbucks",
-     "price": 104.58,
-     "dp": 1.1,
+     "price": 105.34,
+     "dp": 0.59,
      "h1": null
     },
     {
      "s": "CMG",
      "name": "Chipotle",
-     "price": 36.8,
-     "dp": 2.0,
+     "price": 36.89,
+     "dp": 0.22,
      "h1": null
     }
    ]
@@ -246,75 +246,75 @@
  ],
  "day_up": [
   {
-   "s": "CMG",
-   "name": "Chipotle",
-   "price": 36.8,
-   "dp": 2.0,
+   "s": "CWK",
+   "name": "Cushman & Wakefield",
+   "price": 13.48,
+   "dp": 0.82,
+   "h1": null
+  },
+  {
+   "s": "SBUX",
+   "name": "Starbucks",
+   "price": 105.34,
+   "dp": 0.59,
+   "h1": null
+  },
+  {
+   "s": "QQQ",
+   "name": "Nasdaq 100 ETF",
+   "price": 672.7,
+   "dp": 0.52,
    "h1": null
   },
   {
    "s": "JLL",
    "name": "JLL",
-   "price": 354.06,
-   "dp": 1.91,
-   "h1": null
-  },
-  {
-   "s": "O",
-   "name": "Realty Income",
-   "price": 58.98,
-   "dp": 1.29,
-   "h1": null
-  },
-  {
-   "s": "SPG",
-   "name": "Simon Property",
-   "price": 222.08,
-   "dp": 1.16,
+   "price": 357.27,
+   "dp": 0.5,
    "h1": null
   },
   {
    "s": "KR",
    "name": "Kroger",
-   "price": 68.15,
-   "dp": 1.13,
+   "price": 68.51,
+   "dp": 0.41,
    "h1": null
   }
  ],
  "day_down": [
   {
-   "s": "QQQ",
-   "name": "Nasdaq 100 ETF",
-   "price": 668.3,
-   "dp": -1.43,
+   "s": "HIW",
+   "name": "Highwoods (Southeast)",
+   "price": 28.62,
+   "dp": -0.38,
    "h1": null
   },
   {
-   "s": "VNO",
-   "name": "Vornado",
-   "price": 37.16,
-   "dp": -0.85,
-   "h1": null
-  },
-  {
-   "s": "IWM",
-   "name": "Russell 2000 ETF",
-   "price": 265.45,
-   "dp": -0.8,
+   "s": "DLTR",
+   "name": "Dollar Tree",
+   "price": 146.49,
+   "dp": -0.36,
    "h1": null
   },
   {
    "s": "KRC",
    "name": "Kilroy",
-   "price": 33.56,
-   "dp": -0.5,
+   "price": 33.48,
+   "dp": -0.21,
    "h1": null
   },
   {
-   "s": "SPY",
-   "name": "S&P 500 ETF",
-   "price": 728.11,
-   "dp": -0.46,
+   "s": "REG",
+   "name": "Regency Centers",
+   "price": 72.68,
+   "dp": -0.18,
+   "h1": null
+  },
+  {
+   "s": "TGT",
+   "name": "Target",
+   "price": 160.41,
+   "dp": -0.14,
    "h1": null
   }
  ],
