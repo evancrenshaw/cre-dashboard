@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Stocks shrug off hot PCE; Dow closes above 50,000",
+   "summary": "Stocks rallied despite core PCE inflation hitting a three-year high, with the Dow closing back above 50,000 as chipmakers rebounded. The 10-year finished near 5.03%, and November new home sales fell to their lowest since 2022.",
+   "key_points": [
+    "Close: S&P 500 +0.8% (7,378), Dow +325 pts / +0.7% (50,106), Nasdaq +1.1% (25,029), Russell 2000 +0.4% (2,687); VIX at its lowest close since early October",
+    "10-year ~5.03%, up about 2 bp on the day; CME FedWatch shows ~83% odds of a January hike",
+    "November new home sales fell to a 562,000 annual rate, lowest since September 2022 and down 26% from a year ago; mortgage rates remain above 7%",
+    "Late session: REIT index ETF +0.9%; Kimco +0.9%, Simon +0.4%, Realty Income +0.3%; office REITs led, with SL Green +1.8%, Vornado +1.6%, Cousins +1.4%",
+    "Early close Thursday, markets shut Friday for Christmas. No new Chattanooga headlines since Monday"
+   ],
+   "talking_point": "Inflation came in hot and the 10-year is still above 5%, yet REITs closed higher again; investors want income-producing real estate, they're just underwriting it at today's debt costs.",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "posted": "2026-12-23T21:42:41.279203+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Core PCE hits 3-year high; 10-year holds above 5%",
    "summary": "November core PCE inflation rose to 3.4%, its highest since late 2023 and a tick above most forecasts, keeping a January Fed hike in play. Stocks are steady after Tuesday's chip selloff, with the 10-year edging up to about 5.02%.",
@@ -230,7 +245,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-23T16:48:03.767724+00:00",
+ "updated": "2026-12-23T21:42:41.279203+00:00",
  "friday": {
   "title": "What Moved — week of Dec 14, 2026",
   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
