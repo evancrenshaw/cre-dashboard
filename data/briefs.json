@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Quiet Christmas Eve gains; Dow holds above 50,000",
+   "summary": "Stocks are edging higher in thin, holiday-shortened trading, with the Dow holding above 50,000 and the 10-year steady near 5.03%. No economic data or Fed news today; markets close at 1 PM and stay shut Friday.",
+   "key_points": [
+    "At the open: S&P 500 +0.36% (7,405), Dow +0.32% (50,265), Nasdaq +0.51% (25,158); by ~10 AM SPY +0.6%, Russell 2000 ETF +0.5%",
+    "10-year ~5.03%, little changed; no data or Fed releases today, and futures still price a January hike as likely",
+    "Wednesday's chip rebound came after the US and China extended their trade truce from Jan 10 to July 10",
+    "Watchlist (~10 AM): REIT index ETF +0.4%; Realty Income +0.4%, Regency and Federal Realty +0.2%; office REITs and CBRE modestly higher",
+    "No new Chattanooga development headlines since Monday"
+   ],
+   "talking_point": "Markets are ending the year calm with the 10-year steady around 5%, so pricing heading into January should reflect today's debt costs rather than hopes for a quick rate drop.",
+   "link": "https://businessupturn.com/usa/money/us-markets/us-indices-edge-up-in-thin-christmas-eve-trading/",
+   "posted": "2026-12-24T16:43:00.993496+00:00"
+  },
+  {
    "label": "After close",
    "title": "Stocks shrug off hot PCE; Dow closes above 50,000",
    "summary": "Stocks rallied despite core PCE inflation hitting a three-year high, with the Dow closing back above 50,000 as chipmakers rebounded. The 10-year finished near 5.03%, and November new home sales fell to their lowest since 2022.",
@@ -131,36 +146,6 @@
    "talking_point": "Stocks just had a huge day, but the 10-year closed near 5%, so financing costs are still the main constraint on deals and cap rates. Well-leased, anchored retail is the kind of asset lenders still want to finance.",
    "link": "https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/",
    "posted": "2026-12-17T21:42:46.324600+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Chip rally lifts Nasdaq ~3%; 10-year jumps toward 4.97%",
-   "summary": "Stocks are extending Wednesday's rebound, led by Nvidia and other chipmakers ahead of Micron's earnings tonight, with the Nasdaq up roughly 3% and the S&P 500 about 2%. Bonds sold off as oil climbed and jobless claims came in low, pushing the 10-year up about 8 bp to roughly 4.97%.",
-   "key_points": [
-    "Late morning: S&P 500 ~+2.1% (~7,120), Nasdaq ~+2.8%, Dow ~+1.4% (~48,570), Russell 2000 ~+1.7%; Nvidia up ~5-8%",
-    "10-year ~4.97%, up about 8 bp, as oil rose and stocks recovered (CNBC); TLT -1.0%",
-    "Initial jobless claims fell to 181K (vs ~195K expected), a sign the labor market is still tight; continuing claims rose to 1.65M",
-    "Watchlist (~11:15 AM): office REITs up (SL Green +3.7%, BXP +1.5%, Vornado +1.5%); retail REITs flat to +0.8%; CBRE +1.5%, Cushman +1.1%; Chipotle -3.1%, TJX -1.5%, Kroger -0.8%",
-    "Local: Food City will tear down its Signal Mountain Road store around Jan. 8 for a $10M+ rebuild with a gas station, reopening mid-to-late summer (TFP)"
-   ],
-   "talking_point": "Food City is putting more than $10 million into rebuilding a Chattanooga store even with the 10-year near 5%. The grocer is still committing capital here, which supports anchored projects like Broad Street.",
-   "link": "https://www.timesfreepress.com/news/2026/dec/14/food-city-on-signal-mountain-road-to-close-in-january-for-10-million-plus-rebuild/",
-   "posted": "2026-12-17T16:42:34.379066+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Chip rally snaps losing streak; yields edge up",
-   "summary": "Stocks closed higher for the first time in nearly two weeks as chipmakers surged on Micron's $8.5B memory deal with Apple, with the S&P 500 up about 1.1% and the Nasdaq about 1.4%. Longer-dated yields rose with oil, and office REITs lagged again while discount retailers gained.",
-   "key_points": [
-    "Close: S&P 500 ~+1.1% (about 6,970), Nasdaq ~+1.4%, Dow ~+0.4%; semiconductor index up nearly 7%, Micron up 7-8% on the Apple deal",
-    "10-year ~4.87% in the afternoon, up about 3 bp from Tuesday's 4.84% as oil jumped ~3%; TLT -0.9% late in the session",
-    "Fed: CME odds of a January hike ~83% (up from 74% a week ago); Goldman now sees the final hike of the cycle in January",
-    "Watchlist (~3:40 PM): office REITs -0.2% to -1.8% (Kilroy, Highwoods ~-1.7%); retail REITs flat to -0.6%; Dollar Tree +3.4%, Target +2.6%, TJX +2.3%; Chipotle -3.8%, Starbucks -2.1%",
-    "Ahead: Micron earnings Thursday after the close; triple witching Friday"
-   ],
-   "talking_point": "Rate-hike odds for January keep climbing, but value and discount tenants are the ones investors are rewarding right now, which supports pricing for well-leased necessity retail even as borrowing costs rise.",
-   "link": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-   "posted": "2026-12-16T21:42:52.017844+00:00"
   }
  ],
  "archive": [
@@ -245,7 +230,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-23T21:42:41.279203+00:00",
+ "updated": "2026-12-24T16:43:00.993496+00:00",
  "friday": {
   "title": "What Moved — week of Dec 14, 2026",
   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
