@@ -148,6 +148,22 @@
  ],
  "archive": [
   {
+   "title": "What Moved — week of Dec 14, 2026",
+   "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
+   "key_points": [
+    "Through Wed: S&P 500 -1.3% on the week (6,974), Dow -2.2%; Dow briefly flat YTD on Tue. Thursday chip rally reported but unconfirmed",
+    "10-year Treasury ~4.90% (Dec 16), off the 5.08% early-December peak but still elevated for cap rates and refis",
+    "Fed dots point to ~2 more hikes in 2027; markets now debating how far, not whether cuts come",
+    "Nov retail sales flat headline (gas -5.3%), but control group +0.7% vs +0.3% expected — a beat",
+    "Flash PMI: US business activity at a 9-month low; factory output contracting",
+    "Chattanooga: Food City to demolish Signal Mountain Rd store ~Jan 8 for $10M+ rebuild with fuel; adjoining storefronts also coming down",
+    "Next week: Q3 GDP and PCE inflation Dec 23; markets closed Dec 25"
+   ],
+   "talking_point": "Even with the Fed hiking and the 10-year near 5%, shoppers spent more on goods in November — grocery-anchored and necessity retail is still where tenants and lenders want to be.",
+   "posted": "2026-12-18T11:46:29.998514+00:00",
+   "kind": "friday"
+  },
+  {
    "title": "What Moved — week of Dec 7, 2026",
    "summary": "A risk-off week: the Fed hiked a quarter point to 4.00–4.25% on Wednesday and penciled in two more hikes for 2027, then AI data-center financing worries sent stocks down about 3% on Thursday alone. November CPI came in as expected (3.7% headline, core 2.9%), so it didn't change the higher-for-longer message. Locally, construction started on a $74.1M senior housing project near Mountain Creek Road.",
    "key_points": [
@@ -228,20 +244,19 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-24T21:42:58.380768+00:00",
+ "updated": "2026-12-25T11:46:50.535635+00:00",
  "friday": {
-  "title": "What Moved — week of Dec 14, 2026",
-  "summary": "A choppy week still shaped by last week's Fed hike to 4.00–4.25% and hot 3.7% CPI. The Dow briefly erased its 2026 gain Tuesday before AI chip stocks led a rebound, but the 10-year sat near 4.9% and stocks were down for the week through Wednesday. Consumers held up: November control-group retail sales beat, and Food City confirmed a $10M+ rebuild on Signal Mountain Road.",
+  "title": "What Moved — week of Dec 21, 2026",
+  "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
   "key_points": [
-   "Through Wed: S&P 500 -1.3% on the week (6,974), Dow -2.2%; Dow briefly flat YTD on Tue. Thursday chip rally reported but unconfirmed",
-   "10-year Treasury ~4.90% (Dec 16), off the 5.08% early-December peak but still elevated for cap rates and refis",
-   "Fed dots point to ~2 more hikes in 2027; markets now debating how far, not whether cuts come",
-   "Nov retail sales flat headline (gas -5.3%), but control group +0.7% vs +0.3% expected — a beat",
-   "Flash PMI: US business activity at a 9-month low; factory output contracting",
-   "Chattanooga: Food City to demolish Signal Mountain Rd store ~Jan 8 for $10M+ rebuild with fuel; adjoining storefronts also coming down",
-   "Next week: Q3 GDP and PCE inflation Dec 23; markets closed Dec 25"
+   "S&P 500 closed at 7,378 on Wed (+~1.1% wk to date); 10-yr ~5.02%, up ~4 bp; Christmas Eve close not yet confirmed",
+   "Markets price ~85% odds of another 25 bp Fed hike on Jan 27 (funds now 4.00–4.25%)",
+   "Q3 GDP third estimate 4.3%, as expected; Nov core PCE 3.4% y/y, highest since 2023",
+   "Nov consumer spending +0.4% (beat 0.3%), but Conf. Board confidence fell to 92.2 vs ~103.7 expected",
+   "Retail closures continue: Children's Place sale in bankruptcy; Kirkland's closing some TN stores Dec 27",
+   "Next week: holiday sales reads, Case-Shiller, FOMC minutes; council and county votes on the 'Chattanooga Company' are still pending"
   ],
-  "talking_point": "Even with the Fed hiking and the 10-year near 5%, shoppers spent more on goods in November — grocery-anchored and necessity retail is still where tenants and lenders want to be.",
-  "posted": "2026-12-18T11:46:29.998514+00:00"
+  "talking_point": "Shoppers are still spending even though they say they feel worse, but a 10-year yield above 5% with more Fed hikes ahead means the gap between what buyers bid and sellers ask on retail and office won't close by itself in Q1. Well-located, fully leased neighborhood centers are where deals still pencil.",
+  "posted": "2026-12-25T11:46:50.535635+00:00"
  }
 }
