@@ -1,6 +1,18 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Christmas holiday: markets closed, no new moves",
+   "summary": "US stock and bond markets were closed all day for Christmas, so there's no closing data, and nothing has changed since the Midday post. Thursday's close still stands, and trading resumes Monday, Dec 28.",
+   "key_points": [
+    "No session today: Thursday's close stands (S&P 500 7,431, Dow 50,539, 10-year ~5.03%)",
+    "No economic data, Fed news or notable retail/office deals reported this afternoon",
+    "No new Chattanooga or Tennessee development headlines since Monday's brief"
+   ],
+   "talking_point": "With markets shut and the 10-year parked near 5%, nothing has changed going into the new year: deals still have to pencil at today's debt costs, not on hopes of a rate cut.",
+   "posted": "2026-12-25T21:41:49.799096+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Markets closed; holiday sales beat but stores lag",
    "summary": "US stock and bond markets are closed for Christmas and reopen Monday, Dec 28, so the 10-year stays near Thursday's 5.03% close. The main thing not yet on the dashboard is holiday spending: card data shows the season beat forecasts, but nearly all the growth came from online sales.",
@@ -245,7 +257,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-25T16:42:58.230632+00:00",
+ "updated": "2026-12-25T21:41:49.799096+00:00",
  "friday": {
   "title": "What Moved — week of Dec 21, 2026",
   "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
