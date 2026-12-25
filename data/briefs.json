@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Markets closed; holiday sales beat but stores lag",
+   "summary": "US stock and bond markets are closed for Christmas and reopen Monday, Dec 28, so the 10-year stays near Thursday's 5.03% close. The main thing not yet on the dashboard is holiday spending: card data shows the season beat forecasts, but nearly all the growth came from online sales.",
+   "key_points": [
+    "Markets closed today; Thursday's close stands (Dow 50,539, S&P 500 7,431, 10-year ~5.03%). No data or Fed news",
+    "Mastercard SpendingPulse, Nov 1 to Dec 20: retail sales ex-autos/gas +5.7% vs 5.5% forecast; online +13.7%, in-store +2.9%, restaurants +6%",
+    "Visa: holiday sales +5% (+1.7% after inflation); in-person +3.2%, still about 71% of holiday spending",
+    "Shopping center trades (CRE Direct, Dec 24): Sterling paid $83M for a Roseville, Calif. center; two Ohio centers sold for $114M combined",
+    "No new Chattanooga development headlines since Monday"
+   ],
+   "talking_point": "Holiday spending beat forecasts, and restaurants grew faster than general merchandise in stores, which is why food, service and necessity tenants are still the safest bet for strip and pad space.",
+   "link": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+   "posted": "2026-12-25T16:42:58.230632+00:00"
+  },
+  {
    "label": "After close",
    "title": "Dow ends half-day at 50,539; REITs outpace market",
    "summary": "Stocks closed the holiday-shortened session higher on the extended US-China trade truce, with the S&P 500 at its highest close in six weeks. The 10-year finished flat near 5.03%, and REITs beat the broader market.",
@@ -130,20 +145,6 @@
    "talking_point": "Grocers and discounters led the market again this week and shoppers feel a little better going into the holidays, while the 10-year near 5% keeps financing the main hurdle. That's why lenders still favor necessity-anchored retail.",
    "link": "https://investrade.com/market-review-december-18-2026/",
    "posted": "2026-12-18T21:42:28.850682+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Stocks extend gains as Micron, Nike slip",
-   "summary": "Stocks are holding modestly higher on quad-witching Friday after Thursday's big rally, with the Dow leading and retail tenants the strongest watchlist group. Micron and Nike fell after their results, and the 10-year is steady just under 5%.",
-   "key_points": [
-    "~11:10 AM: DIA +1.2%, SPY +0.9%, QQQ +0.8%, IWM +0.9%; VNQ +1.0%, regional banks (KRE) +0.9%",
-    "10-year ~4.97-4.98%, about flat from Thursday's close near 4.99%; TLT -0.3%",
-    "Micron fell ~5% premarket on a cautious outlook despite a beat; Nike ~-3% on a revenue miss and a steep China sales drop (Reuters)",
-    "Watchlist: retail tenants +1.7% to +3.3% (Chipotle +3.3%, Target +2.3%, Dollar Tree +2.3%, Kroger +1.9%); retail REITs flat to +0.7%; office REITs roughly flat (Highwoods +0.8%); Cushman +2.4%, CBRE +1.8%"
-   ],
-   "talking_point": "Grocers, discounters and other necessity tenants are leading the market today, and those are the credit tenants that keep anchored centers financeable with the 10-year near 5%.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html",
-   "posted": "2026-12-18T16:42:23.385269+00:00"
   }
  ],
  "archive": [
@@ -244,7 +245,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-25T11:46:50.535635+00:00",
+ "updated": "2026-12-25T16:42:58.230632+00:00",
  "friday": {
   "title": "What Moved — week of Dec 21, 2026",
   "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
