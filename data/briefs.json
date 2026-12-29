@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "10-year tops 5.08%; REITs and discount retailers slip",
+   "summary": "The 10-year Treasury yield climbed to about 5.08–5.10% this morning, heading for a ninth straight daily rise. Stocks are modestly lower in thin holiday trading, and REITs, especially office REITs, are falling more than the broader market.",
+   "key_points": [
+    "10-year ~5.08–5.10%, up 4–7 bp, on pace for its longest daily rising streak since 2017; futures put a January Fed hike at ~83%",
+    "Late morning: S&P 500 ETF -0.3%, Nasdaq 100 -0.25%, Dow -0.13%; chips still weak as the China chip bill is set to become law Jan 1",
+    "Watchlist: REIT index -0.55%; office REITs lag (Vornado -1.3%, Kilroy -0.9%); retail REITs -0.1% to -0.7%",
+    "Monday's discount and grocery gains are reversing: Dollar Tree -1.9%, Kroger -1.7%, Dollar General -1.3%",
+    "Still ahead: $44B 7-year note auction at 1 PM today, FOMC minutes Wednesday at 2 PM; no new Chattanooga deal headlines"
+   ],
+   "talking_point": "The 10-year has risen nine sessions in a row and is back above 5%, so any buyer underwriting a Q1 closing should price debt off today's rate, not one from early December.",
+   "link": "https://jbiznews.com/stock-futures-slip-borrowing-costs-climb-december-29/",
+   "posted": "2026-12-29T16:48:32.283050+00:00"
+  },
+  {
    "label": "After close",
    "title": "Stocks close slightly lower; 10-year holds near 5.04%",
    "summary": "Stocks pared their morning losses but still finished lower in the first session after Christmas, with chipmakers dragging after the Cuba strike and the China chip bill. The 10-year ended about flat near 5.04% ahead of Wednesday's FOMC minutes.",
@@ -129,21 +144,6 @@
    "talking_point": "On a day tech sold off and consumer confidence dropped, net-lease and grocery-anchored retail REITs closed higher, so investors are still paying up for steady credit-tenant income even with the 10-year at 5%.",
    "link": "https://ibtimes.com/stocks-fall-ai-export-controls-nvidia-credit-downgrade-3811224",
    "posted": "2026-12-22T21:43:06.617085+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Chip selloff snaps four-day stock rally",
-   "summary": "Stocks are lower for the first time in five sessions as chipmakers slide after Congress sent a China chip-export-control bill to the President's desk. The 10-year is holding near 5.0%, and oil jumped on fresh Middle East attacks.",
-   "key_points": [
-    "~10:15 AM: S&P 500 -0.75% (~7,294), Nasdaq -1.4% (~24,673), Dow -0.1% (~49,734), Russell 2000 -0.6% (~2,679)",
-    "Export Controls Modernization Act passed the House 331-0 after unanimous Senate passage; AMD ~-8%, Broadcom ~-5%, Nvidia ~-4%",
-    "10-year ~5.01%, flat; traders price ~85% odds of a January Fed hike. WTI oil up ~2.7% to ~$84",
-    "December consumer confidence reported at 92.2 vs. 102 expected (Investrade), a sharp miss; PCE and Q3 GDP still due Wednesday",
-    "Retail REITs (Realty Income, Simon, Regency) edging higher; no new Chattanooga development headlines since Monday"
-   ],
-   "talking_point": "Tech is selling off, but net-lease and grocery-anchored retail REITs are green today — investors still want steady credit-tenant income with the 10-year at 5%.",
-   "link": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4",
-   "posted": "2026-12-22T16:42:39.320572+00:00"
   }
  ],
  "archive": [
@@ -244,7 +244,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-28T21:42:45.163058+00:00",
+ "updated": "2026-12-29T16:48:32.283050+00:00",
  "friday": {
   "title": "What Moved — week of Dec 21, 2026",
   "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
