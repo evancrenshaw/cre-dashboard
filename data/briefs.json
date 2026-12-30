@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Fed minutes point to more hikes; stocks close lower",
+   "summary": "Stocks fell for a second straight session after the December FOMC minutes said almost all officials expect further rate hikes. The 10-year was little changed after the release and finished near 5.06%.",
+   "key_points": [
+    "Close: S&P 500 ~7,331 (-0.8%), Dow ~49,961 (-1.0%), Nasdaq -0.8%, Russell 2000 -1.6%",
+    "10-year ended ~5.06%, roughly flat on the day after touching 5.08% in the morning",
+    "Minutes: 'almost all participants' saw further hikes as likely appropriate; the December dot plot showed two to three hikes in 2027",
+    "Watchlist (early afternoon): REIT index -0.9%, regional banks -1.7%, retail REITs -0.7% to -1.3%",
+    "Markets are open Thursday and closed Friday for New Year's Day; no new Chattanooga deal headlines"
+   ],
+   "talking_point": "The Fed's own minutes say nearly every official expects more hikes, so anyone waiting for rates to fall before buying or refinancing in 2027 is likely to be waiting a while.",
+   "posted": "2026-12-30T21:42:30.445372+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Stocks flat, 10-year near 5.06% before Fed minutes",
    "summary": "Stocks are roughly flat in late-morning trading and the 10-year has eased slightly to about 5.06%, ahead of the December FOMC minutes at 2 PM. A weaker-than-expected Chicago PMI was the morning's only notable data.",
@@ -142,21 +156,6 @@
    "talking_point": "Inflation came in hot and the 10-year is still above 5%, yet REITs closed higher again; investors want income-producing real estate, they're just underwriting it at today's debt costs.",
    "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
    "posted": "2026-12-23T21:42:41.279203+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Core PCE hits 3-year high; 10-year holds above 5%",
-   "summary": "November core PCE inflation rose to 3.4%, its highest since late 2023 and a tick above most forecasts, keeping a January Fed hike in play. Stocks are steady after Tuesday's chip selloff, with the 10-year edging up to about 5.02%.",
-   "key_points": [
-    "November PCE: headline 3.8% y/y (vs. 3.7% expected), core 3.4% (up from 3.3%; most forecasts were 3.3%)",
-    "Q3 GDP final estimate unrevised at 4.3% annualized; weekly jobless claims 181,000",
-    "10-year ~5.02%, slightly higher after the data; futures still price roughly 83% odds of a January hike",
-    "Early session (~9:45 AM): SPY +0.4%, Dow ETF +0.4%, REIT ETF +0.3%; Realty Income +0.4%, Simon and Kimco flat, Regency -0.2%",
-    "Markets close early Thursday and are shut Friday for Christmas; no new Chattanooga headlines since Monday"
-   ],
-   "talking_point": "Core inflation just hit a three-year high, so rates aren't coming down soon; buyers should underwrite at today's debt costs, which favors credit-tenant retail with steady income.",
-   "link": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326",
-   "posted": "2026-12-23T16:48:03.767724+00:00"
   }
  ],
  "archive": [
@@ -257,7 +256,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-30T16:42:24.105697+00:00",
+ "updated": "2026-12-30T21:42:30.445372+00:00",
  "friday": {
   "title": "What Moved — week of Dec 21, 2026",
   "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
