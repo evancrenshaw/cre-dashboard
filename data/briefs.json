@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Stocks flat, 10-year near 5.06% before Fed minutes",
+   "summary": "Stocks are roughly flat in late-morning trading and the 10-year has eased slightly to about 5.06%, ahead of the December FOMC minutes at 2 PM. A weaker-than-expected Chicago PMI was the morning's only notable data.",
+   "key_points": [
+    "About 11 AM: S&P 500 ~7,392 (flat), Dow ~50,369 (-0.2%), Nasdaq ~24,960 (+0.1%), Russell 2000 -0.4%",
+    "10-year ~5.06%, down about 1 bp from Tuesday; futures put a January Fed hike at ~85%",
+    "December Chicago PMI fell to 53.9 from 57.4, below the 56.0 forecast",
+    "Cybersecurity stocks led gains (CrowdStrike, Palo Alto +5%); Walmart and Costco slipped about 0.5%; oil down ~2.6%",
+    "No new retail/office deal or Chattanooga development headlines since Tuesday's close"
+   ],
+   "talking_point": "The 10-year paused near 5.06% today, but futures still price a January hike at about 85%. Today's minutes could push rates either way, so it makes sense to lock financing terms sooner rather than wait for relief.",
+   "link": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-87-points-s-p-500-is-flat-and-nasdaq-edges-up",
+   "posted": "2026-12-30T16:42:24.105697+00:00"
+  },
+  {
    "label": "After close",
    "title": "Tech drags stocks lower; 10-year closes at 5.06%",
    "summary": "Stocks finished modestly lower as chipmakers, big tech and travel names sold off again. The 10-year ended near 5.06% after briefly touching 5.10%, its highest in about four weeks, ahead of Wednesday's FOMC minutes.",
@@ -242,7 +257,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-29T21:43:30.283274+00:00",
+ "updated": "2026-12-30T16:42:24.105697+00:00",
  "friday": {
   "title": "What Moved — week of Dec 21, 2026",
   "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
