@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "10-year ends 2026 at 5.21%; stocks fall fourth day",
+   "summary": "Stocks closed the year with a fourth straight loss as oil spiked on the Iran report, though the S&P 500 still finished 2026 up about 6%. The 10-year ended near 5.21%, its first year-end above 5% since 2001.",
+   "key_points": [
+    "Close: S&P 500 -0.9%, Dow -0.9%, Nasdaq -1.0%; about 95% of S&P 500 stocks fell; S&P 500 up about 6.1% for 2026 (AP)",
+    "10-year ~5.21% at the 2 PM bond close, up ~15 bp on the day; 2-year ~4.99%, up from 3.50% at the start of the year",
+    "Brent settled up 6.9% at about $90; copper jumped ~10% after a 15% tariff on refined copper imports starting Jan 1",
+    "Watchlist (about 3 PM): office REITs hit hardest (SL Green -4.8%, BXP -3.1%, Highwoods -1.9%); retail REITs -1.2% to -1.8%; REIT index -1.5%",
+    "Markets closed Friday for New Year's Day; next up: December jobs report Jan 8, CPI Jan 13, Fed decision Jan 27. No new Chattanooga deal headlines"
+   ],
+   "talking_point": "The 10-year closed 2026 at about 5.2%, up roughly 15 bp in one day on an oil shock, so 2027 deals should be underwritten at today's debt costs, not on hopes of a cut.",
+   "link": "https://www.wptf.com/2026/12/31/20344/",
+   "posted": "2026-12-31T21:42:48.149949+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Oil spikes on Iran report; 10-year tops 5.15%",
    "summary": "Stocks are down about 1% on the last trading day of 2026. Oil jumped roughly 6% on a report that the U.S. is weighing renewed strikes on Iran, and that pushed the 10-year Treasury up to about 5.18%, from 5.06% at Wednesday's close.",
@@ -241,7 +256,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-31T16:47:18.753270+00:00",
+ "updated": "2026-12-31T21:42:48.149949+00:00",
  "friday": {
   "title": "What Moved — week of Dec 21, 2026",
   "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
