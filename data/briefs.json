@@ -1,6 +1,21 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Oil spikes on Iran report; 10-year tops 5.15%",
+   "summary": "Stocks are down about 1% on the last trading day of 2026. Oil jumped roughly 6% on a report that the U.S. is weighing renewed strikes on Iran, and that pushed the 10-year Treasury up to about 5.18%, from 5.06% at Wednesday's close.",
+   "key_points": [
+    "About 11:30 AM: S&P 500 ~7,247 (-1.2%), Dow ~49,431 (-1.1%), Nasdaq -1.4%, Russell 2000 -1.2%",
+    "10-year ~5.18%, up about 12 bp on the day; it is on track for its first year-end close above 5% since 2001",
+    "WTI near $80 (+5.5%) and Brent near $90 (+6–7%) after a NYT report on possible renewed U.S. strikes on Iran; airlines and cruise lines are down 3–10%",
+    "Jobless claims came in at 188K, below the 190K estimate and still near multi-decade lows; bond market closes at 2 PM, and stocks and bonds are closed Friday",
+    "No new Chattanooga deal or development headlines since Wednesday"
+   ],
+   "talking_point": "Rates are finishing 2026 above 5% on the 10-year, the highest year-end level in about 25 years, and an oil shock heading into 2027 makes relief less likely, so buyers and borrowers should underwrite at today's rates instead of waiting for a cut.",
+   "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+   "posted": "2026-12-31T16:47:18.753270+00:00"
+  },
+  {
    "label": "After close",
    "title": "Fed minutes point to more hikes; stocks close lower",
    "summary": "Stocks fell for a second straight session after the December FOMC minutes said almost all officials expect further rate hikes. The 10-year was little changed after the release and finished near 5.06%.",
@@ -126,36 +141,6 @@
    ],
    "talking_point": "Stocks and REITs closed the week strong, but with the 10-year stuck near 5% financing costs aren't easing, so well-located, fully leased retail is still where buyers are looking.",
    "posted": "2026-12-24T21:42:58.380768+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Quiet Christmas Eve gains; Dow holds above 50,000",
-   "summary": "Stocks are edging higher in thin, holiday-shortened trading, with the Dow holding above 50,000 and the 10-year steady near 5.03%. No economic data or Fed news today; markets close at 1 PM and stay shut Friday.",
-   "key_points": [
-    "At the open: S&P 500 +0.36% (7,405), Dow +0.32% (50,265), Nasdaq +0.51% (25,158); by ~10 AM SPY +0.6%, Russell 2000 ETF +0.5%",
-    "10-year ~5.03%, little changed; no data or Fed releases today, and futures still price a January hike as likely",
-    "Wednesday's chip rebound came after the US and China extended their trade truce from Jan 10 to July 10",
-    "Watchlist (~10 AM): REIT index ETF +0.4%; Realty Income +0.4%, Regency and Federal Realty +0.2%; office REITs and CBRE modestly higher",
-    "No new Chattanooga development headlines since Monday"
-   ],
-   "talking_point": "Markets are ending the year calm with the 10-year steady around 5%, so pricing heading into January should reflect today's debt costs rather than hopes for a quick rate drop.",
-   "link": "https://businessupturn.com/usa/money/us-markets/us-indices-edge-up-in-thin-christmas-eve-trading/",
-   "posted": "2026-12-24T16:43:00.993496+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Stocks shrug off hot PCE; Dow closes above 50,000",
-   "summary": "Stocks rallied despite core PCE inflation hitting a three-year high, with the Dow closing back above 50,000 as chipmakers rebounded. The 10-year finished near 5.03%, and November new home sales fell to their lowest since 2022.",
-   "key_points": [
-    "Close: S&P 500 +0.8% (7,378), Dow +325 pts / +0.7% (50,106), Nasdaq +1.1% (25,029), Russell 2000 +0.4% (2,687); VIX at its lowest close since early October",
-    "10-year ~5.03%, up about 2 bp on the day; CME FedWatch shows ~83% odds of a January hike",
-    "November new home sales fell to a 562,000 annual rate, lowest since September 2022 and down 26% from a year ago; mortgage rates remain above 7%",
-    "Late session: REIT index ETF +0.9%; Kimco +0.9%, Simon +0.4%, Realty Income +0.3%; office REITs led, with SL Green +1.8%, Vornado +1.6%, Cousins +1.4%",
-    "Early close Thursday, markets shut Friday for Christmas. No new Chattanooga headlines since Monday"
-   ],
-   "talking_point": "Inflation came in hot and the 10-year is still above 5%, yet REITs closed higher again; investors want income-producing real estate, they're just underwriting it at today's debt costs.",
-   "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "posted": "2026-12-23T21:42:41.279203+00:00"
   }
  ],
  "archive": [
@@ -256,7 +241,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2026-12-30T21:42:30.445372+00:00",
+ "updated": "2026-12-31T16:47:18.753270+00:00",
  "friday": {
   "title": "What Moved — week of Dec 21, 2026",
   "summary": "A quiet holiday week. Stocks stayed close to flat while rates stayed high: the S&P 500 was up about 1% through Wednesday and the 10-year Treasury held just above 5%. The data came in mixed. Q3 GDP held at 4.3% and November spending was firm, but core inflation hit a 3-year high, consumer confidence dropped sharply, and markets now price a January Fed hike as very likely.",
