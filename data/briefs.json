@@ -1,6 +1,20 @@
 {
  "updates": [
   {
+   "label": "Midday",
+   "title": "Markets closed; Trump says no imminent Iran strikes",
+   "summary": "U.S. stock and bond markets are closed for New Year's Day, so prices are unchanged from Thursday's close (10-year ~5.21%). The one notable development since this morning's note is President Trump saying there are no imminent plans to strike Iran, which eases some of the geopolitical risk behind Thursday's oil and yield spike.",
+   "key_points": [
+    "Stocks and Treasuries closed Friday; trading resumes Monday, Jan 4",
+    "Trump said nothing is imminent on new Iran strikes while warning the regime is 'misbehaving' (Bloomberg, CNN headlines)",
+    "The 15% refined-copper tariff and China chip law took effect today as scheduled",
+    "No new retail/office deal or Chattanooga headlines since the Friday note"
+   ],
+   "talking_point": "Trump walking back talk of imminent Iran strikes may cool oil, but the 10-year still starts 2027 above 5%, so underwrite at today's rates.",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+   "posted": "2027-01-01T16:42:32.018231+00:00"
+  },
+  {
    "label": "After close",
    "title": "10-year ends 2026 at 5.21%; stocks fall fourth day",
    "summary": "Stocks closed the year with a fourth straight loss as oil spiked on the Iran report, though the S&P 500 still finished 2026 up about 6%. The 10-year ended near 5.21%, its first year-end above 5% since 2001.",
@@ -258,7 +272,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2027-01-01T11:46:15.241480+00:00",
+ "updated": "2027-01-01T16:42:32.018231+00:00",
  "friday": {
   "title": "What Moved — week of Dec 28, 2026",
   "summary": "A rough holiday week closed out 2026: stocks fell about 2% and the 10-year Treasury jumped to 5.21%, its highest year-end level since 1999. The Fed's December minutes said nearly all officials expect more rate hikes in 2027, and an oil spike plus new copper tariffs added to inflation worries. The labor market still looks solid, which gives the Fed room to keep tightening.",
