@@ -1,6 +1,18 @@
 {
  "updates": [
   {
+   "label": "After close",
+   "title": "Quiet holiday close; markets reopen Monday",
+   "summary": "U.S. stock and bond markets were closed all day for New Year's Day, so there is no new close: the 10-year stays at about 5.21% and stocks remain at Thursday's levels. Nothing material has moved since the midday check-in.",
+   "key_points": [
+    "No trading today; the last marks are Thursday's: S&P 500 up about 6% for 2026, 10-year ~5.21%",
+    "No new Fed, data, retail/office deal or Chattanooga headlines since midday",
+    "Monday Jan 4: markets reopen and the Chattanooga IDB is expected to vote on ending The Bend's development/TIF agreement; December jobs report Fri Jan 8"
+   ],
+   "talking_point": "2027 starts with the 10-year above 5%, so price and underwrite deals at today's debt costs; next week's jobs report is the first real test.",
+   "posted": "2027-01-01T21:42:26.711086+00:00"
+  },
+  {
    "label": "Midday",
    "title": "Markets closed; Trump says no imminent Iran strikes",
    "summary": "U.S. stock and bond markets are closed for New Year's Day, so prices are unchanged from Thursday's close (10-year ~5.21%). The one notable development since this morning's note is President Trump saying there are no imminent plans to strike Iran, which eases some of the geopolitical risk behind Thursday's oil and yield spike.",
@@ -130,33 +142,6 @@
    "talking_point": "Even on a risk-off morning, discount and grocery tenants and shopping-center REITs are rising while tech falls. Investors still treat necessity retail as the safe spot, even with the 10-year near 5%.",
    "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
    "posted": "2026-12-28T16:43:00.856555+00:00"
-  },
-  {
-   "label": "After close",
-   "title": "Christmas holiday: markets closed, no new moves",
-   "summary": "US stock and bond markets were closed all day for Christmas, so there's no closing data, and nothing has changed since the Midday post. Thursday's close still stands, and trading resumes Monday, Dec 28.",
-   "key_points": [
-    "No session today: Thursday's close stands (S&P 500 7,431, Dow 50,539, 10-year ~5.03%)",
-    "No economic data, Fed news or notable retail/office deals reported this afternoon",
-    "No new Chattanooga or Tennessee development headlines since Monday's brief"
-   ],
-   "talking_point": "With markets shut and the 10-year parked near 5%, nothing has changed going into the new year: deals still have to pencil at today's debt costs, not on hopes of a rate cut.",
-   "posted": "2026-12-25T21:41:49.799096+00:00"
-  },
-  {
-   "label": "Midday",
-   "title": "Markets closed; holiday sales beat but stores lag",
-   "summary": "US stock and bond markets are closed for Christmas and reopen Monday, Dec 28, so the 10-year stays near Thursday's 5.03% close. The main thing not yet on the dashboard is holiday spending: card data shows the season beat forecasts, but nearly all the growth came from online sales.",
-   "key_points": [
-    "Markets closed today; Thursday's close stands (Dow 50,539, S&P 500 7,431, 10-year ~5.03%). No data or Fed news",
-    "Mastercard SpendingPulse, Nov 1 to Dec 20: retail sales ex-autos/gas +5.7% vs 5.5% forecast; online +13.7%, in-store +2.9%, restaurants +6%",
-    "Visa: holiday sales +5% (+1.7% after inflation); in-person +3.2%, still about 71% of holiday spending",
-    "Shopping center trades (CRE Direct, Dec 24): Sterling paid $83M for a Roseville, Calif. center; two Ohio centers sold for $114M combined",
-    "No new Chattanooga development headlines since Monday"
-   ],
-   "talking_point": "Holiday spending beat forecasts, and restaurants grew faster than general merchandise in stores, which is why food, service and necessity tenants are still the safest bet for strip and pad space.",
-   "link": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-   "posted": "2026-12-25T16:42:58.230632+00:00"
   }
  ],
  "archive": [
@@ -272,7 +257,7 @@
   "link": "https://claude.ai/artifact/SMasgGejSH47vidoLisnGT",
   "posted": "2026-11-16T11:40:44+00:00"
  },
- "updated": "2027-01-01T16:42:32.018231+00:00",
+ "updated": "2027-01-01T21:42:26.711086+00:00",
  "friday": {
   "title": "What Moved — week of Dec 28, 2026",
   "summary": "A rough holiday week closed out 2026: stocks fell about 2% and the 10-year Treasury jumped to 5.21%, its highest year-end level since 1999. The Fed's December minutes said nearly all officials expect more rate hikes in 2027, and an oil spike plus new copper tariffs added to inflation worries. The labor market still looks solid, which gives the Fed room to keep tightening.",
